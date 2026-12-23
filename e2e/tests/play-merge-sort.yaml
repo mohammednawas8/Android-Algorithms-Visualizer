@@ -20,7 +20,9 @@ instructions: |-
   - **Visualizer**: Verify the title is "Merge Sort", "O(nLogn)" is shown at the top right, and the bars are not in order
     (the first bar is 100)
   - **Visualizer**: Tap the play button (the second icon from the left); it turns into a pause icon
-  - **Visualizer**: Wait until the bars stop moving (up to about two minutes)
+  - **Visualizer**: Wait, without tapping anything, until the pause icon turns back into a play icon (up to about
+    two minutes). The app switches it back only when the animation has finished, so the play icon showing
+    again proves the bars have stopped moving
   - **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:
     5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534
 
