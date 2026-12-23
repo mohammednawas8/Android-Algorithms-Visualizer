@@ -173,16 +173,16 @@ jobs:
           disable-animations: true
           # One line: the action runs each line in its own shell. Kite's exit code is kept in a file, because the
           # report job decides whether the run passed, not a single runner.
-          script: kite run --label "$KITE_LABEL" --platform android --serial emulator-5554 --queue github; echo $? > kite-exit-code.txt
+          # The exit code goes inside the results folder so the artifact holds only that folder: one path keeps
+          # report.json shallow enough for `kite report merge` to find.
+          script: kite run --label "$KITE_LABEL" --platform android --serial emulator-5554 --queue github; code=$?; mkdir -p "$RESULTS_DIR"; echo $code > "$RESULTS_DIR/kite-exit-code.txt"
 
       - name: Upload results
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: kite-results-${{ matrix.runner }}
-          path: |
-            ${{ env.RESULTS_DIR }}
-            kite-exit-code.txt
+          path: ${{ env.RESULTS_DIR }}
           retention-days: 7
           if-no-files-found: warn
 
