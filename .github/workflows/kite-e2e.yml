@@ -33,7 +33,7 @@ concurrency:
 
 env:
   KITE_REPOSITORY: mohammednawas8/kite
-  KITE_VERSION: v0.1.4
+  KITE_VERSION: v0.1.5
   AGENT_DEVICE_VERSION: 0.22.7
   KITE_LABEL: android-${{ inputs.suite }}
   APK_DIR: app/build/outputs/apk/debug   # matches app.path in kite.yaml
