@@ -5,7 +5,7 @@ name: Kite E2E
 # Secrets (Settings → Secrets and variables → Actions):
 #   GEMINI_API_KEY   the LLM that plans tests and picks actions (a paid key: several emulators share it)
 #   JEV_API_KEY      Jev, which scores every step
-#   KITE_REPO_TOKEN  reads the private Kite repository's releases (mohammednawas8/kite)
+#   (no token needed for Kite: mohammednawas8/kite is public)
 #
 # How tests are shared: every runner has the same test list and takes the next free test from a queue, so a runner
 # that finishes early keeps taking tests while a slow one is still busy. The queue is a set of git refs,
@@ -109,7 +109,7 @@ jobs:
 
       - name: Install Kite
         env:
-          GH_TOKEN: ${{ secrets.KITE_REPO_TOKEN }}
+          GH_TOKEN: ${{ github.token }}   # Kite is public; any token can download its release
         run: |
           set -euo pipefail
           gh release download "$KITE_VERSION" --repo "$KITE_REPOSITORY" --pattern 'kite-*.zip' --dir "$RUNNER_TEMP/kite-zip"
@@ -206,7 +206,7 @@ jobs:
 
       - name: Install Kite
         env:
-          GH_TOKEN: ${{ secrets.KITE_REPO_TOKEN }}
+          GH_TOKEN: ${{ github.token }}   # Kite is public; any token can download its release
         run: |
           set -euo pipefail
           gh release download "$KITE_VERSION" --repo "$KITE_REPOSITORY" --pattern 'kite-*.zip' --dir "$RUNNER_TEMP/kite-zip"
