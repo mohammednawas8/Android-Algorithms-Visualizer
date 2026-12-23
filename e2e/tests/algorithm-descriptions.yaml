@@ -22,7 +22,8 @@ instructions: |-
     Quick Sort (it picks a pivot and partitions the array), then tap the back arrow
   - **Merge Sort**: Scroll down if needed and tap "Merge Sort", tap the "Description" tab, verify the text is about
     Merge Sort (it divides the array into halves and merges them), then tap the back arrow
-  - **Heap Sort**: Scroll down if needed and tap "Heap Sort", tap the "Description" tab, verify the text is about
-    Heap Sort (it uses a binary heap), not about another algorithm
+  - **Heap Sort**: Scroll down if needed and tap "Heap Sort", tap the "Description" tab, verify the description's
+    heading is "Heap Sort" and the text explains Heap Sort (it uses a binary heap). If the heading or text is about
+    Merge Sort or any other algorithm, the step fails
 
   Expected: Each algorithm's Description tab explains that algorithm.

@@ -14,9 +14,10 @@ instructions: |-
   # Test:
 
   - **Home Screen**: Verify the "Sort" card says "6 algorithms", then tap it
-  - **Sort List**: Verify the list shows these algorithms, each with a picture and a short description,
-    scrolling down to see them all: "Insertion Sort", "Selection Sort", "Bubble Sort", "Quick Sort",
-    "Merge Sort" and "Heap Sort"
+  - **Sort List (top)**: Verify "Insertion Sort", "Selection Sort" and "Bubble Sort" are listed, each with a picture
+    and a short description
+  - **Sort List (bottom)**: Scroll down to the end of the list and verify "Quick Sort", "Merge Sort" and "Heap Sort"
+    are listed (the first three scroll out of view, which is expected)
   - **Sort List**: Tap the back arrow at the top left
   - **Home Screen**: Verify the home screen with the "Sort" card is shown again
 

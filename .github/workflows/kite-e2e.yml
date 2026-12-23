@@ -73,11 +73,18 @@ jobs:
     outputs:
       runners: ${{ steps.list.outputs.runners }}
     steps:
+      - name: Checkout tests
+        uses: actions/checkout@v4
+
       - id: list
         env:
           RUNNERS: ${{ inputs.runners }}
         run: |
           if ! [ "$RUNNERS" -ge 1 ] 2>/dev/null; then echo "::error::runners must be at least 1, not '$RUNNERS'"; exit 1; fi
+          # A runner beyond one per test would boot an emulator and find nothing to do.
+          TESTS=$(grep -lxF -- "- $KITE_LABEL" e2e/tests/*.yaml | grep -vc '\.plan\.yaml$' || true)
+          if [ "$TESTS" -lt 1 ]; then echo "::error::no test in e2e/tests has the label $KITE_LABEL"; exit 1; fi
+          if [ "$RUNNERS" -gt "$TESTS" ]; then echo "::notice::$TESTS tests with label $KITE_LABEL, so $TESTS runners instead of $RUNNERS"; RUNNERS=$TESTS; fi
           echo "runners=$(seq -s, 1 "$RUNNERS" | sed 's/.*/[&]/')" >> "$GITHUB_OUTPUT"
 
   test:
