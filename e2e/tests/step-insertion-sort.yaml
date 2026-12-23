@@ -1,0 +1,27 @@
+key: step-insertion-sort-android
+name: Step through Insertion Sort and read its code
+labels:
+- android
+- android-regression
+priority: normal
+timeout: 6m
+instructions: |-
+  # Setup Instructions:
+
+  The app is freshly installed. It opens on a home screen with one group card, "Sort".
+  The visualizer opens with the "Code" tab selected. The bottom bar has, from left to right: minus, play,
+  plus, a back-step arrow, then a "Next Step" button.
+
+  # Test:
+
+  - **Home Screen**: Tap the "Sort" card
+  - **Sort List**: Tap "Insertion Sort"
+  - **Visualizer**: Verify the title is "Insertion Sort" and the "Code" tab shows source code for insertion sort
+  - **Visualizer**: Tap the "Description" tab and verify it describes insertion sort (it mentions sorting
+    playing cards in your hands)
+  - **Visualizer**: Note the order of the numbers on the bars, then tap "Next Step" three times, one at a time
+  - **Visualizer**: Verify the bars changed from the noted order (at least one bar moved or is highlighted)
+  - **Visualizer**: Tap the back-step arrow (just left of "Next Step") and verify the bars change back by one step
+
+  Expected: Next Step and back-step move the Insertion Sort animation forward and back, and the code and
+  description tabs show insertion sort content.

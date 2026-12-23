@@ -1,0 +1,23 @@
+key: browse-algorithms-android
+name: Browse the sorting algorithms
+labels:
+- android
+- android-smoke
+- android-regression
+priority: high
+timeout: 5m
+instructions: |-
+  # Setup Instructions:
+
+  The app is freshly installed. It opens on a home screen with a "Search..." bar and one group card, "Sort".
+
+  # Test:
+
+  - **Home Screen**: Verify the "Sort" card says "6 algorithms", then tap it
+  - **Sort List**: Verify the list shows these algorithms, each with a picture and a short description,
+    scrolling down to see them all: "Insertion Sort", "Selection Sort", "Bubble Sort", "Quick Sort",
+    "Merge Sort" and "Heap Sort"
+  - **Sort List**: Tap the back arrow at the top left
+  - **Home Screen**: Verify the home screen with the "Sort" card is shown again
+
+  Expected: All six sorting algorithms are listed under the Sort group.
