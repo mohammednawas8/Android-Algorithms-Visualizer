@@ -200,7 +200,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
-      contents: write   # deletes the queue's refs
+      contents: write   # deletes the queue's refs and pushes the report to the gh-pages branch
+      pages: write      # asks GitHub Pages to rebuild after the push
     steps:
       - name: Checkout tests
         uses: actions/checkout@v4
@@ -259,6 +260,37 @@ jobs:
               reason = (t["reasons"] or [""])[0].replace("|", "/")[:160]
               print(f"| {t['key']} | {t['attempt']} | {t.get('device') or ''} | {t['verdict']} | {t['durationMillis'] // 1000}s | {reason} |")
           PY
+
+      - name: Publish report to GitHub Pages
+        if: always() && hashFiles('kite-report/summary.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.run_id }}-${{ github.run_attempt }}
+          SUITE: ${{ inputs.suite }}
+          SHA: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          # The site is one commit, replaced each time, so old videos do not pile up in git history.
+          # Another run may publish at the same moment: rebuild from its result and try again.
+          for try in 1 2 3; do
+            rm -rf site
+            if git clone -q --depth 1 --branch gh-pages "$remote" site 2>/dev/null; then base=$(git -C site rev-parse HEAD); else git init -q site; base=""; fi
+            python3 .github/scripts/kite_pages.py kite-report site "$RUN" "$SUITE" "$SHA" "$RUN_URL"
+            cd site
+            git checkout -q --orphan publish
+            git add -A
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Kite reports (run $RUN)"
+            if git push -q --force-with-lease="gh-pages:${base}" "$remote" publish:gh-pages; then cd ..; break; fi
+            cd ..; [ "$try" = 3 ] && exit 1; sleep $((try * 5))
+          done
+          gh api -X POST "repos/${REPO}/pages/builds" >/dev/null || true
+          owner=$(echo "${REPO%%/*}" | tr '[:upper:]' '[:lower:]')
+          url="https://${owner}.github.io/${REPO#*/}/runs/${RUN}/index.html"
+          echo "::notice title=Kite report::${url}"
+          echo -e "\n**[Open the report](${url})** · [all runs](https://${owner}.github.io/${REPO#*/}/)" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Delete the queue's refs
         if: always()
