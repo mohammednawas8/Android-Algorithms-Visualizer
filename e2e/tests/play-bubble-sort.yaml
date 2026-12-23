@@ -1,0 +1,28 @@
+key: play-bubble-sort-android
+name: Play the Bubble Sort animation
+labels:
+- android
+- android-smoke
+- android-regression
+priority: high
+timeout: 6m
+instructions: |-
+  # Setup Instructions:
+
+  The app is freshly installed. It opens on a home screen with one group card, "Sort".
+  The visualizer screen shows bars with numbers on them, two tabs ("Description" and "Code"), and a bottom bar
+  with icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow,
+  then a "Next Step" button.
+
+  # Test:
+
+  - **Home Screen**: Tap the "Sort" card
+  - **Sort List**: Tap "Bubble Sort"
+  - **Visualizer**: Verify the title is "Bubble Sort", "O(n^2)" is shown at the top right, and there are 12 bars
+    that are not in order (the first bar is 100)
+  - **Visualizer**: Tap the play button (the second icon from the left in the bottom bar); it turns into a pause icon
+  - **Visualizer**: Wait until the bars stop moving (up to about a minute)
+  - **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:
+    5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534
+
+  Expected: Playing Bubble Sort sorts the bars into ascending order.
