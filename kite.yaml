@@ -25,7 +25,7 @@ models:
   decision: jev               # a cheap LLM picks each action, Jev scores each step
   llm:
     model: gemini-3.5-flash-lite
-    planner_model: gemini-3.8-flash   # plans once per test, then cached next to the test
+    planner_model: gemini-3.5-flash-lite   # plans once per test, then cached next to the test (3.8-flash was rate-limited)
 
 limits:
   max_actions_per_step: 8

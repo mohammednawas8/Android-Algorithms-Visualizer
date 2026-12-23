@@ -1,0 +1,26 @@
+key: complexity-labels-android
+name: Each algorithm shows its time complexity
+labels:
+- android
+- android-regression
+priority: normal
+timeout: 10m
+instructions: |-
+  # Setup Instructions:
+
+  The app is freshly installed. It opens on a home screen with one group card, "Sort". The visualizer screen shows
+  12 bars with numbers on them (the bar for 5 is very short), two tabs ("Description" and "Code"), and a bottom bar
+  with icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a
+  "Next Step" button.
+
+  # Test:
+
+  - **Home Screen**: Tap the "Sort" card
+  - **Insertion Sort**: Tap "Insertion Sort", verify the top right shows "O(n^2)", then tap the back arrow
+  - **Selection Sort**: Tap "Selection Sort", verify the top right shows "O(n^2)", then tap the back arrow
+  - **Bubble Sort**: Tap "Bubble Sort", verify the top right shows "O(n^2)", then tap the back arrow
+  - **Quick Sort**: Scroll down if needed, tap "Quick Sort", verify the top right shows "O(nLogn)", then tap the back arrow
+  - **Merge Sort**: Scroll down if needed, tap "Merge Sort", verify the top right shows "O(nLogn)", then tap the back arrow
+  - **Heap Sort**: Scroll down if needed, tap "Heap Sort", verify the top right shows "O(nLogn)"
+
+  Expected: The three simple sorts show O(n^2) and Quick, Merge and Heap Sort show O(nLogn).

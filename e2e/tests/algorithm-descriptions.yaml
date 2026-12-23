@@ -1,0 +1,28 @@
+key: algorithm-descriptions-android
+name: Quick, Merge and Heap Sort describe themselves
+labels:
+- android
+- android-regression
+priority: normal
+timeout: 8m
+instructions: |-
+  # Setup Instructions:
+
+  The app is freshly installed. It opens on a home screen with one group card, "Sort". The visualizer screen shows
+  12 bars with numbers on them (the bar for 5 is very short), two tabs ("Description" and "Code"), and a bottom bar
+  with icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a
+  "Next Step" button.
+
+  The visualizer opens with the "Code" tab selected; tap "Description" to see the algorithm's explanation.
+
+  # Test:
+
+  - **Home Screen**: Tap the "Sort" card
+  - **Quick Sort**: Scroll down if needed and tap "Quick Sort", tap the "Description" tab, verify the text is about
+    Quick Sort (it picks a pivot and partitions the array), then tap the back arrow
+  - **Merge Sort**: Scroll down if needed and tap "Merge Sort", tap the "Description" tab, verify the text is about
+    Merge Sort (it divides the array into halves and merges them), then tap the back arrow
+  - **Heap Sort**: Scroll down if needed and tap "Heap Sort", tap the "Description" tab, verify the text is about
+    Heap Sort (it uses a binary heap), not about another algorithm
+
+  Expected: Each algorithm's Description tab explains that algorithm.
