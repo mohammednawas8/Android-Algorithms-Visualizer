@@ -3,7 +3,7 @@ name: Kite E2E
 # AI-driven end-to-end tests (e2e/tests) with Kite, on several emulators at once.
 #
 # Secrets (Settings → Secrets and variables → Actions):
-#   GEMINI_API_KEY   the LLM that plans tests and picks actions (a paid key: several emulators share it)
+#   ANTHROPIC_API_KEY Claude: Opus plans tests, Haiku picks actions
 #   JEV_API_KEY      Jev, which scores every step
 #   (no token needed for Kite: mohammednawas8/kite is public)
 #
@@ -165,7 +165,7 @@ jobs:
       - name: Run tests
         uses: reactivecircus/android-emulator-runner@v2
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           JEV_API_KEY: ${{ secrets.JEV_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
           KITE_RUNNER: ${{ matrix.runner }}
