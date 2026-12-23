@@ -1,6 +1,7 @@
 name: Kite E2E
 
-# AI-driven end-to-end tests (e2e/tests) with Kite, on several emulators at once.
+# AI-driven end-to-end tests (e2e/tests) with Kite, on several emulators at once: `runners` machines with
+# `devices` emulators each, all taking tests from one queue.
 #
 # Secrets (Settings → Secrets and variables → Actions):
 #   ANTHROPIC_API_KEY Claude: Opus plans tests, Haiku picks actions
@@ -23,9 +24,13 @@ on:
           - smoke
           - regression
       runners:
-        description: 'Runners (one emulator each)'
+        description: 'Runners (machines)'
         required: true
         default: '2'
+      devices:
+        description: 'Emulators per runner (a standard runner has 4 CPUs and 16 GB: 3 at most)'
+        required: true
+        default: '1'
 
 concurrency:
   group: kite-e2e-${{ inputs.suite }}-${{ github.ref }}
@@ -33,7 +38,7 @@ concurrency:
 
 env:
   KITE_REPOSITORY: mohammednawas8/kite
-  KITE_VERSION: v0.1.5
+  KITE_VERSION: v0.1.6
   AGENT_DEVICE_VERSION: 0.22.7
   KITE_LABEL: android-${{ inputs.suite }}
   APK_DIR: app/build/outputs/apk/debug   # matches app.path in kite.yaml
@@ -79,12 +84,15 @@ jobs:
       - id: list
         env:
           RUNNERS: ${{ inputs.runners }}
+          DEVICES: ${{ inputs.devices }}
         run: |
           if ! [ "$RUNNERS" -ge 1 ] 2>/dev/null; then echo "::error::runners must be at least 1, not '$RUNNERS'"; exit 1; fi
-          # A runner beyond one per test would boot an emulator and find nothing to do.
+          if ! [ "$DEVICES" -ge 1 ] 2>/dev/null; then echo "::error::devices must be at least 1, not '$DEVICES'"; exit 1; fi
+          # A runner beyond what the tests can fill would boot emulators and find nothing to do.
           TESTS=$(grep -lxF -- "- $KITE_LABEL" e2e/tests/*.yaml | grep -vc '\.plan\.yaml$' || true)
           if [ "$TESTS" -lt 1 ]; then echo "::error::no test in e2e/tests has the label $KITE_LABEL"; exit 1; fi
-          if [ "$RUNNERS" -gt "$TESTS" ]; then echo "::notice::$TESTS tests with label $KITE_LABEL, so $TESTS runners instead of $RUNNERS"; RUNNERS=$TESTS; fi
+          NEEDED=$(( (TESTS + DEVICES - 1) / DEVICES ))
+          if [ "$RUNNERS" -gt "$NEEDED" ]; then echo "::notice::$TESTS tests with label $KITE_LABEL at $DEVICES devices each, so $NEEDED runners instead of $RUNNERS"; RUNNERS=$NEEDED; fi
           echo "runners=$(seq -s, 1 "$RUNNERS" | sed 's/.*/[&]/')" >> "$GITHUB_OUTPUT"
 
   test:
@@ -169,6 +177,7 @@ jobs:
           JEV_API_KEY: ${{ secrets.JEV_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
           KITE_RUNNER: ${{ matrix.runner }}
+          DEVICES: ${{ inputs.devices }}
         with:
           api-level: 35
           arch: x86_64
@@ -176,13 +185,15 @@ jobs:
           profile: pixel_6
           avd-name: kite
           force-avd-creation: false
-          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          # -read-only lets Kite start more copies of this emulator next to it (devices above 1).
+          emulator-options: -read-only -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           disable-animations: true
+          # This emulator is device 1; with devices above 1, Kite starts the others from the same AVD and stops them after.
           # One line: the action runs each line in its own shell. Kite's exit code is kept in a file, because the
           # report job decides whether the run passed, not a single runner.
           # The exit code goes inside the results folder so the artifact holds only that folder: one path keeps
           # report.json shallow enough for `kite report merge` to find.
-          script: kite run --label "$KITE_LABEL" --platform android --serial emulator-5554 --queue github; code=$?; mkdir -p "$RESULTS_DIR"; echo $code > "$RESULTS_DIR/kite-exit-code.txt"
+          script: kite run --label "$KITE_LABEL" --platform android --serial emulator-5554 --device kite --parallel "$DEVICES" --queue github; code=$?; mkdir -p "$RESULTS_DIR"; echo $code > "$RESULTS_DIR/kite-exit-code.txt"
 
       - name: Upload results
         if: always()
