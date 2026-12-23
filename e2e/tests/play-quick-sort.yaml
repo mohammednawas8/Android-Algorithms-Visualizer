@@ -19,10 +19,11 @@ instructions: |-
   - **Sort List**: Tap "Quick Sort" (scroll down if it is not visible; do not scroll if it already is)
   - **Visualizer**: Verify the title is "Quick Sort", "O(nLogn)" is shown at the top right, and the bars are not in order
     (the first bar is 100)
-  - **Visualizer**: Tap the play button (the second icon from the left); it turns into a pause icon
-  - **Visualizer**: Wait, without tapping anything, until the pause icon turns back into a play icon (up to about
-    two minutes). The app switches it back only when the animation has finished, so the play icon showing
-    again proves the bars have stopped moving
+  - **Visualizer**: Tap the play button (the second icon from the left) once, then wait without tapping anything until
+    the play icon is back (up to about two minutes). While the animation runs the button shows a pause icon; the
+    app turns it back into a play icon only when the animation has finished, so the play icon proves the bars have
+    stopped moving. A short animation can finish before the pause icon is ever seen: that is fine. The button also
+    shows a play icon before the tap, so this step is done only once the tap was made and the bars have moved
   - **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:
     5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534
 
