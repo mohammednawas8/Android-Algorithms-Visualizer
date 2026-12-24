@@ -1,0 +1,36 @@
+10:30:32.699  test play-bubble-sort-android on android started
+10:30:32.707  plan: saved plan (llm:gemini-3.5-flash-lite, 5 steps)
+10:30:37.308  reinstall app com.example.algorithmsvisualizer (4594 ms)
+10:30:44.146  launch app (6838 ms)
+10:30:46.464  start recording (2037 ms)
+10:30:46.470  step 1: Tap the 'Sort' card on the home screen | expect: The sort list screen is displayed
+10:30:51.533  step 1 read screen 6 elements (4824 ms)
+10:30:51.998  step 1 pre-check jev scored 0.04 (460 ms)
+10:30:53.104  step 1 decide llm:gemini-3.5-flash-lite -> tap [@e18] OTHER "Sort" (1106 ms)
+10:30:56.373  step 1 action: tap [@e18] OTHER "Sort" -> done (3269 ms)
+10:30:57.553  step 1 read screen 15 elements (1091 ms)
+10:30:57.883  step 1 score jev scored 0.95 (323 ms)
+10:30:57.889  step 1 PASSED (0.95) in 11421 ms
+10:30:57.892  step 2: Tap 'Bubble Sort' in the list | expect: The visualizer screen opens with the title 'Bubble Sort', 'O(n^2)' at the top right, and 12 bars with the first bar being 100
+10:30:59.069  step 2 read screen 15 elements (856 ms)
+10:30:59.316  step 2 pre-check jev scored 0.02 (243 ms)
+10:31:00.781  step 2 decide llm:gemini-3.5-flash-lite -> tap [@e28] OTHER "Bubble Sort is the simplest sorting algorithm that works by repeatedly swapping " (1465 ms)
+10:31:03.626  step 2 action: tap [@e28] OTHER "Bubble Sort is the simplest sorting algorithm that works by repeatedly swapping " -> done (2845 ms)
+10:31:04.756  step 2 read screen 37 elements (1128 ms)
+10:31:36.538  step 2 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.90, between the thresholds]: The visualizer screen successfully opened showing the title 'Bubble Sort', 'O(n^2)' at the top right, and the 12 bars with the first bar being 100. (31782 ms)
+10:31:36.539  step 2 PASSED (1.00) in 38646 ms
+10:31:36.539  step 3: Tap the play button, which is the second icon from the left in the bottom bar | expect: The play button turns into a pause icon and the bars begin moving
+10:31:37.193  step 3 read screen 37 elements (494 ms)
+10:31:37.332  step 3 pre-check jev scored 0.01 (138 ms)
+10:31:38.885  step 3 decide llm:gemini-3.5-flash-lite -> tap [@e50] BUTTON (1553 ms)
+10:31:49.385  step 3 action: tap [@e50] BUTTON -> done (10500 ms)
+10:31:50.444  step 3 read screen 37 elements (1059 ms)
+10:31:52.047  step 3 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.87, between the thresholds]: The play button successfully turned into a pause icon in the bottom bar. (1602 ms)
+10:31:52.047  step 3 PASSED (1.00) in 15508 ms
+10:31:52.047  step 4: Wait for the animation to complete until the bars stop moving | expect: The bars stop moving
+10:31:53.259  step 4 read screen 37 elements (980 ms)
+10:31:53.468  step 4 pre-check jev scored 0.16 (208 ms)
+10:33:03.778  step 4 decide FAILED after 70309 ms: LLM API returned 429 after 3 retries
+10:33:03.779  infra error: Model: LLM API returned 429 after 3 retries
+10:33:05.713  stop recording (1933 ms)
+10:33:07.502  verdict: INFRA_ERROR; Model: LLM API returned 429 after 3 retries after 154 s, 6 paid model calls

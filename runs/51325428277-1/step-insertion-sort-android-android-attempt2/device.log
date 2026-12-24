@@ -1,0 +1,40 @@
+--------- beginning of main
+12-23 11:57:44.105 I/ithmsvisualizer( 5422): Late-enabling -Xcheck:jni
+12-23 11:57:44.144 I/ithmsvisualizer( 5422): Using CollectorTypeCMC GC.
+12-23 11:57:44.145 W/ithmsvisualizer( 5422): Unexpected CPU variant for x86: x86_64.
+12-23 11:57:44.145 W/ithmsvisualizer( 5422): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 11:57:44.315 D/nativeloader( 5422): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 11:57:44.593 D/CompatChangeReporter( 5422): Compat change id reported: 171979766; UID 10212; state: ENABLED
+12-23 11:57:44.604 W/ziparchive( 5422): Unable to open '/data/app/~~BUxhBJKFCcJQkFYBRQ9n-Q==/com.example.algorithmsvisualizer-3pF8qq-P56wZJwMyQPq5yw==/base.dm': No such file or directory
+12-23 11:57:44.604 W/ziparchive( 5422): Unable to open '/data/app/~~BUxhBJKFCcJQkFYBRQ9n-Q==/com.example.algorithmsvisualizer-3pF8qq-P56wZJwMyQPq5yw==/base.dm': No such file or directory
+12-23 11:57:44.804 D/nativeloader( 5422): Configuring clns-7 for other apk /data/app/~~BUxhBJKFCcJQkFYBRQ9n-Q==/com.example.algorithmsvisualizer-3pF8qq-P56wZJwMyQPq5yw==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~BUxhBJKFCcJQkFYBRQ9n-Q==/com.example.algorithmsvisualizer-3pF8qq-P56wZJwMyQPq5yw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 11:57:44.812 V/GraphicsEnvironment( 5422): Currently set values for:
+12-23 11:57:44.812 V/GraphicsEnvironment( 5422):   angle_gl_driver_selection_pkgs=[]
+12-23 11:57:44.812 V/GraphicsEnvironment( 5422):   angle_gl_driver_selection_values=[]
+12-23 11:57:44.812 V/GraphicsEnvironment( 5422): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 11:57:44.813 V/GraphicsEnvironment( 5422): Neither updatable production driver nor prerelease driver is supported.
+12-23 11:57:44.881 W/HWUI    ( 5422): Unknown dataspace 0
+12-23 11:57:45.073 W/ithmsvisualizer( 5422): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 11:57:45.073 W/ithmsvisualizer( 5422): Common causes for lock verification issues are non-optimized dex code
+12-23 11:57:45.073 W/ithmsvisualizer( 5422): and incorrect proguard optimizations.
+12-23 11:57:45.074 W/ithmsvisualizer( 5422): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 11:57:45.074 W/ithmsvisualizer( 5422): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 11:57:45.093 I/EGL_emulation( 5422): Opening libGLESv1_CM_emulation.so
+12-23 11:57:45.093 I/EGL_emulation( 5422): Opening libGLESv2_emulation.so
+12-23 11:57:45.099 W/HWUI    ( 5422): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 11:57:45.165 I/Gralloc4( 5422): mapper 4.x is not supported
+12-23 11:57:45.221 I/ithmsvisualizer( 5422): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 11:57:45.969 I/HWUI    ( 5422): Davey! duration=994ms; Flags=0, FrameTimelineVsyncId=6310, IntendedVsync=151680094164, Vsync=152063427482, InputEventId=0, HandleInputStart=152068193632, AnimationStart=152068194987, PerformTraversalsStart=152461119824, DrawStart=152461200819, FrameDeadline=152096760814, FrameInterval=152067226779, FrameStartTime=16666666, SyncQueued=152478945372, SyncStart=152485066347, IssueDrawCommandsStart=152485096075, SwapBuffers=152580921838, FrameCompleted=152680241145, DequeueBufferDuration=2929, QueueBufferDuration=166270, GpuCompleted=152680241145, SwapBuffersCompleted=152669608346, DisplayPresentTime=0, CommandSubmissionCompleted=152580921838, 
+12-23 11:57:46.889 I/HWUI    ( 5422): Davey! duration=1080ms; Flags=0, FrameTimelineVsyncId=6489, IntendedVsync=152513427464, Vsync=152680094124, InputEventId=0, HandleInputStart=152690573436, AnimationStart=152690575030, PerformTraversalsStart=152754530047, DrawStart=152754587732, FrameDeadline=152730094122, FrameInterval=152682644786, FrameStartTime=16666666, SyncQueued=152981117965, SyncStart=152984134809, IssueDrawCommandsStart=152984171967, SwapBuffers=153470012114, FrameCompleted=153596931809, DequeueBufferDuration=2795, QueueBufferDuration=166125, GpuCompleted=153596931809, SwapBuffersCompleted=153592541308, DisplayPresentTime=0, CommandSubmissionCompleted=153470012114, 
+12-23 11:57:46.913 I/Choreographer( 5422): Skipped 38 frames!  The application may be doing too much work on its main thread.
+12-23 11:57:47.563 D/EGL_emulation( 5422): app_time_stats: avg=443.93ms min=20.18ms max=892.90ms count=5
+[agent-device][mark][2026-12-23T11:57:49.224Z] Kite step 1: On the home screen, tap the 'Sort' card
+12-23 11:57:51.635 D/EGL_emulation( 5422): app_time_stats: avg=4071.89ms min=4071.89ms max=4071.89ms count=1
+[agent-device][mark][2026-12-23T11:57:54.272Z] Kite step 2: In the sort list, tap 'Insertion Sort'
+12-23 11:57:56.305 I/ithmsvisualizer( 5422): Compiler allocated 4219KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+12-23 11:57:56.495 D/EGL_emulation( 5422): app_time_stats: avg=794.54ms min=24.61ms max=4112.66ms count=6
+12-23 11:57:57.509 D/EGL_emulation( 5422): app_time_stats: avg=89.46ms min=43.23ms max=231.59ms count=11
+[agent-device][mark][2026-12-23T11:57:59.375Z] Kite step 3: Tap the 'Description' tab
+12-23 11:58:01.895 D/EGL_emulation( 5422): app_time_stats: avg=2185.23ms min=63.23ms max=4307.22ms count=2
+[agent-device][mark][2026-12-23T11:58:04.177Z] Kite step 4: Note the order of the numbers on the bars from left to right and which bars, if any, are highlighted, then tap 'Next Step' once
+12-23 11:58:06.543 D/EGL_emulation( 5422): app_time_stats: avg=567.04ms min=32.00ms max=4155.38ms count=8

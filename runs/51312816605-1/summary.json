@@ -1,0 +1,127 @@
+{
+  "total" : 9,
+  "passed" : 2,
+  "failed" : 4,
+  "infraErrors" : 3,
+  "passedAfterRetry" : 1,
+  "tests" : [ {
+    "key" : "algorithm-descriptions-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 39849,
+    "reasons" : [ "Model: Model reply had no JSON: {\"action\":\"wait\",\"ref\":\"\",\"more_refs\":[],\"text\":\"\",\"direction\":\"up\",\"confidence\":0.5,\"reasoning\":\"The previous tap already op" ]
+  }, {
+    "key" : "algorithm-descriptions-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 87227,
+    "reasons" : [ "Step 9 failed (score 0.03): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "browse-algorithms-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 59753,
+    "reasons" : [ ]
+  }, {
+    "key" : "complexity-labels-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 62715,
+    "reasons" : [ "Model: Model reply had no JSON: {\"action\":\"wait\",\"ref\":\"\",\"text\":\"1000\",\"" ]
+  }, {
+    "key" : "complexity-labels-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 31494,
+    "reasons" : [ "Step 1 uncertain (score 0.90): model said the step was done, but the score was 0.90" ]
+  }, {
+    "key" : "play-bubble-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 57817,
+    "reasons" : [ "Model: Model reply had no JSON: {\"goal_achieved\":0.85,\"critical_mismatch\":false,\"detail_mismatches\":[\"The screenshot shows the bars in nearly" ]
+  }, {
+    "key" : "play-bubble-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 30402,
+    "reasons" : [ "Model: Model reply had no JSON: {\"action\":\"wait\",\"ref\":\"\",\"more_refs\":[],\"text\":\"\",\"direction\":\"down\",\"confidence\":0.7,\"reasoning\":\"The play" ]
+  }, {
+    "key" : "play-heap-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 94913,
+    "reasons" : [ "Step 4 failed (score 0.80): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "play-heap-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 72143,
+    "reasons" : [ "Model: Model reply had no JSON: {\"goal_achieved\":0.8,\"critical_mismatch\":false,\"detail_mismatches\":[\"The accessibility tree after the step does not list the labels 5, 23 or 25, though the screenshot shows them.\"],\"reasoning\":\"The sc" ]
+  }, {
+    "key" : "play-merge-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 74175,
+    "reasons" : [ "Step 4 failed (score 0.06): expected outcome not reached after 8 actions" ]
+  }, {
+    "key" : "play-merge-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 53117,
+    "reasons" : [ "Step 4 failed (score 0.05): expected outcome not reached after 8 actions" ]
+  }, {
+    "key" : "play-quick-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 86928,
+    "reasons" : [ "Model: Model reply had no JSON: " ]
+  }, {
+    "key" : "play-quick-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 56274,
+    "reasons" : [ ]
+  }, {
+    "key" : "play-selection-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 92370,
+    "reasons" : [ "Model: Model reply had no JSON: {\"goal_achieved\":0.85,\"critical_mismatch\":false,\"detail_mismatches\":[],\"" ]
+  }, {
+    "key" : "play-selection-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 63414,
+    "reasons" : [ "Step 4 failed (score 0.85): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "step-insertion-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 49727,
+    "reasons" : [ "Model: Model reply had no JSON: {\"goal_achieved\":0.5,\"critical_mismatch\":false,\"detail_m" ]
+  }, {
+    "key" : "step-insertion-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 40123,
+    "reasons" : [ "Model: Model reply had no JSON: " ]
+  } ]
+}

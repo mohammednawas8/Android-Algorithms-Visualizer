@@ -1,0 +1,21 @@
+{
+  "key" : "algorithm-descriptions-android",
+  "name" : "Quick, Merge and Heap Sort describe themselves",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\nThe visualizer opens with the \"Code\" tab selected; tap \"Description\" to see the algorithm's explanation.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Quick Sort**: Scroll down if needed and tap \"Quick Sort\", tap the \"Description\" tab, verify the text is about\n  Quick Sort (it picks a pivot and partitions the array), then tap the back arrow\n- **Merge Sort**: Scroll down if needed and tap \"Merge Sort\", tap the \"Description\" tab, verify the text is about\n  Merge Sort (it divides the array into halves and merges them), then tap the back arrow\n- **Heap Sort**: Scroll down if needed and tap \"Heap Sort\", tap the \"Description\" tab, verify the description's\n  heading is \"Heap Sort\" and the text explains Heap Sort (it uses a binary heap). If the heading or text is about\n  Merge Sort or any other algorithm, the step fails\n\nExpected: Each algorithm's Description tab explains that algorithm.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "INFRA_ERROR",
+  "reasons" : [ "Model: Model reply had no JSON: {\"action\":\"wait\",\"ref\":\"\",\"more_refs\":[],\"text\":\"\",\"direction\":\"up\",\"confidence\":0.5,\"reasoning\":\"The previous tap already op" ],
+  "steps" : [ ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "no saved plan (llm:claude-haiku-5-5, 9 steps)",
+  "startedAt" : "2026-12-23T10:48:41.951437189Z",
+  "durationMillis" : 39849,
+  "modelCalls" : 5,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104840/algorithm-descriptions-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104840/algorithm-descriptions-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The report doesn't include the actual failure message, screenshot, or the observed Description text, so I can't say for certain what the app showed. The Heap Sort step is the one most likely to fail: its explicit check that the heading and text aren't Merge Sort's suggests the test author anticipated the Description tab showing stale or mismapped content from the previous algorithm. If the observed heading or text was Merge Sort's, that points to an app bug (wrong content mapped to Heap Sort, or the description not refreshing after navigation). If the element wasn't found, the tab or heading moved, or the text changed, it's more likely a UI change that needs the test updated. To classify it, check the failing step's assertion message and screenshot, then re-run Heap Sort in isolation on a fresh install to see whether the problem depends on the earlier Qu",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104840/algorithm-descriptions-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}

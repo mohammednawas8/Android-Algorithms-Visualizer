@@ -1,0 +1,12 @@
+10:33:39.609  test complexity-labels-android on android started (attempt 2)
+10:33:39.613  plan: saved plan (llm:gemini-3.5-flash-lite, 12 steps)
+10:33:40.819  reinstall app com.example.algorithmsvisualizer (1206 ms)
+10:33:44.351  launch app (3532 ms)
+10:33:45.250  start recording (722 ms)
+10:33:45.251  step 1: Tap the 'Sort' card on the home screen | expect: The list of sorting algorithms is displayed
+10:33:46.234  step 1 read screen 6 elements (854 ms)
+10:33:46.400  step 1 pre-check jev scored 0.04 (165 ms)
+10:34:56.857  step 1 decide FAILED after 70457 ms: LLM API returned 429 after 3 retries
+10:34:56.857  infra error: Model: LLM API returned 429 after 3 retries
+10:34:58.767  stop recording (1910 ms)
+10:35:00.069  verdict: INFRA_ERROR; Model: LLM API returned 429 after 3 retries after 80 s, 1 paid model calls

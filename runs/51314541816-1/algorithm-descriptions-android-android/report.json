@@ -1,0 +1,73 @@
+{
+  "key" : "algorithm-descriptions-android",
+  "name" : "Quick, Merge and Heap Sort describe themselves",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\nThe visualizer opens with the \"Code\" tab selected; tap \"Description\" to see the algorithm's explanation.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Quick Sort**: Scroll down if needed and tap \"Quick Sort\", tap the \"Description\" tab, verify the text is about\n  Quick Sort (it picks a pivot and partitions the array), then tap the back arrow\n- **Merge Sort**: Scroll down if needed and tap \"Merge Sort\", tap the \"Description\" tab, verify the text is about\n  Merge Sort (it divides the array into halves and merges them), then tap the back arrow\n- **Heap Sort**: Scroll down if needed and tap \"Heap Sort\", tap the \"Description\" tab, verify the description's\n  heading is \"Heap Sort\" and the text explains Heap Sort (it uses a binary heap). If the heading or text is about\n  Merge Sort or any other algorithm, the step fails\n\nExpected: Each algorithm's Description tab explains that algorithm.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "FAILED",
+  "reasons" : [ "Step 1 failed (score 0.90): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "On the home screen, tap the 'Sort' card.",
+    "expectedOutcome" : "A list of sorting algorithms opens, showing algorithm names that can be tapped.",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "The step asks to tap the 'Sort' card on the home screen, and @e18 is the 'Sort' label within that card."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "The screen already shows a list of sorting algorithms (Insertion, Selection, Bubble Sort) under a back button, so the page may still be transitioning or the check may have run too early."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "The previous tap already opened a screen listing sorting algorithms, but the check said the outcome isn't confirmed yet, so I'll wait for the transition to settle before acting again."
+    }, {
+      "description" : "press back",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "The current screen lists the individual algorithms, but no 'Sort' card is visible, so the earlier tap likely hit the wrong card; going back to the home screen to find the 'Sort' card."
+    }, {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.7,
+      "escalated" : false,
+      "reasoning" : "The Sort card is visible again on the home screen after going back, so tapping it should open the list of sorting algorithms."
+    } ],
+    "verdict" : "FAILED",
+    "probability" : 0.9,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The screen now shows a scrollable list of sorting algorithms, with tappable titles such as 'Insertion Sort', 'Selection Sort' and 'Bubble Sort', so the Sort card opened the expected list.",
+    "escalations" : 5,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 6.355,
+    "durationMillis" : 46266,
+    "note" : "no progress: the screen stayed the same over 3 actions and the expected outcome is not on it",
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "no saved plan (llm:claude-opus-5-6, 9 steps)",
+  "startedAt" : "2026-12-23T10:57:42.146355275Z",
+  "durationMillis" : 74987,
+  "modelCalls" : 11,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105740/algorithm-descriptions-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105740/algorithm-descriptions-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The step failed because the screen was already past the home screen. The last screenshot shows the sorting algorithm list (Insertion, Selection, and Bubble Sort, with a back arrow), which is the outcome this step expects. The test reported no progress over three actions, so the likely cause is a harness or environment problem: the app wasn't freshly installed, or the test couldn't detect the screen change. It doesn't look like a UI change or an app bug, since the list opened as expected. Because the run stopped at this first step, it tells us nothing about whether Quick, Merge, or Heap Sort descriptions are correct. To fix it, reset the app to a known start state before the run, or make the step check whether the list is already showing before tapping 'Sort'.",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105740/algorithm-descriptions-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}

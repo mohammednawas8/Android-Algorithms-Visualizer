@@ -1,0 +1,120 @@
+{
+  "total" : 9,
+  "passed" : 2,
+  "failed" : 7,
+  "infraErrors" : 0,
+  "passedAfterRetry" : 0,
+  "tests" : [ {
+    "key" : "algorithm-descriptions-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 74987,
+    "reasons" : [ "Step 1 failed (score 0.90): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "algorithm-descriptions-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 34068,
+    "reasons" : [ "Step 1 uncertain (score 0.90): model said the step was done, but the score was 0.90" ]
+  }, {
+    "key" : "browse-algorithms-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 62496,
+    "reasons" : [ ]
+  }, {
+    "key" : "complexity-labels-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 124743,
+    "reasons" : [ ]
+  }, {
+    "key" : "play-bubble-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 109822,
+    "reasons" : [ "Step 4 failed (score 0.90): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "play-bubble-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 83572,
+    "reasons" : [ "Step 4 uncertain (score 0.90): model said the step was done, but the score was 0.90" ]
+  }, {
+    "key" : "play-heap-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 97749,
+    "reasons" : [ "Step 4 failed (score 0.85): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "play-heap-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 66391,
+    "reasons" : [ "Step 4 failed (score 0.85): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "play-merge-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 78149,
+    "reasons" : [ "Step 4 failed (score 0.05): expected outcome not reached after 8 actions" ]
+  }, {
+    "key" : "play-merge-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 53985,
+    "reasons" : [ "Step 4 failed (score 0.05): expected outcome not reached after 8 actions" ]
+  }, {
+    "key" : "play-quick-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 62946,
+    "reasons" : [ "Step 3 failed (score 0.01): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "play-quick-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 57832,
+    "reasons" : [ "Step 4 uncertain (score 0.90): model said the step was done, but the score was 0.90" ]
+  }, {
+    "key" : "play-selection-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 98131,
+    "reasons" : [ "Step 4 failed (score 0.90): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "play-selection-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 52396,
+    "reasons" : [ "Step 4 failed (score 0.85): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "step-insertion-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 101212,
+    "reasons" : [ "Step 4 failed (score 0.40): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "step-insertion-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 49930,
+    "reasons" : [ "Step 4 failed (score 0.50): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  } ]
+}

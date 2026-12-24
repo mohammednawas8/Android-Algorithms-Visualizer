@@ -1,0 +1,21 @@
+{
+  "key" : "play-selection-sort-android",
+  "name" : "Play the Selection Sort animation",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Selection Sort\" (scroll down if it is not visible; do not scroll if it already is)\n- **Visualizer**: Verify the title is \"Selection Sort\", \"O(n^2)\" is shown at the top right, and the bars are not in order\n  (the first bar is 100)\n- **Visualizer**: Tap the play button (the second icon from the left); it turns into a pause icon\n- **Visualizer**: Wait until the bars stop moving (up to about two minutes)\n- **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:\n  5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534\n\nExpected: Playing Selection Sort sorts the bars into ascending order.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "INFRA_ERROR",
+  "reasons" : [ "Model: Model reply had no JSON: {\"goal_achieved\":0.85,\"critical_mismatch\":false,\"detail_mismatches\":[],\"" ],
+  "steps" : [ ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "no saved plan (llm:claude-haiku-5-5, 4 steps)",
+  "startedAt" : "2026-12-23T10:48:52.870077878Z",
+  "durationMillis" : 92370,
+  "modelCalls" : 14,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104851/play-selection-sort-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104851/play-selection-sort-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The report doesn't include the actual failure output (which step failed, the assertion message, or a screenshot), so I can't say what went wrong. To classify it, check which step failed. If the failure is in the home or sort-list navigation, or the title and \"O(n^2)\" check, that points to a UI change, and the test steps or selectors need updating. If",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104851/play-selection-sort-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}

@@ -1,0 +1,61 @@
+10:58:02.058  test step-insertion-sort-android on android started
+10:58:08.062  plan: no saved plan (llm:claude-opus-5-6, 7 steps)
+10:58:12.666  reinstall app com.example.algorithmsvisualizer (4595 ms)
+10:58:21.089  launch app (8421 ms)
+10:58:24.322  start recording (2853 ms)
+10:58:24.334  step 1: On the home screen, tap the 'Sort' group card | expect: A list of sorting algorithms opens and includes 'Insertion Sort'
+10:58:30.263  step 1 read screen 6 elements (5532 ms)
+10:58:30.841  step 1 pre-check jev scored 0.02 (572 ms)
+10:58:31.801  step 1 decide llm:claude-haiku-5-5 -> tap [@e18] OTHER "Sort" (959 ms)
+10:58:34.888  step 1 action: tap [@e18] OTHER "Sort" -> done (3086 ms)
+10:58:36.437  step 1 read screen 15 elements (1450 ms)
+10:58:36.790  step 1 score jev scored 0.97 (343 ms)
+10:58:36.801  step 1 PASSED (0.97) in 12469 ms
+10:58:36.802  step 2: In the sort list, tap 'Insertion Sort' | expect: The visualizer opens with the title 'Insertion Sort', the 'Code' tab is selected and shows source code for insertion sort, and the bottom bar shows minus, play, plus, a back-step arrow and a 'Next Step' button
+10:58:38.785  step 2 read screen 15 elements (1644 ms)
+10:58:39.116  step 2 pre-check jev scored 0.04 (329 ms)
+10:58:40.761  step 2 decide llm:claude-haiku-5-5 -> tap [@e19] OTHER "Insertion Sort" (1645 ms)
+10:58:44.224  step 2 action: tap [@e19] OTHER "Insertion Sort" -> done (3463 ms)
+10:58:45.272  step 2 read screen 38 elements (1048 ms)
+10:58:45.483  step 2 score jev scored 0.95 (210 ms)
+10:58:45.485  step 2 PASSED (0.95) in 8683 ms
+10:58:45.485  step 3: Tap the 'Description' tab | expect: The description text is about insertion sort and mentions sorting playing cards in your hands
+10:58:46.855  step 3 read screen 38 elements (1032 ms)
+10:58:47.065  step 3 pre-check jev scored 0.03 (209 ms)
+10:58:48.832  step 3 decide llm:claude-haiku-5-5 -> tap [@e43] OTHER "Description" (1767 ms)
+10:58:50.953  step 3 action: tap [@e43] OTHER "Description" -> done (2120 ms)
+10:58:52.344  step 3 read screen 38 elements (1391 ms)
+10:58:53.168  step 3 score jev scored 0.98 (823 ms)
+10:58:53.170  step 3 PASSED (0.98) in 7685 ms
+10:58:53.170  step 4: Note the order of the numbers on the bars and any highlighting, then tap 'Next Step' once | expect: The visualizer is still on 'Insertion Sort' with the numbered bars visible, and the animation has advanced to the first step
+10:58:54.501  step 4 read screen 38 elements (948 ms)
+10:58:54.735  step 4 pre-check jev scored 0.16 (233 ms)
+10:58:56.054  step 4 decide llm:claude-haiku-5-5 -> tap [@e55] OTHER "Next Step" (1319 ms)
+10:58:58.560  step 4 action: tap [@e55] OTHER "Next Step" -> done (2506 ms)
+10:58:59.484  step 4 read screen 38 elements (923 ms)
+10:59:03.757  step 4 score llm:claude-haiku-5-5 scored 0.40 [escalated: jev scored 0.65, between the thresholds]: The title 'Insertion Sort' and the numbered bars remain visible, but the screenshot looks the same as the pre-tap state, so the advance to step one is not clearly shown. (4273 ms)
+10:59:05.391  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (1632 ms)
+10:59:06.391  step 4 action: wait 1000ms -> done (1000 ms)
+10:59:07.641  step 4 read screen 38 elements (1249 ms)
+10:59:10.738  step 4 score llm:claude-haiku-5-5 scored 0.70 [escalated: jev scored 0.69, between the thresholds]: The title 'Insertion Sort' and the numbered bars remain visible, and the bar values changed between the before and after trees (the third bar went from '80' to '120'), which suggests the animation advanced one step. (3096 ms)
+10:59:13.617  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (2879 ms)
+10:59:14.617  step 4 action: wait 1000ms -> done (1000 ms)
+10:59:15.594  step 4 read screen 38 elements (975 ms)
+10:59:18.505  step 4 score llm:claude-haiku-5-5 scored 0.75 [escalated: jev scored 0.65, between the thresholds]: The title 'Insertion Sort' and the numbered bars remain visible, and the bar label at e24 changed from '80' to '120', which shows the animation advanced. (2911 ms)
+10:59:20.257  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (1752 ms)
+10:59:21.257  step 4 action: wait 1000ms -> done (1000 ms)
+10:59:21.899  step 4 read screen 38 elements (642 ms)
+10:59:24.747  step 4 score llm:claude-haiku-5-5 scored 0.30 [escalated: jev scored 0.48, between the thresholds]: The title 'Insertion Sort' and the numbered bars remain visible, but the bar values and order match the starting state with no highlighting, so the advance to the first step is not evidenced. (2847 ms)
+10:59:27.100  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (2352 ms)
+10:59:28.101  step 4 action: wait 1000ms -> done (1000 ms)
+10:59:28.737  step 4 read screen 38 elements (636 ms)
+10:59:31.921  step 4 score llm:claude-haiku-5-5 scored 0.30 [escalated: jev scored 0.56, between the thresholds]: The title 'Insertion Sort' and the numbered bars remain visible, but the bar values and order (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64) look the same as before the tap, so the advance is unproven. (3184 ms)
+10:59:33.678  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (1756 ms)
+10:59:34.678  step 4 action: wait 1000ms -> done (1000 ms)
+10:59:35.296  step 4 read screen 38 elements (617 ms)
+10:59:39.007  step 4 score llm:claude-haiku-5-5 scored 0.40 [escalated: jev scored 0.51, between the thresholds]: The 'Insertion Sort' title and numbered bars remain visible after tapping 'Next Step', but the bar arrangement (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64) shows no clear step change, so advancement is ambiguous. (3711 ms)
+10:59:39.008  step 4 FAILED (0.40): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it in 45838 ms
+10:59:39.008  step 4 MAJOR: no progress: the screen stayed the same over 3 actions and the expected outcome is not on it
+10:59:39.013  stopped: Stopped after step 4
+10:59:41.042  stop recording (2029 ms)
+10:59:43.264  verdict: FAILED; Step 4 failed (score 0.40): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it after 101 s, 15 paid model calls

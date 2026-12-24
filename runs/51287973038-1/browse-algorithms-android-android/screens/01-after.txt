@@ -1,0 +1,15 @@
+[@e10] OTHER id=android:id/content
+[@e14] BUTTON
+[@e15] OTHER "Back"
+[@e17] OTHER
+[@e18] OTHER "Insertion Sort"
+[@e19] OTHER "Insertion Sort"
+[@e20] OTHER "Insertion sort is a simple sorting algorithm that works similar to the way you s"
+[@e21] OTHER
+[@e22] OTHER "Selection Sort"
+[@e23] OTHER "Selection Sort"
+[@e24] OTHER "The selection sort algorithm sorts an array by repeatedly finding the minimum el"
+[@e25] OTHER
+[@e26] OTHER "Bubble Sort"
+[@e27] OTHER "Bubble Sort"
+[@e28] OTHER "Bubble Sort is the simplest sorting algorithm that works by repeatedly swapping "

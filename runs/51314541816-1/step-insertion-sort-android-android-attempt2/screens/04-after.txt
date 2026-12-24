@@ -1,0 +1,38 @@
+[@e10] OTHER id=android:id/content
+[@e16] BUTTON
+[@e17] OTHER "Back"
+[@e18] OTHER "Insertion Sort"
+[@e19] OTHER "O(n^2)"
+[@e20] OTHER "100"
+[@e21] OTHER
+[@e22] OTHER "120"
+[@e23] OTHER
+[@e24] OTHER "120"
+[@e25] OTHER
+[@e26] OTHER "55"
+[@e27] OTHER
+[@e28] OTHER "40"
+[@e29] OTHER
+[@e30] OTHER
+[@e31] OTHER
+[@e32] OTHER "320"
+[@e33] OTHER
+[@e34] OTHER "80"
+[@e35] OTHER
+[@e36] OTHER
+[@e37] OTHER "534"
+[@e38] OTHER
+[@e39] OTHER "64"
+[@e40] OTHER
+[@e42] OTHER
+[@e43] OTHER "Description"
+[@e44] OTHER
+[@e45] OTHER "Code"
+[@e47] OTHER
+[@e48] OTHER "Insertion sort :  is a simple sorting algorithm that works similar to the way yo"
+[@e50] BUTTON
+[@e51] BUTTON
+[@e52] BUTTON
+[@e53] BUTTON
+[@e54] BUTTON
+[@e55] OTHER "Next Step"

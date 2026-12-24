@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-23T11:56:56.035Z",
+  "events": [
+    {
+      "kind": "tap",
+      "tMs": 8899,
+      "x": 540,
+      "y": 415,
+      "referenceWidth": 1080,
+      "referenceHeight": 2400
+    },
+    {
+      "kind": "tap",
+      "tMs": 15667,
+      "x": 540,
+      "y": 1356,
+      "referenceWidth": 1080,
+      "referenceHeight": 2400
+    },
+    {
+      "kind": "tap",
+      "tMs": 23859,
+      "x": 260,
+      "y": 2239,
+      "referenceWidth": 1080,
+      "referenceHeight": 2400
+    }
+  ]
+}

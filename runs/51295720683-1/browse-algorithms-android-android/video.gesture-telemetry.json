@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-23T09:21:10.114Z",
+  "events": [
+    {
+      "kind": "tap",
+      "tMs": 7473,
+      "x": 540,
+      "y": 415,
+      "referenceWidth": 1080,
+      "referenceHeight": 2400
+    },
+    {
+      "kind": "scroll",
+      "tMs": 37695,
+      "x": 540,
+      "y": 1920,
+      "x2": 540,
+      "y2": 480,
+      "referenceWidth": 1080,
+      "referenceHeight": 2400,
+      "durationMs": 300,
+      "contentDirection": "down",
+      "pixels": 1440
+    },
+    {
+      "kind": "scroll",
+      "tMs": 43107,
+      "x": 540,
+      "y": 1920,
+      "x2": 540,
+      "y2": 480,
+      "referenceWidth": 1080,
+      "referenceHeight": 2400,
+      "durationMs": 300,
+      "contentDirection": "down",
+      "pixels": 1440
+    },
+    {
+      "kind": "scroll",
+      "tMs": 56007,
+      "x": 540,
+      "y": 1920,
+      "x2": 540,
+      "y2": 480,
+      "referenceWidth": 1080,
+      "referenceHeight": 2400,
+      "durationMs": 300,
+      "contentDirection": "down",
+      "pixels": 1440
+    },
+    {
+      "kind": "tap",
+      "tMs": 85127,
+      "x": 63,
+      "y": 165,
+      "referenceWidth": 1080,
+      "referenceHeight": 2400
+    }
+  ]
+}

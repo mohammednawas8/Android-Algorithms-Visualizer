@@ -1,0 +1,132 @@
+<!doctype html><html><head><meta charset=utf-8><title>Quick, Merge and Heap Sort describe themselves</title><style>
+        body{font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:24px;color:#1d1d1f;max-width:1200px}
+        h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:24px 0 8px}
+        .meta{color:#666} .badge{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:600;font-size:12px}
+        .PASSED{background:#e3f6e8;color:#1a7f37} .FAILED{background:#fde8e8;color:#b42318} .INFRA_ERROR,.UNCERTAIN{background:#fff4e0;color:#9a5b00}
+        table{border-collapse:collapse;width:100%} th,td{border-bottom:1px solid #eee;padding:8px;text-align:left;vertical-align:top}
+        th{font-size:12px;color:#666;font-weight:600} img{max-width:140px;border:1px solid #ddd;border-radius:6px}
+        .ai{background:#f4f6fb;border-left:3px solid #7a8bd1;padding:10px 14px;margin:12px 0} ul{margin:4px 0;padding-left:18px}
+        code{background:#f3f3f3;padding:1px 4px;border-radius:4px}
+        [role=tablist]{display:flex;gap:4px;border-bottom:1px solid #ddd;margin-top:20px}
+        [role=tab]{font:inherit;font-weight:600;padding:8px 16px;border:0;border-bottom:2px solid transparent;background:none;color:#666;cursor:pointer}
+        [role=tab][aria-selected=true]{color:#1d1d1f;border-bottom-color:#7a8bd1} [role=tab]:focus-visible{outline:2px solid #7a8bd1}
+        .WARN{background:#fff0d9;color:#8a4b00} .minor{background:#fff0d9;color:#8a4b00;border-left:3px solid #f59e0b;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .major{background:#fde8e8;color:#b42318;border-left:3px solid #b42318;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .failed-step{background:#fff5f5} .failed-step.flash{outline:2px solid #b42318}
+        .failpart{color:#b42318;background:#fde8e8;text-decoration:none;border-radius:3px;cursor:pointer} .failpart:hover{text-decoration:underline}
+        .logbar{display:flex;gap:12px;align-items:center;margin:8px 0} #log-search{flex:1;max-width:420px;font:inherit;padding:6px 10px;border:1px solid #ccc;border-radius:6px}
+        #log-download{font:inherit;font-weight:600;padding:6px 14px;border:1px solid #7a8bd1;border-radius:6px;background:#f4f6fb;cursor:pointer}
+        #log-view{max-height:70vh;overflow:auto} mark{background:#ffe58a}
+        .instructions{white-space:pre-wrap;font:13px/1.6 ui-monospace,Menlo,monospace;background:#f7f7f8;padding:16px;border-radius:8px}
+    /*kite-nav*/
+.kn{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  margin:-24px -24px 20px;padding:12px 24px;background:#fff;border-bottom:1px solid #e6e8ef;
+  font:14px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 1px 3px rgba(20,30,60,.05)}
+.kn .brand{font-weight:700;color:#5b6cc9;text-decoration:none;letter-spacing:.2px}
+.kn .crumbs{display:flex;gap:8px;align-items:center;color:#8a8fa3;min-width:0}
+.kn .crumbs a{color:#3b4260;text-decoration:none} .kn .crumbs a:hover{text-decoration:underline}
+.kn .crumbs .here{color:#1d1d1f;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+.kn .pager{margin-left:auto;display:flex;gap:8px}
+.kn .pager a,.kn .pager span{padding:6px 12px;border:1px solid #d9dcea;border-radius:8px;text-decoration:none;color:#3b4260;font-weight:600}
+.kn .pager a:hover{border-color:#5b6cc9;color:#5b6cc9} .kn .pager span{opacity:.35}
+</style></head><body><nav class=kn><a class=brand href='../../../index.html'>Kite</a><div class=crumbs><a href='../../../index.html'>All runs</a> <span>›</span> <a href='../index.html'>Run 51309364611 · regression</a> <span>›</span> <span class=here>Quick, Merge and Heap Sort describe themselves (1/17)</span></div><div class=pager><span>← Prev</span><a href='../algorithm-descriptions-android-android-attempt2/report.html' title='Next test (→)'>Next →</a></div></nav><script>addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')location.href='../algorithm-descriptions-android-android-attempt2/report.html';})</script><h1>Quick, Merge and Heap Sort describe themselves <span class='badge INFRA_ERROR'>INFRA_ERROR</span></h1><div class=meta><code>algorithm-descriptions-android</code> · android · emulator-5554 · app local · 214s · 9 paid model calls · plan: no saved plan (llm:gemini-3.5-flash-lite, 9 steps) · 2026-12-23T10:30:33.763319045Z</div><h2>Why</h2><ul><li>Model: LLM API returned 429 after 3 retries</li></ul><div class=ai><b>AI explanation</b> (advice only, does not affect the result)<br>Could not generate an explanation: LLM API returned 429 after 3 retries</div><div role=tablist><button role=tab id=tab-run aria-selected=true aria-controls=panel-run>Run</button><button role=tab id=tab-instructions aria-selected=false aria-controls=panel-instructions>Instructions</button><button role=tab id=tab-logs aria-selected=false aria-controls=panel-logs>Logs</button></div><div role=tabpanel id=panel-run aria-labelledby=tab-run><h2>Video</h2><video controls width=360 src='video.mp4'></video> <video controls width=360 src='video.part-002.mp4'></video> <h2>Steps</h2><table><tr><th>#</th><th>Step</th><th>Actions</th><th>Score</th><th>Result</th><th>Before</th><th>After</th></tr></table></div><div role=tabpanel id=panel-instructions aria-labelledby=tab-instructions hidden><h2>Instructions</h2><pre class=instructions># Setup Instructions:
+
+The app is freshly installed. It opens on a home screen with one group card, &quot;Sort&quot;. The visualizer screen shows
+12 bars with numbers on them (the bar for 5 is very short), two tabs (&quot;Description&quot; and &quot;Code&quot;), and a bottom bar
+with icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a
+&quot;Next Step&quot; button.
+
+The visualizer opens with the &quot;Code&quot; tab selected; tap &quot;Description&quot; to see the algorithm's explanation.
+
+# Test:
+
+- **Home Screen**: Tap the &quot;Sort&quot; card
+- **Quick Sort**: Scroll down if needed and tap &quot;Quick Sort&quot;, tap the &quot;Description&quot; tab, verify the text is about
+  Quick Sort (it picks a pivot and partitions the array), then tap the back arrow
+- **Merge Sort**: Scroll down if needed and tap &quot;Merge Sort&quot;, tap the &quot;Description&quot; tab, verify the text is about
+  Merge Sort (it divides the array into halves and merges them), then tap the back arrow
+- **Heap Sort**: Scroll down if needed and tap &quot;Heap Sort&quot;, tap the &quot;Description&quot; tab, verify the description's
+  heading is &quot;Heap Sort&quot; and the text explains Heap Sort (it uses a binary heap). If the heading or text is about
+  Merge Sort or any other algorithm, the step fails
+
+Expected: Each algorithm's Description tab explains that algorithm.
+</pre></div><div role=tabpanel id=panel-logs aria-labelledby=tab-logs hidden data-title='Quick, Merge and Heap Sort describe themselves' data-key='algorithm-descriptions-android' data-verdict='INFRA_ERROR' data-started='2026-12-23T10:30:33.763319045Z'><h2>Device logs</h2><div class=logbar><input id=log-search type=search placeholder='Search the device logs' aria-label='Search the device logs'> <span id=log-count class=meta aria-live=polite></span> <button id=log-download type=button title='Saves the lines shown below as a Markdown file'>Download .md</button></div><pre id=log-view class=instructions></pre><textarea id=log-data hidden>--------- beginning of main
+12-23 10:30:43.740 I/ithmsvisualizer( 3015): Late-enabling -Xcheck:jni
+12-23 10:30:43.769 I/ithmsvisualizer( 3015): Using CollectorTypeCMC GC.
+12-23 10:30:43.769 W/ithmsvisualizer( 3015): Unexpected CPU variant for x86: x86_64.
+12-23 10:30:43.769 W/ithmsvisualizer( 3015): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 10:30:43.830 D/nativeloader( 3015): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 10:30:43.887 D/CompatChangeReporter( 3015): Compat change id reported: 171979766; UID 10209; state: ENABLED
+12-23 10:30:43.962 W/ziparchive( 3015): Unable to open '/data/app/~~zb4OeF14IAAGlp3iS3Lkkg==/com.example.algorithmsvisualizer-3M8Fea7xKqTPpj-rtwLF0Q==/base.dm': No such file or directory
+12-23 10:30:43.964 W/ziparchive( 3015): Unable to open '/data/app/~~zb4OeF14IAAGlp3iS3Lkkg==/com.example.algorithmsvisualizer-3M8Fea7xKqTPpj-rtwLF0Q==/base.dm': No such file or directory
+12-23 10:30:44.510 D/nativeloader( 3015): Configuring clns-7 for other apk /data/app/~~zb4OeF14IAAGlp3iS3Lkkg==/com.example.algorithmsvisualizer-3M8Fea7xKqTPpj-rtwLF0Q==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~zb4OeF14IAAGlp3iS3Lkkg==/com.example.algorithmsvisualizer-3M8Fea7xKqTPpj-rtwLF0Q==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 10:30:44.519 V/GraphicsEnvironment( 3015): Currently set values for:
+12-23 10:30:44.519 V/GraphicsEnvironment( 3015):   angle_gl_driver_selection_pkgs=[]
+12-23 10:30:44.519 V/GraphicsEnvironment( 3015):   angle_gl_driver_selection_values=[]
+12-23 10:30:44.519 V/GraphicsEnvironment( 3015): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 10:30:44.519 V/GraphicsEnvironment( 3015): Neither updatable production driver nor prerelease driver is supported.
+12-23 10:30:44.780 W/HWUI    ( 3015): Unknown dataspace 0
+12-23 10:30:45.197 W/ithmsvisualizer( 3015): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:30:45.197 W/ithmsvisualizer( 3015): Common causes for lock verification issues are non-optimized dex code
+12-23 10:30:45.197 W/ithmsvisualizer( 3015): and incorrect proguard optimizations.
+12-23 10:30:45.197 W/ithmsvisualizer( 3015): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:30:45.197 W/ithmsvisualizer( 3015): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:30:45.291 I/EGL_emulation( 3015): Opening libGLESv1_CM_emulation.so
+12-23 10:30:45.292 I/EGL_emulation( 3015): Opening libGLESv2_emulation.so
+12-23 10:30:45.332 W/HWUI    ( 3015): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 10:30:45.413 I/Gralloc4( 3015): mapper 4.x is not supported
+12-23 10:30:45.482 I/ithmsvisualizer( 3015): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 10:30:45.625 I/Choreographer( 3015): Skipped 41 frames!  The application may be doing too much work on its main thread.
+12-23 10:30:45.644 I/HWUI    ( 3015): Davey! duration=830ms; Flags=1, FrameTimelineVsyncId=3416, IntendedVsync=57546764596, Vsync=57546764596, InputEventId=0, HandleInputStart=57558085706, AnimationStart=57558089720, PerformTraversalsStart=57558092158, DrawStart=58194709635, FrameDeadline=57563431262, FrameInterval=57558063897, FrameStartTime=16666666, SyncQueued=58201234551, SyncStart=58204338523, IssueDrawCommandsStart=58204672942, SwapBuffers=58225005434, FrameCompleted=58380245741, DequeueBufferDuration=4408, QueueBufferDuration=405406, GpuCompleted=58380245741, SwapBuffersCompleted=58369170283, DisplayPresentTime=0, CommandSubmissionCompleted=58225005434, 
+12-23 10:30:46.549 I/HWUI    ( 3015): Davey! duration=1583ms; Flags=0, FrameTimelineVsyncId=3452, IntendedVsync=57680097924, Vsync=58363431230, InputEventId=0, HandleInputStart=58377990135, AnimationStart=58377991344, PerformTraversalsStart=59003502836, DrawStart=59003611891, FrameDeadline=58413431228, FrameInterval=58377731125, FrameStartTime=16666666, SyncQueued=59033344373, SyncStart=59033369858, IssueDrawCommandsStart=59033393983, SwapBuffers=59164213456, FrameCompleted=59263629387, DequeueBufferDuration=4620, QueueBufferDuration=4177583, GpuCompleted=59263629387, SwapBuffersCompleted=59255843969, DisplayPresentTime=0, CommandSubmissionCompleted=59164213456, 
+12-23 10:30:47.608 D/EGL_emulation( 3015): app_time_stats: avg=495.27ms min=49.33ms max=989.93ms count=4
+12-23 10:30:47.612 I/Choreographer( 3015): Skipped 48 frames!  The application may be doing too much work on its main thread.
+12-23 10:30:47.651 I/HWUI    ( 3015): Davey! duration=900ms; Flags=0, FrameTimelineVsyncId=3800, IntendedVsync=59463431186, Vsync=59463431186, InputEventId=0, HandleInputStart=59463712665, AnimationStart=59463714053, PerformTraversalsStart=59474998186, DrawStart=59475046610, FrameDeadline=59480097852, FrameInterval=59463705374, FrameStartTime=16666666, SyncQueued=59526026889, SyncStart=59526634400, IssueDrawCommandsStart=59526674952, SwapBuffers=60193872418, FrameCompleted=60364755018, DequeueBufferDuration=4040, QueueBufferDuration=453498, GpuCompleted=60364755018, SwapBuffersCompleted=60361411435, DisplayPresentTime=0, CommandSubmissionCompleted=60193872418, 
+[agent-device][mark][2026-12-23T10:30:52.357Z] Kite step 1: Tap the 'Sort' card on the home screen
+12-23 10:30:57.185 D/EGL_emulation( 3015): app_time_stats: avg=4788.06ms min=42.97ms max=9533.14ms count=2
+12-23 10:31:01.304 D/EGL_emulation( 3015): app_time_stats: avg=4117.87ms min=4117.87ms max=4117.87ms count=1
+12-23 10:31:01.942 I/HWUI    ( 3015): Davey! duration=713ms; Flags=0, FrameTimelineVsyncId=4250, IntendedVsync=73880097276, Vsync=74046763936, InputEventId=0, HandleInputStart=74060983882, AnimationStart=74060985261, PerformTraversalsStart=74069635909, DrawStart=74069678328, FrameDeadline=74146763932, FrameInterval=74059479017, FrameStartTime=16666666, SyncQueued=74070620861, SyncStart=74107633527, IssueDrawCommandsStart=74107763750, SwapBuffers=74533663483, FrameCompleted=74630269208, DequeueBufferDuration=2922, QueueBufferDuration=188788, GpuCompleted=74630269208, SwapBuffersCompleted=74618055272, DisplayPresentTime=0, CommandSubmissionCompleted=74533663483, 
+12-23 10:31:02.501 I/ithmsvisualizer( 3015): Background concurrent mark compact GC freed 3309KB AllocSpace bytes, 2(44KB) LOS objects, 49% free, 4381KB/8762KB, paused 225us,7.213ms total 120.856ms
+12-23 10:31:36.981 I/ithmsvisualizer( 3015): Compiler allocated 4219KB to compile void android.widget.TextView.&lt;init&gt;(android.content.Context, android.util.AttributeSet, int, int)
+12-23 10:31:37.171 D/EGL_emulation( 3015): app_time_stats: avg=7166.18ms min=41.28ms max=35061.14ms count=5
+12-23 10:31:38.215 D/EGL_emulation( 3015): app_time_stats: avg=89.74ms min=21.34ms max=259.75ms count=11
+12-23 10:31:41.443 D/EGL_emulation( 3015): app_time_stats: avg=1613.37ms min=76.17ms max=3150.56ms count=2
+12-23 10:31:41.996 I/ithmsvisualizer( 3015): Background concurrent mark compact GC freed 3540KB AllocSpace bytes, 6(128KB) LOS objects, 49% free, 5565KB/10MB, paused 566us,4.124ms total 571.821ms
+12-23 10:31:46.552 D/EGL_emulation( 3015): app_time_stats: avg=632.13ms min=30.28ms max=4524.17ms count=8
+12-23 10:31:47.576 D/EGL_emulation( 3015): app_time_stats: avg=67.23ms min=24.74ms max=148.52ms count=13
+12-23 10:32:16.053 D/EGL_emulation( 3015): app_time_stats: avg=28434.32ms min=28434.32ms max=28434.32ms count=1
+12-23 10:32:45.586 D/EGL_emulation( 3015): app_time_stats: avg=3687.92ms min=37.94ms max=28948.16ms count=8
+12-23 10:32:46.659 D/EGL_emulation( 3015): app_time_stats: avg=68.99ms min=11.14ms max=145.13ms count=14
+12-23 10:32:50.220 D/EGL_emulation( 3015): app_time_stats: avg=3559.83ms min=3559.83ms max=3559.83ms count=1
+12-23 10:32:50.761 I/ithmsvisualizer( 3015): Background concurrent mark compact GC freed 3864KB AllocSpace bytes, 6(152KB) LOS objects, 49% free, 5161KB/10MB, paused 200us,2.091ms total 143.515ms
+</textarea><p class=meta>Files: <a href='device.log'>device.log</a> · <a href='run.log'>run.log</a> (Kite's own log of the run)</p></div><p class=meta>Raw data: <a href='report.json'>report.json</a> · <a href='actions.jsonl'>actions.jsonl</a></p><script>
+        const tabs=[...document.querySelectorAll('[role=tab]')];
+        const show=t=>tabs.forEach(o=>{const on=o===t;o.setAttribute('aria-selected',on);
+          document.getElementById(o.getAttribute('aria-controls')).hidden=!on});
+        tabs.forEach(t=>t.onclick=()=>show(t));
+        const linked=tabs.find(t=>'#'+t.id.replace('tab-','')===location.hash);if(linked)show(linked);
+        document.querySelectorAll('.failpart').forEach(a=>a.onclick=e=>{e.preventDefault();show(tabs[0]);
+          const row=document.getElementById('step-'+a.dataset.step);if(!row)return;
+          row.scrollIntoView({block:'center'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),2500)});
+        const logData=document.getElementById('log-data');
+        if(logData){
+          const lines=logData.value.split('\n'),view=document.getElementById('log-view'),count=document.getElementById('log-count'),
+            box=document.getElementById('log-search'),panel=document.getElementById('panel-logs'),MAX=5000;
+          const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+          const mark=(line,q)=>{let out='',low=line.toLowerCase(),i=0,j;
+            while((j=low.indexOf(q,i))>=0){out+=esc(line.slice(i,j))+'<mark>'+esc(line.slice(j,j+q.length))+'</mark>';i=j+q.length}
+            return out+esc(line.slice(i))};
+          let shown=lines;
+          const render=()=>{const q=box.value.trim().toLowerCase();
+            shown=q?lines.filter(l=>l.toLowerCase().includes(q)):lines;
+            view.innerHTML=shown.slice(0,MAX).map(l=>q?mark(l,q):esc(l)).join('\n');
+            count.textContent=(q?shown.length+' of '+lines.length+' lines match':lines.length+' lines')+(shown.length>MAX?' (first '+MAX+' shown; the download has them all)':'')};
+          let timer;box.oninput=()=>{clearTimeout(timer);timer=setTimeout(render,150)};
+          render();
+          document.getElementById('log-download').onclick=()=>{const q=box.value.trim(),d=panel.dataset,fence='````';
+            const md='# Device logs: '+d.title+'\n\n- Test: `'+d.key+'`\n- Result: '+d.verdict+'\n- Run started: '+d.started+
+              '\n- Lines: '+shown.length+(q?' of '+lines.length+' (search: "'+q+'")':'')+'\n\n'+fence+'text\n'+shown.join('\n')+'\n'+fence+'\n';
+            const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));
+            a.download=d.key+'-device-logs.md';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+        }
+    </script></body></html>

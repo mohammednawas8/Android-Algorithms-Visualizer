@@ -1,0 +1,29 @@
+{
+  "total" : 2,
+  "passed" : 1,
+  "failed" : 1,
+  "infraErrors" : 0,
+  "passedAfterRetry" : 0,
+  "tests" : [ {
+    "key" : "browse-algorithms-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 135806,
+    "reasons" : [ "Step 5 failed (score 0.10): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "browse-algorithms-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 88077,
+    "reasons" : [ "Step 5 failed (score 0.11): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ]
+  }, {
+    "key" : "play-bubble-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 95898,
+    "reasons" : [ ]
+  } ]
+}

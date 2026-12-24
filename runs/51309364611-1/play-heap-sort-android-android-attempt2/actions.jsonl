@@ -1,0 +1,2 @@
+{"step":1,"action":"tap [@e17] OTHER","elementKey":"other:","text":null,"result":"done","model":"llm:gemini-3.5-flash-lite","confidence":1.0,"escalated":false,"at":"2026-12-23T10:33:33.200533363Z","videoOffsetSeconds":30.088,"durationMillis":1935}
+{"step":2,"action":"scroll down","elementKey":null,"text":null,"result":"done","model":"llm:gemini-3.5-flash-lite","confidence":0.9,"escalated":false,"at":"2026-12-23T10:33:40.828968259Z","videoOffsetSeconds":37.894,"durationMillis":2113}

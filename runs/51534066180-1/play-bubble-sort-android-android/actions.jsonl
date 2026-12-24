@@ -1,0 +1,7 @@
+{"step":1,"action":"tap [@e18] OTHER \"Sort\"","elementKey":"other:Sort","result":"done","model":"llm:claude-haiku-5-5","confidence":0.9,"escalated":false,"at":"2026-12-24T07:19:23.458Z","videoOffsetSeconds":6.519475708,"durationMillis":2352}
+{"step":2,"action":"tap [@e26] OTHER \"Bubble Sort\"","elementKey":"other:Bubble Sort","result":"done","model":"llm:claude-haiku-5-5","confidence":0.9,"escalated":false,"at":"2026-12-24T07:19:29.345Z","videoOffsetSeconds":13.077439275,"durationMillis":3023}
+{"step":3,"action":"tap [@e50] BUTTON","elementKey":"button:","result":"done","model":"llm:claude-haiku-5-5","confidence":0.8,"escalated":false,"at":"2026-12-24T07:19:37.402Z","videoOffsetSeconds":29.191162305,"durationMillis":11079}
+{"step":3,"action":"wait 1000ms","result":"done","model":"llm:claude-haiku-5-5","confidence":0.6,"escalated":false,"at":"2026-12-24T07:19:54.710Z","videoOffsetSeconds":36.420109711,"durationMillis":1001}
+{"step":3,"action":"wait 1000ms","result":"done","model":"llm:claude-haiku-5-5","confidence":0.8,"escalated":false,"at":"2026-12-24T07:19:58.580Z","videoOffsetSeconds":40.290578272,"durationMillis":1001}
+{"step":3,"action":"wait 1000ms","result":"done","model":"llm:claude-haiku-5-5","confidence":0.8,"escalated":false,"at":"2026-12-24T07:20:02.840Z","videoOffsetSeconds":44.549961993,"durationMillis":1000}
+{"step":3,"action":"wait 1000ms","result":"done","model":"llm:claude-haiku-5-5","confidence":0.8,"escalated":false,"at":"2026-12-24T07:20:06.959Z","videoOffsetSeconds":48.670970142,"durationMillis":1002}

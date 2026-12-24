@@ -1,0 +1,83 @@
+--------- beginning of main
+12-23 10:57:50.845 I/ithmsvisualizer( 3046): Late-enabling -Xcheck:jni
+12-23 10:57:51.059 I/ithmsvisualizer( 3046): Using CollectorTypeCMC GC.
+12-23 10:57:51.060 W/ithmsvisualizer( 3046): Unexpected CPU variant for x86: x86_64.
+12-23 10:57:51.060 W/ithmsvisualizer( 3046): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 10:57:51.069 D/nativeloader( 3046): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 10:57:51.134 D/CompatChangeReporter( 3046): Compat change id reported: 171979766; UID 10209; state: ENABLED
+12-23 10:57:51.249 W/ziparchive( 3046): Unable to open '/data/app/~~N-G3-WZbH7nsLICC5OtQNg==/com.example.algorithmsvisualizer-EfDfyjaG4cFR4iTWcrYX2g==/base.dm': No such file or directory
+12-23 10:57:51.254 W/ziparchive( 3046): Unable to open '/data/app/~~N-G3-WZbH7nsLICC5OtQNg==/com.example.algorithmsvisualizer-EfDfyjaG4cFR4iTWcrYX2g==/base.dm': No such file or directory
+12-23 10:57:52.067 D/nativeloader( 3046): Configuring clns-7 for other apk /data/app/~~N-G3-WZbH7nsLICC5OtQNg==/com.example.algorithmsvisualizer-EfDfyjaG4cFR4iTWcrYX2g==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~N-G3-WZbH7nsLICC5OtQNg==/com.example.algorithmsvisualizer-EfDfyjaG4cFR4iTWcrYX2g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 10:57:52.097 V/GraphicsEnvironment( 3046): Currently set values for:
+12-23 10:57:52.099 V/GraphicsEnvironment( 3046):   angle_gl_driver_selection_pkgs=[]
+12-23 10:57:52.099 V/GraphicsEnvironment( 3046):   angle_gl_driver_selection_values=[]
+12-23 10:57:52.099 V/GraphicsEnvironment( 3046): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 10:57:52.099 V/GraphicsEnvironment( 3046): Neither updatable production driver nor prerelease driver is supported.
+12-23 10:57:52.397 W/HWUI    ( 3046): Unknown dataspace 0
+12-23 10:57:52.879 W/ithmsvisualizer( 3046): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:57:52.879 W/ithmsvisualizer( 3046): Common causes for lock verification issues are non-optimized dex code
+12-23 10:57:52.879 W/ithmsvisualizer( 3046): and incorrect proguard optimizations.
+12-23 10:57:52.879 W/ithmsvisualizer( 3046): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:57:52.879 W/ithmsvisualizer( 3046): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:57:53.035 I/EGL_emulation( 3046): Opening libGLESv1_CM_emulation.so
+12-23 10:57:53.038 I/EGL_emulation( 3046): Opening libGLESv2_emulation.so
+12-23 10:57:53.063 W/HWUI    ( 3046): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 10:57:53.130 I/Gralloc4( 3046): mapper 4.x is not supported
+12-23 10:57:53.435 I/Choreographer( 3046): Skipped 54 frames!  The application may be doing too much work on its main thread.
+12-23 10:57:53.459 I/HWUI    ( 3046): Davey! duration=1013ms; Flags=1, FrameTimelineVsyncId=3549, IntendedVsync=61130097786, Vsync=61130097786, InputEventId=0, HandleInputStart=61140248692, AnimationStart=61140251845, PerformTraversalsStart=61140253407, DrawStart=61923480082, FrameDeadline=61146764452, FrameInterval=61140232637, FrameStartTime=16666666, SyncQueued=61929846235, SyncStart=61930427091, IssueDrawCommandsStart=61933031901, SwapBuffers=61956537659, FrameCompleted=62143983525, DequeueBufferDuration=4937, QueueBufferDuration=598413, GpuCompleted=62143907275, SwapBuffersCompleted=62143983525, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=61956537659, 
+12-23 10:57:54.433 I/HWUI    ( 3046): Davey! duration=1832ms; Flags=0, FrameTimelineVsyncId=3572, IntendedVsync=61246764448, Vsync=62146764412, InputEventId=0, HandleInputStart=62157874507, AnimationStart=62157880742, PerformTraversalsStart=62773079857, DrawStart=62773380205, FrameDeadline=62163431078, FrameInterval=62153793203, FrameStartTime=16666666, SyncQueued=62794865747, SyncStart=62799265655, IssueDrawCommandsStart=62799312182, SwapBuffers=62959223625, FrameCompleted=63083914105, DequeueBufferDuration=4236, QueueBufferDuration=3315706, GpuCompleted=63083821262, SwapBuffersCompleted=63083914105, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=62959223625, 
+12-23 10:57:55.898 D/EGL_emulation( 3046): app_time_stats: avg=559.01ms min=8.61ms max=1275.08ms count=4
+12-23 10:57:55.928 I/HWUI    ( 3046): Davey! duration=1252ms; Flags=0, FrameTimelineVsyncId=3865, IntendedVsync=63363431030, Vsync=63363431030, InputEventId=0, HandleInputStart=63369209866, AnimationStart=63369211043, PerformTraversalsStart=63393786954, DrawStart=63393992479, FrameDeadline=63380097696, FrameInterval=63369195956, FrameStartTime=16666666, SyncQueued=63526339865, SyncStart=63526983460, IssueDrawCommandsStart=63527272323, SwapBuffers=64400169941, FrameCompleted=64616751831, DequeueBufferDuration=6031, QueueBufferDuration=977397, GpuCompleted=64616525104, SwapBuffersCompleted=64616751831, DisplayPresentTime=0, CommandSubmissionCompleted=64400169941, 
+12-23 10:57:55.928 I/Choreographer( 3046): Skipped 64 frames!  The application may be doing too much work on its main thread.
+12-23 10:57:56.119 I/ithmsvisualizer( 3046): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+[agent-device][mark][2026-12-23T10:58:03.853Z] Kite step 1: On the home screen, tap the 'Sort' card
+12-23 10:58:07.031 D/EGL_emulation( 3046): app_time_stats: avg=5566.23ms min=50.62ms max=11081.84ms count=2
+12-23 10:58:09.796 I/ithmsvisualizer( 3046): Background concurrent mark compact GC freed 2621KB AllocSpace bytes, 1(20KB) LOS objects, 49% free, 4105KB/8210KB, paused 74us,6.468ms total 50.048ms
+12-23 10:58:11.792 D/EGL_emulation( 3046): app_time_stats: avg=4761.19ms min=4761.19ms max=4761.19ms count=1
+12-23 10:58:11.858 I/HWUI    ( 3046): Davey! duration=766ms; Flags=0, FrameTimelineVsyncId=4244, IntendedVsync=79746763708, Vsync=79763430374, InputEventId=-286696817, HandleInputStart=79771463789, AnimationStart=79771464883, PerformTraversalsStart=80015970766, DrawStart=80017216571, FrameDeadline=79763430374, FrameInterval=79771452522, FrameStartTime=16666666, SyncQueued=80285971399, SyncStart=80285990261, IssueDrawCommandsStart=80286147877, SwapBuffers=80334729337, FrameCompleted=80513643364, DequeueBufferDuration=4996, QueueBufferDuration=334728, GpuCompleted=80513643364, SwapBuffersCompleted=80510694603, DisplayPresentTime=0, CommandSubmissionCompleted=80334729337, 
+12-23 10:58:12.794 I/HWUI    ( 3046): Davey! duration=1075ms; Flags=0, FrameTimelineVsyncId=4266, IntendedVsync=80313430352, Vsync=80563430342, InputEventId=0, HandleInputStart=80569581278, AnimationStart=80569583153, PerformTraversalsStart=80572717865, DrawStart=80572763572, FrameDeadline=80596763674, FrameInterval=80568747828, FrameStartTime=16666666, SyncQueued=80573612254, SyncStart=80580094653, IssueDrawCommandsStart=80580341240, SwapBuffers=81282517347, FrameCompleted=81395506547, DequeueBufferDuration=5646, QueueBufferDuration=328330, GpuCompleted=81394996055, SwapBuffersCompleted=81395506547, DisplayPresentTime=0, CommandSubmissionCompleted=81282517347, 
+12-23 10:58:12.795 I/Choreographer( 3046): Skipped 51 frames!  The application may be doing too much work on its main thread.
+12-23 10:58:12.828 D/EGL_emulation( 3046): app_time_stats: avg=338.92ms min=46.57ms max=819.00ms count=3
+12-23 10:58:13.039 I/HWUI    ( 3046): Davey! duration=1050ms; Flags=0, FrameTimelineVsyncId=4289, IntendedVsync=80663430338, Vsync=81513430304, InputEventId=0, HandleInputStart=81514247174, AnimationStart=81514248560, PerformTraversalsStart=81651985177, DrawStart=81654363537, FrameDeadline=81580096968, FrameInterval=81513938463, FrameStartTime=16666666, SyncQueued=81678199903, SyncStart=81678268835, IssueDrawCommandsStart=81678330498, SwapBuffers=81679108120, FrameCompleted=81713664729, DequeueBufferDuration=3340, QueueBufferDuration=158041, GpuCompleted=81713664729, SwapBuffersCompleted=81702138982, DisplayPresentTime=0, CommandSubmissionCompleted=81679108120, 
+[agent-device][mark][2026-12-23T10:58:17.682Z] Kite step 2: In the Sort list, tap 'Bubble Sort'
+12-23 10:58:22.482 I/ithmsvisualizer( 3046): Compiler allocated 4219KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+12-23 10:58:22.708 D/EGL_emulation( 3046): app_time_stats: avg=4938.47ms min=152.91ms max=9724.02ms count=2
+12-23 10:58:22.806 I/HWUI    ( 3046): Davey! duration=712ms; Flags=0, FrameTimelineVsyncId=4493, IntendedVsync=90713429936, Vsync=90713429936, InputEventId=-401484778, HandleInputStart=90729834200, AnimationStart=90729835306, PerformTraversalsStart=90855190335, DrawStart=90855240754, FrameDeadline=90730096602, FrameInterval=90729824943, FrameStartTime=16666666, SyncQueued=91131567531, SyncStart=91135115119, IssueDrawCommandsStart=91135277171, SwapBuffers=91230538557, FrameCompleted=91429249242, DequeueBufferDuration=9373, QueueBufferDuration=1135389, GpuCompleted=91426077366, SwapBuffersCompleted=91429249242, DisplayPresentTime=72057628414509167, CommandSubmissionCompleted=91230538557, 
+12-23 10:58:23.717 D/EGL_emulation( 3046): app_time_stats: avg=83.96ms min=11.19ms max=252.91ms count=11
+12-23 10:58:23.771 W/ithmsvisualizer( 3046): Suspending all threads took: 20.092ms
+12-23 10:58:23.835 I/ithmsvisualizer( 3046): Background concurrent mark compact GC freed 3152KB AllocSpace bytes, 6(132KB) LOS objects, 49% free, 5185KB/10MB, paused 22.990ms,7.052ms total 454.408ms
+[agent-device][mark][2026-12-23T10:58:28.429Z] Kite step 3: Tap the play button, the second icon from the left in the bottom bar (between minus and plus), to start the animation
+12-23 10:58:30.506 D/EGL_emulation( 3046): app_time_stats: avg=6771.80ms min=6771.80ms max=6771.80ms count=1
+12-23 10:58:31.509 D/EGL_emulation( 3046): app_time_stats: avg=240.46ms min=32.41ms max=794.50ms count=4
+12-23 10:58:32.523 D/EGL_emulation( 3046): app_time_stats: avg=67.30ms min=12.81ms max=259.29ms count=13
+12-23 10:58:33.546 D/EGL_emulation( 3046): app_time_stats: avg=69.34ms min=20.74ms max=248.98ms count=12
+12-23 10:58:34.619 D/EGL_emulation( 3046): app_time_stats: avg=66.92ms min=31.68ms max=138.69ms count=14
+12-23 10:58:35.708 D/EGL_emulation( 3046): app_time_stats: avg=69.97ms min=30.71ms max=192.72ms count=14
+12-23 10:58:36.728 D/EGL_emulation( 3046): app_time_stats: avg=69.98ms min=22.55ms max=306.72ms count=13
+12-23 10:58:38.037 D/EGL_emulation( 3046): app_time_stats: avg=95.05ms min=25.22ms max=366.05ms count=12
+12-23 10:58:39.001 I/ithmsvisualizer( 3046): Background concurrent mark compact GC freed 5192KB AllocSpace bytes, 9(180KB) LOS objects, 49% free, 5113KB/10226KB, paused 110us,4.738ms total 578.773ms
+12-23 10:58:39.302 D/EGL_emulation( 3046): app_time_stats: avg=76.37ms min=25.36ms max=364.73ms count=15
+12-23 10:58:40.381 D/EGL_emulation( 3046): app_time_stats: avg=63.72ms min=16.87ms max=298.60ms count=14
+12-23 10:58:41.397 D/EGL_emulation( 3046): app_time_stats: avg=60.39ms min=21.41ms max=243.24ms count=14
+12-23 10:58:42.415 D/EGL_emulation( 3046): app_time_stats: avg=76.92ms min=23.28ms max=167.07ms count=12
+12-23 10:58:43.419 D/EGL_emulation( 3046): app_time_stats: avg=74.21ms min=32.92ms max=273.06ms count=12
+12-23 10:58:44.453 D/EGL_emulation( 3046): app_time_stats: avg=78.84ms min=29.90ms max=331.10ms count=12
+12-23 10:58:45.506 D/EGL_emulation( 3046): app_time_stats: avg=82.39ms min=36.27ms max=327.22ms count=12
+12-23 10:58:46.592 D/EGL_emulation( 3046): app_time_stats: avg=82.68ms min=16.30ms max=351.58ms count=12
+12-23 10:58:47.598 D/EGL_emulation( 3046): app_time_stats: avg=80.77ms min=23.64ms max=290.84ms count=11
+12-23 10:58:48.690 D/EGL_emulation( 3046): app_time_stats: avg=67.46ms min=29.28ms max=163.09ms count=14
+12-23 10:58:49.300 I/ithmsvisualizer( 3046): Background concurrent mark compact GC freed 4548KB AllocSpace bytes, 12(240KB) LOS objects, 49% free, 5109KB/10218KB, paused 270us,4.360ms total 169.627ms
+12-23 10:58:49.867 D/EGL_emulation( 3046): app_time_stats: avg=106.08ms min=33.40ms max=258.09ms count=10
+12-23 10:58:51.159 D/EGL_emulation( 3046): app_time_stats: avg=96.39ms min=26.83ms max=385.69ms count=12
+12-23 10:58:52.185 D/EGL_emulation( 3046): app_time_stats: avg=54.66ms min=25.98ms max=91.73ms count=16
+[agent-device][mark][2026-12-23T10:58:53.657Z] Kite step 4: Wait, without tapping anything, until the bars stop moving (up to about a minute)
+12-23 10:58:53.388 D/EGL_emulation( 3046): app_time_stats: avg=133.62ms min=60.01ms max=292.89ms count=9
+12-23 10:58:54.445 D/EGL_emulation( 3046): app_time_stats: avg=70.55ms min=24.59ms max=222.05ms count=12
+12-23 10:58:55.512 D/EGL_emulation( 3046): app_time_stats: avg=85.30ms min=46.81ms max=308.89ms count=12
+12-23 10:58:56.740 D/EGL_emulation( 3046): app_time_stats: avg=75.21ms min=32.96ms max=329.93ms count=15
+12-23 10:58:57.810 D/EGL_emulation( 3046): app_time_stats: avg=96.25ms min=38.60ms max=336.41ms count=11
+12-23 10:58:58.900 D/EGL_emulation( 3046): app_time_stats: avg=84.87ms min=19.54ms max=297.90ms count=12
+12-23 10:58:59.905 D/EGL_emulation( 3046): app_time_stats: avg=55.98ms min=11.70ms max=105.70ms count=15
+12-23 10:59:00.995 D/EGL_emulation( 3046): app_time_stats: avg=78.14ms min=35.27ms max=188.96ms count=12
+12-23 10:59:01.023 I/ithmsvisualizer( 3046): Background concurrent mark compact GC freed 4952KB AllocSpace bytes, 13(260KB) LOS objects, 49% free, 5265KB/10MB, paused 176us,2.267ms total 545.359ms
+12-23 10:59:02.022 D/EGL_emulation( 3046): app_time_stats: avg=81.01ms min=33.61ms max=311.85ms count=12

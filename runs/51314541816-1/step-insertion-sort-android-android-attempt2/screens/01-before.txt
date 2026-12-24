@@ -1,0 +1,6 @@
+[@e10] OTHER id=android:id/content
+[@e14] TEXT_FIELD editable
+[@e15] OTHER "Search..."
+[@e17] OTHER
+[@e18] OTHER "Sort"
+[@e19] OTHER "6 algorithms"

@@ -1,0 +1,121 @@
+{
+  "key" : "play-quick-sort-android",
+  "name" : "Play the Quick Sort animation",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Quick Sort\" (scroll down if it is not visible; do not scroll if it already is)\n- **Visualizer**: Verify the title is \"Quick Sort\", \"O(nLogn)\" is shown at the top right, and the bars are not in order\n  (the first bar is 100)\n- **Visualizer**: Tap the play button (the second icon from the left); it turns into a pause icon\n- **Visualizer**: Wait, without tapping anything, until the pause icon turns back into a play icon (up to about\n  two minutes). The app switches it back only when the animation has finished, so the play icon showing\n  again proves the bars have stopped moving\n- **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:\n  5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534\n\nExpected: Playing Quick Sort sorts the bars into ascending order.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "FAILED",
+  "reasons" : [ "Step 3 failed (score 0.01): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "On the home screen, tap the 'Sort' card",
+    "expectedOutcome" : "The list of sorting algorithms opens, showing algorithm names such as 'Quick Sort' (it may be further down the list)",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e11] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "The goal is to tap the 'Sort' card, and @e11 labeled 'Sort' is present in the element list."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.95,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The screen now shows a list of sorting algorithms (Insertion Sort, Selection Sort, Bubble Sort) with a Back button, consistent with the list opening; Quick Sort is likely further down the list as the expected outcome allows.",
+    "escalations" : 2,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 4.842,
+    "durationMillis" : 15191,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 2,
+    "goal" : "In the sort list, tap 'Quick Sort'. Scroll down only if it is not already visible",
+    "expectedOutcome" : "The visualizer screen opens with the title 'Quick Sort', 'O(nLogn)' at the top right, and 12 numbered bars that are not in order, with the first bar on the left being 100",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "Quick Sort is not in the visible list, so I need to scroll down to find it."
+    }, {
+      "description" : "tap [@e23] OTHER \"Quick Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "Quick Sort is visible in the list, so tap its title element @e23 to open the visualizer."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.95,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The visualizer screen shows the title 'Quick Sort', 'O(nLogn)' at top right, and 12 labeled bars starting with 100 that are out of order, matching the expected outcome.",
+    "escalations" : 2,
+    "beforeScreenshot" : "steps/02-before.png",
+    "afterScreenshot" : "steps/02-after.png",
+    "videoOffsetSeconds" : 16.505,
+    "durationMillis" : 16923,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 3,
+    "goal" : "Tap the play button, the second icon from the left in the bottom bar (between minus and plus)",
+    "expectedOutcome" : "The play icon turns into a pause icon, showing that the animation is running",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e50] BUTTON",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The play button is the second icon in the bottom bar, between the minus button (e49) and the plus button (e51), so tapping e50 should start the animation."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The play button at @e50 was already tapped, but the play icon still appears in the bottom bar, so the pause-icon change has not yet been confirmed and I should wait rather than tap again."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The play button at @e50 was already tapped and the screen has had 1000ms to update, so I'll wait to confirm the icon changes to pause rather than tapping again."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The play button (@e50) was already tapped and the screen still shows the play icon, so the goal is done but the pause-icon outcome isn't confirmed yet; tapping again could toggle it off."
+    } ],
+    "verdict" : "FAILED",
+    "probability" : 0.01,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/03-before.png",
+    "afterScreenshot" : "steps/03-after.png",
+    "videoOffsetSeconds" : 33.587,
+    "durationMillis" : 32004,
+    "note" : "no progress: the screen stayed the same over 3 actions and the expected outcome is not on it",
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "no saved plan (llm:claude-opus-5-6, 5 steps)",
+  "startedAt" : "2026-12-23T11:55:50.708957627Z",
+  "durationMillis" : 87915,
+  "modelCalls" : 12,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-115549/play-quick-sort-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-115549/play-quick-sort-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The test failed because the play button never turned into a pause icon. The last screenshot shows the bars already sorted (5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534), and the bottom bar still shows a play icon. The test expects a fresh install with unsorted bars, so the sorted state suggests the app was not in its starting state, perhaps from a previous run or leftover data. Tapping play on an already-finished visualization may also have done nothing. The layout matches the plan, so this doesn't look like a UI change. I'd first clear app data or reinstall and re-run to confirm the precondition holds. If a fresh install still opens sorted, or play does nothing from a fresh unsorted state, that points to an app bug.",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-115549/play-quick-sort-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}

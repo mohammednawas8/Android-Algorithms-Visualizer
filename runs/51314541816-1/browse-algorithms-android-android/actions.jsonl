@@ -1,0 +1,4 @@
+{"step":1,"action":"tap [@e11] OTHER \"Sort\"","elementKey":"other:Sort","text":null,"result":"done","model":"llm:claude-haiku-5-5","confidence":0.9,"escalated":false,"at":"2026-12-23T10:57:57.647846710Z","videoOffsetSeconds":12.374,"durationMillis":2891}
+{"step":2,"action":"scroll down","elementKey":null,"text":null,"result":"done","model":"llm:claude-haiku-5-5","confidence":0.8,"escalated":false,"at":"2026-12-23T10:58:06.373462710Z","videoOffsetSeconds":21.428,"durationMillis":3219}
+{"step":2,"action":"scroll down","elementKey":null,"text":null,"result":"done","model":"llm:claude-haiku-5-5","confidence":0.7,"escalated":false,"at":"2026-12-23T10:58:12.553403393Z","videoOffsetSeconds":27.237,"durationMillis":2848}
+{"step":3,"action":"tap [@e14] BUTTON","elementKey":"button:","text":null,"result":"done","model":"llm:claude-haiku-5-5","confidence":0.9,"escalated":false,"at":"2026-12-23T10:58:21.388058357Z","videoOffsetSeconds":35.636,"durationMillis":2412}

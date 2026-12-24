@@ -1,0 +1,21 @@
+{
+  "key" : "complexity-labels-android",
+  "name" : "Each algorithm shows its time complexity",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Insertion Sort**: Tap \"Insertion Sort\", verify the top right shows \"O(n^2)\", then tap the back arrow\n- **Selection Sort**: Tap \"Selection Sort\", verify the top right shows \"O(n^2)\", then tap the back arrow\n- **Bubble Sort**: Tap \"Bubble Sort\", verify the top right shows \"O(n^2)\", then tap the back arrow\n- **Quick Sort**: Scroll down if needed, tap \"Quick Sort\", verify the top right shows \"O(nLogn)\", then tap the back arrow\n- **Merge Sort**: Scroll down if needed, tap \"Merge Sort\", verify the top right shows \"O(nLogn)\", then tap the back arrow\n- **Heap Sort**: Scroll down if needed, tap \"Heap Sort\", verify the top right shows \"O(nLogn)\"\n\nExpected: The three simple sorts show O(n^2) and Quick, Merge and Heap Sort show O(nLogn).",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "INFRA_ERROR",
+  "reasons" : [ "Model: LLM API returned 429 after 3 retries" ],
+  "steps" : [ ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "saved plan (llm:gemini-3.5-flash-lite, 12 steps)",
+  "startedAt" : "2026-12-23T10:33:39.609046323Z",
+  "durationMillis" : 80460,
+  "modelCalls" : 1,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-103033/complexity-labels-android-android-attempt2/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-103033/complexity-labels-android-android-attempt2/video.gesture-telemetry.json", "build" ],
+  "explanation" : "Could not generate an explanation: LLM API returned 429 after 3 retries",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-103033/complexity-labels-android-android-attempt2",
+  "attempt" : 2,
+  "device" : "emulator-5554"
+}

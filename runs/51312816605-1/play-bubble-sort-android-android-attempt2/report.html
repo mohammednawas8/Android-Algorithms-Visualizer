@@ -1,0 +1,126 @@
+<!doctype html><html><head><meta charset=utf-8><title>Play the Bubble Sort animation</title><style>
+        body{font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:24px;color:#1d1d1f;max-width:1200px}
+        h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:24px 0 8px}
+        .meta{color:#666} .badge{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:600;font-size:12px}
+        .PASSED{background:#e3f6e8;color:#1a7f37} .FAILED{background:#fde8e8;color:#b42318} .INFRA_ERROR,.UNCERTAIN{background:#fff4e0;color:#9a5b00}
+        table{border-collapse:collapse;width:100%} th,td{border-bottom:1px solid #eee;padding:8px;text-align:left;vertical-align:top}
+        th{font-size:12px;color:#666;font-weight:600} img{max-width:140px;border:1px solid #ddd;border-radius:6px}
+        .ai{background:#f4f6fb;border-left:3px solid #7a8bd1;padding:10px 14px;margin:12px 0} ul{margin:4px 0;padding-left:18px}
+        code{background:#f3f3f3;padding:1px 4px;border-radius:4px}
+        [role=tablist]{display:flex;gap:4px;border-bottom:1px solid #ddd;margin-top:20px}
+        [role=tab]{font:inherit;font-weight:600;padding:8px 16px;border:0;border-bottom:2px solid transparent;background:none;color:#666;cursor:pointer}
+        [role=tab][aria-selected=true]{color:#1d1d1f;border-bottom-color:#7a8bd1} [role=tab]:focus-visible{outline:2px solid #7a8bd1}
+        .WARN{background:#fff0d9;color:#8a4b00} .minor{background:#fff0d9;color:#8a4b00;border-left:3px solid #f59e0b;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .major{background:#fde8e8;color:#b42318;border-left:3px solid #b42318;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .failed-step{background:#fff5f5} .failed-step.flash{outline:2px solid #b42318}
+        .failpart{color:#b42318;background:#fde8e8;text-decoration:none;border-radius:3px;cursor:pointer} .failpart:hover{text-decoration:underline}
+        .logbar{display:flex;gap:12px;align-items:center;margin:8px 0} #log-search{flex:1;max-width:420px;font:inherit;padding:6px 10px;border:1px solid #ccc;border-radius:6px}
+        #log-download{font:inherit;font-weight:600;padding:6px 14px;border:1px solid #7a8bd1;border-radius:6px;background:#f4f6fb;cursor:pointer}
+        #log-view{max-height:70vh;overflow:auto} mark{background:#ffe58a}
+        .instructions{white-space:pre-wrap;font:13px/1.6 ui-monospace,Menlo,monospace;background:#f7f7f8;padding:16px;border-radius:8px}
+    /*kite-nav*/
+.kn{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  margin:-24px -24px 20px;padding:12px 24px;background:#fff;border-bottom:1px solid #e6e8ef;
+  font:14px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 1px 3px rgba(20,30,60,.05)}
+.kn .brand{font-weight:700;color:#5b6cc9;text-decoration:none;letter-spacing:.2px}
+.kn .crumbs{display:flex;gap:8px;align-items:center;color:#8a8fa3;min-width:0}
+.kn .crumbs a{color:#3b4260;text-decoration:none} .kn .crumbs a:hover{text-decoration:underline}
+.kn .crumbs .here{color:#1d1d1f;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+.kn .pager{margin-left:auto;display:flex;gap:8px}
+.kn .pager a,.kn .pager span{padding:6px 12px;border:1px solid #d9dcea;border-radius:8px;text-decoration:none;color:#3b4260;font-weight:600}
+.kn .pager a:hover{border-color:#5b6cc9;color:#5b6cc9} .kn .pager span{opacity:.35}
+</style></head><body><nav class=kn><a class=brand href='../../../index.html'>Kite</a><div class=crumbs><a href='../../../index.html'>All runs</a> <span>›</span> <a href='../index.html'>Run 51312816605 · regression</a> <span>›</span> <span class=here>Play the Bubble Sort animation (7/17)</span></div><div class=pager><a href='../play-bubble-sort-android-android/report.html' title='Previous test (←)'>← Prev</a><a href='../play-heap-sort-android-android/report.html' title='Next test (→)'>Next →</a></div></nav><script>addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowLeft')location.href='../play-bubble-sort-android-android/report.html';if(e.key==='ArrowRight')location.href='../play-heap-sort-android-android/report.html';})</script><h1>Play the Bubble Sort animation <span class=meta>attempt 2</span> <span class='badge INFRA_ERROR'>INFRA_ERROR</span></h1><div class=meta><code>play-bubble-sort-android</code> · android · emulator-5554 · app local · 30s · 7 paid model calls · plan: saved plan (llm:gemini-3.5-flash-lite, 5 steps) · 2026-12-23T10:49:38.288227161Z</div><h2>Why</h2><ul><li>Model: Model reply had no JSON: {&quot;action&quot;:&quot;wait&quot;,&quot;ref&quot;:&quot;&quot;,&quot;more_refs&quot;:[],&quot;text&quot;:&quot;&quot;,&quot;direction&quot;:&quot;down&quot;,&quot;confidence&quot;:0.7,&quot;reasoning&quot;:&quot;The play</li></ul><div class=ai><b>AI explanation</b> (advice only, does not affect the result)<br>I can't see the failure output, screenshot, or logs, so I can't yet say which step failed or what the screen showed. The likely failure point is the final check, where the bars must read 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534 after the one-minute wait. If the bars were still moving or partly sorted at that point, the animation may be slower</div><div role=tablist><button role=tab id=tab-run aria-selected=true aria-controls=panel-run>Run</button><button role=tab id=tab-instructions aria-selected=false aria-controls=panel-instructions>Instructions</button><button role=tab id=tab-logs aria-selected=false aria-controls=panel-logs>Logs</button></div><div role=tabpanel id=panel-run aria-labelledby=tab-run><h2>Video</h2><video controls width=360 src='video.mp4'></video> <h2>Steps</h2><table><tr><th>#</th><th>Step</th><th>Actions</th><th>Score</th><th>Result</th><th>Before</th><th>After</th></tr></table></div><div role=tabpanel id=panel-instructions aria-labelledby=tab-instructions hidden><h2>Instructions</h2><pre class=instructions># Setup Instructions:
+
+The app is freshly installed. It opens on a home screen with one group card, &quot;Sort&quot;.
+The visualizer screen shows bars with numbers on them, two tabs (&quot;Description&quot; and &quot;Code&quot;), and a bottom bar
+with icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow,
+then a &quot;Next Step&quot; button.
+
+# Test:
+
+- **Home Screen**: Tap the &quot;Sort&quot; card
+- **Sort List**: Tap &quot;Bubble Sort&quot;
+- **Visualizer**: Verify the title is &quot;Bubble Sort&quot;, &quot;O(n^2)&quot; is shown at the top right, and there are 12 bars
+  that are not in order (the first bar is 100)
+- **Visualizer**: Tap the play button (the second icon from the left in the bottom bar); it turns into a pause icon
+- **Visualizer**: Wait until the bars stop moving (up to about a minute)
+- **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:
+  5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534
+
+Expected: Playing Bubble Sort sorts the bars into ascending order.
+</pre></div><div role=tabpanel id=panel-logs aria-labelledby=tab-logs hidden data-title='Play the Bubble Sort animation' data-key='play-bubble-sort-android' data-verdict='INFRA_ERROR' data-started='2026-12-23T10:49:38.288227161Z'><h2>Device logs</h2><div class=logbar><input id=log-search type=search placeholder='Search the device logs' aria-label='Search the device logs'> <span id=log-count class=meta aria-live=polite></span> <button id=log-download type=button title='Saves the lines shown below as a Markdown file'>Download .md</button></div><pre id=log-view class=instructions></pre><textarea id=log-data hidden>--------- beginning of main
+12-23 10:49:39.618 I/ithmsvisualizer( 5339): Late-enabling -Xcheck:jni
+12-23 10:49:39.682 I/ithmsvisualizer( 5339): Using CollectorTypeCMC GC.
+12-23 10:49:39.684 W/ithmsvisualizer( 5339): Unexpected CPU variant for x86: x86_64.
+12-23 10:49:39.684 W/ithmsvisualizer( 5339): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 10:49:39.786 D/nativeloader( 5339): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 10:49:39.888 D/CompatChangeReporter( 5339): Compat change id reported: 171979766; UID 10212; state: ENABLED
+12-23 10:49:39.913 W/ziparchive( 5339): Unable to open '/data/app/~~rWjkVRGCPEYbaNDQrBUcGw==/com.example.algorithmsvisualizer-8LXsQ7avlkwV8knbc2wSSA==/base.dm': No such file or directory
+12-23 10:49:39.914 W/ziparchive( 5339): Unable to open '/data/app/~~rWjkVRGCPEYbaNDQrBUcGw==/com.example.algorithmsvisualizer-8LXsQ7avlkwV8knbc2wSSA==/base.dm': No such file or directory
+12-23 10:49:40.064 D/nativeloader( 5339): Configuring clns-7 for other apk /data/app/~~rWjkVRGCPEYbaNDQrBUcGw==/com.example.algorithmsvisualizer-8LXsQ7avlkwV8knbc2wSSA==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~rWjkVRGCPEYbaNDQrBUcGw==/com.example.algorithmsvisualizer-8LXsQ7avlkwV8knbc2wSSA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 10:49:40.074 V/GraphicsEnvironment( 5339): Currently set values for:
+12-23 10:49:40.074 V/GraphicsEnvironment( 5339):   angle_gl_driver_selection_pkgs=[]
+12-23 10:49:40.074 V/GraphicsEnvironment( 5339):   angle_gl_driver_selection_values=[]
+12-23 10:49:40.074 V/GraphicsEnvironment( 5339): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 10:49:40.074 V/GraphicsEnvironment( 5339): Neither updatable production driver nor prerelease driver is supported.
+12-23 10:49:40.110 W/HWUI    ( 5339): Unknown dataspace 0
+12-23 10:49:40.224 W/ithmsvisualizer( 5339): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:49:40.224 W/ithmsvisualizer( 5339): Common causes for lock verification issues are non-optimized dex code
+12-23 10:49:40.224 W/ithmsvisualizer( 5339): and incorrect proguard optimizations.
+12-23 10:49:40.225 W/ithmsvisualizer( 5339): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:49:40.225 W/ithmsvisualizer( 5339): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:49:40.240 I/EGL_emulation( 5339): Opening libGLESv1_CM_emulation.so
+12-23 10:49:40.240 I/EGL_emulation( 5339): Opening libGLESv2_emulation.so
+12-23 10:49:40.243 W/HWUI    ( 5339): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 10:49:40.278 I/Gralloc4( 5339): mapper 4.x is not supported
+12-23 10:49:40.525 I/ithmsvisualizer( 5339): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 10:49:41.331 I/HWUI    ( 5339): Davey! duration=700ms; Flags=0, FrameTimelineVsyncId=12779, IntendedVsync=109363429190, Vsync=109496762518, InputEventId=0, HandleInputStart=109511369944, AnimationStart=109511371225, PerformTraversalsStart=109531972694, DrawStart=109532129257, FrameDeadline=109530095850, FrameInterval=109506609342, FrameStartTime=16666666, SyncQueued=109607892913, SyncStart=109607937229, IssueDrawCommandsStart=109607972803, SwapBuffers=109977123012, FrameCompleted=110063639643, DequeueBufferDuration=2965, QueueBufferDuration=146308, GpuCompleted=110063639643, SwapBuffersCompleted=110050671936, DisplayPresentTime=0, CommandSubmissionCompleted=109977123012, 
+12-23 10:49:41.835 D/EGL_emulation( 5339): app_time_stats: avg=286.70ms min=22.67ms max=546.34ms count=5
+[agent-device][mark][2026-12-23T10:49:43.311Z] Kite step 1: Tap the 'Sort' card on the home screen
+12-23 10:49:45.247 D/EGL_emulation( 5339): app_time_stats: avg=3411.92ms min=3411.92ms max=3411.92ms count=1
+[agent-device][mark][2026-12-23T10:49:48.266Z] Kite step 2: Tap 'Bubble Sort' in the list
+12-23 10:49:50.494 I/ithmsvisualizer( 5339): Compiler allocated 4219KB to compile void android.widget.TextView.&lt;init&gt;(android.content.Context, android.util.AttributeSet, int, int)
+12-23 10:49:50.601 D/EGL_emulation( 5339): app_time_stats: avg=885.15ms min=25.70ms max=4852.31ms count=6
+[agent-device][mark][2026-12-23T10:49:54.753Z] Kite step 3: Tap the play button, which is the second icon from the left in the bottom bar
+12-23 10:49:56.333 D/EGL_emulation( 5339): app_time_stats: avg=308.12ms min=11.97ms max=4748.88ms count=18
+12-23 10:49:57.363 D/EGL_emulation( 5339): app_time_stats: avg=99.89ms min=11.32ms max=679.57ms count=9
+12-23 10:49:57.378 I/ithmsvisualizer( 5339): Background concurrent mark compact GC freed 3672KB AllocSpace bytes, 6(128KB) LOS objects, 49% free, 5141KB/10MB, paused 140us,19.794ms total 93.705ms
+12-23 10:49:58.391 D/EGL_emulation( 5339): app_time_stats: avg=49.93ms min=6.56ms max=353.96ms count=18
+12-23 10:49:59.396 D/EGL_emulation( 5339): app_time_stats: avg=50.75ms min=8.26ms max=265.76ms count=17
+12-23 10:50:00.418 D/EGL_emulation( 5339): app_time_stats: avg=50.64ms min=17.38ms max=212.72ms count=18
+12-23 10:50:01.468 D/EGL_emulation( 5339): app_time_stats: avg=47.83ms min=9.55ms max=225.37ms count=18
+12-23 10:50:02.766 D/EGL_emulation( 5339): app_time_stats: avg=61.78ms min=10.17ms max=339.66ms count=17
+12-23 10:50:03.784 D/EGL_emulation( 5339): app_time_stats: avg=58.57ms min=12.34ms max=479.77ms count=15
+12-23 10:50:04.959 D/EGL_emulation( 5339): app_time_stats: avg=44.24ms min=6.66ms max=425.88ms count=21
+12-23 10:50:05.962 D/EGL_emulation( 5339): app_time_stats: avg=44.58ms min=10.79ms max=371.29ms count=21
+</textarea><p class=meta>Files: <a href='device.log'>device.log</a> · <a href='run.log'>run.log</a> (Kite's own log of the run)</p></div><p class=meta>Raw data: <a href='report.json'>report.json</a> · <a href='actions.jsonl'>actions.jsonl</a></p><script>
+        const tabs=[...document.querySelectorAll('[role=tab]')];
+        const show=t=>tabs.forEach(o=>{const on=o===t;o.setAttribute('aria-selected',on);
+          document.getElementById(o.getAttribute('aria-controls')).hidden=!on});
+        tabs.forEach(t=>t.onclick=()=>show(t));
+        const linked=tabs.find(t=>'#'+t.id.replace('tab-','')===location.hash);if(linked)show(linked);
+        document.querySelectorAll('.failpart').forEach(a=>a.onclick=e=>{e.preventDefault();show(tabs[0]);
+          const row=document.getElementById('step-'+a.dataset.step);if(!row)return;
+          row.scrollIntoView({block:'center'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),2500)});
+        const logData=document.getElementById('log-data');
+        if(logData){
+          const lines=logData.value.split('\n'),view=document.getElementById('log-view'),count=document.getElementById('log-count'),
+            box=document.getElementById('log-search'),panel=document.getElementById('panel-logs'),MAX=5000;
+          const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+          const mark=(line,q)=>{let out='',low=line.toLowerCase(),i=0,j;
+            while((j=low.indexOf(q,i))>=0){out+=esc(line.slice(i,j))+'<mark>'+esc(line.slice(j,j+q.length))+'</mark>';i=j+q.length}
+            return out+esc(line.slice(i))};
+          let shown=lines;
+          const render=()=>{const q=box.value.trim().toLowerCase();
+            shown=q?lines.filter(l=>l.toLowerCase().includes(q)):lines;
+            view.innerHTML=shown.slice(0,MAX).map(l=>q?mark(l,q):esc(l)).join('\n');
+            count.textContent=(q?shown.length+' of '+lines.length+' lines match':lines.length+' lines')+(shown.length>MAX?' (first '+MAX+' shown; the download has them all)':'')};
+          let timer;box.oninput=()=>{clearTimeout(timer);timer=setTimeout(render,150)};
+          render();
+          document.getElementById('log-download').onclick=()=>{const q=box.value.trim(),d=panel.dataset,fence='````';
+            const md='# Device logs: '+d.title+'\n\n- Test: `'+d.key+'`\n- Result: '+d.verdict+'\n- Run started: '+d.started+
+              '\n- Lines: '+shown.length+(q?' of '+lines.length+' (search: "'+q+'")':'')+'\n\n'+fence+'text\n'+shown.join('\n')+'\n'+fence+'\n';
+            const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));
+            a.download=d.key+'-device-logs.md';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+        }
+    </script></body></html>

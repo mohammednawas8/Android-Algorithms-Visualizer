@@ -1,0 +1,21 @@
+{
+  "key" : "step-insertion-sort-android",
+  "name" : "Step through Insertion Sort and read its code",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\".\nThe visualizer opens with the \"Code\" tab selected. The bottom bar has, from left to right: minus, play,\nplus, a back-step arrow, then a \"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Insertion Sort\"\n- **Visualizer**: Verify the title is \"Insertion Sort\" and the \"Code\" tab shows source code for insertion sort\n- **Visualizer**: Tap the \"Description\" tab and verify it describes insertion sort (it mentions sorting\n  playing cards in your hands)\n- **Visualizer**: Note the order of the numbers on the bars, then tap \"Next Step\" three times, one at a time\n- **Visualizer**: Verify the bars changed from the noted order (at least one bar moved or is highlighted)\n- **Visualizer**: Tap the back-step arrow (just left of \"Next Step\") and verify the bars change back by one step\n\nExpected: Next Step and back-step move the Insertion Sort animation forward and back, and the code and\ndescription tabs show insertion sort content.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "INFRA_ERROR",
+  "reasons" : [ "Model: Model reply had no JSON: {\"goal_achieved\":0.5,\"critical_mismatch\":false,\"detail_m" ],
+  "steps" : [ ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "saved plan (llm:gemini-3.5-flash-lite, 5 steps)",
+  "startedAt" : "2026-12-23T10:48:59.769217851Z",
+  "durationMillis" : 49727,
+  "modelCalls" : 5,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104858/step-insertion-sort-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104858/step-insertion-sort-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : "I can't tell what went wrong because the report has no failure details: the \"Steps:\" section is empty and there's no error message, screenshot, or log. The test covers opening Insertion Sort, checking the Code and Description tabs, stepping forward three times, and stepping back once, so the failing step is the first thing to identify. If the failure is at the bar-order check, the app's animation or back-step may be broken, which points to an app bug. If the failure is at the tab or title check, the labels or content may have changed, which points to a UI change that needs the test updated. If the app crashes, hangs, or the bottom bar buttons aren't found, that suggests an environment or setup problem, such as a stale install or a different device state. Please share the failing step, the assertion message, and a screenshot so I can classify it more precisely.",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104858/step-insertion-sort-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}

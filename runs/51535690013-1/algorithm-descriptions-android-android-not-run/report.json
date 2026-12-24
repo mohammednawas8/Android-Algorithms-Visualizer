@@ -1,0 +1,21 @@
+{
+  "key" : "algorithm-descriptions-android",
+  "name" : "Quick, Merge and Heap Sort describe themselves",
+  "instructions" : "",
+  "platform" : "android",
+  "appVersion" : null,
+  "verdict" : "INFRA_ERROR",
+  "reasons" : [ "No runner finished this test: a runner took it and stopped, or none was left to take it" ],
+  "steps" : [ ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "not run",
+  "startedAt" : "",
+  "durationMillis" : 0,
+  "modelCalls" : 0,
+  "videoFiles" : [ ],
+  "explanation" : null,
+  "dir" : "kite-report/algorithm-descriptions-android-android-not-run",
+  "attempt" : 1,
+  "device" : null
+}

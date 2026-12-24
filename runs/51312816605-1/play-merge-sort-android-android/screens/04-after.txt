@@ -1,0 +1,35 @@
+[@e10] OTHER id=android:id/content
+[@e16] BUTTON
+[@e17] OTHER "Back"
+[@e18] OTHER "Merge Sort"
+[@e19] OTHER "O(nLogn)"
+[@e20] OTHER
+[@e21] OTHER
+[@e22] OTHER
+[@e23] OTHER "80"
+[@e24] OTHER
+[@e25] OTHER "100"
+[@e26] OTHER
+[@e27] OTHER "120"
+[@e28] OTHER
+[@e29] OTHER
+[@e30] OTHER
+[@e31] OTHER "64"
+[@e32] OTHER
+[@e33] OTHER "80"
+[@e34] OTHER
+[@e35] OTHER "320"
+[@e36] OTHER
+[@e37] OTHER "534"
+[@e38] OTHER
+[@e40] OTHER
+[@e41] OTHER "Description"
+[@e42] OTHER
+[@e43] OTHER "Code"
+[@e45] OTHER
+[@e47] BUTTON
+[@e48] BUTTON
+[@e49] BUTTON
+[@e50] BUTTON
+[@e51] BUTTON
+[@e52] OTHER "Next Step"

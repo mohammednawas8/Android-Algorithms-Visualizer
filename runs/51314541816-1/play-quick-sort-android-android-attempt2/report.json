@@ -1,0 +1,152 @@
+{
+  "key" : "play-quick-sort-android",
+  "name" : "Play the Quick Sort animation",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Quick Sort\" (scroll down if it is not visible; do not scroll if it already is)\n- **Visualizer**: Verify the title is \"Quick Sort\", \"O(nLogn)\" is shown at the top right, and the bars are not in order\n  (the first bar is 100)\n- **Visualizer**: Tap the play button (the second icon from the left); it turns into a pause icon\n- **Visualizer**: Wait until the bars stop moving (up to about two minutes)\n- **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:\n  5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534\n\nExpected: Playing Quick Sort sorts the bars into ascending order.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "FAILED",
+  "reasons" : [ "Step 4 uncertain (score 0.90): model said the step was done, but the score was 0.90" ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "On the home screen, tap the 'Sort' card",
+    "expectedOutcome" : "A list of sorting algorithms is shown",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "The goal is to tap the 'Sort' card, and @e18 with text 'Sort' is the matching element on the home screen."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.95,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 0.984,
+    "durationMillis" : 4244,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 2,
+    "goal" : "In the sort list, tap 'Quick Sort'. Scroll down only if it is not already visible",
+    "expectedOutcome" : "The visualizer screen opens with the title 'Quick Sort', 'O(nLogn)' at the top right, and 12 bars that are not in order, the first bar being 100",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.85,
+      "escalated" : false,
+      "reasoning" : "Quick Sort is not among the visible list items (Insertion, Selection, Bubble), so I need to scroll down to find it."
+    }, {
+      "description" : "tap [@e23] OTHER \"Quick Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "'Quick Sort' title is visible in the list (@e23), so tap it without scrolling."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.97,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The visualizer screen shows the title 'Quick Sort', 'O(nLogn)' at top right, and 12 unsorted bars starting with 100, matching the expected outcome.",
+    "escalations" : 2,
+    "beforeScreenshot" : "steps/02-before.png",
+    "afterScreenshot" : "steps/02-after.png",
+    "videoOffsetSeconds" : 4.894,
+    "durationMillis" : 11962,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 3,
+    "goal" : "Tap the play button, the second icon from the left in the bottom bar (between minus and plus)",
+    "expectedOutcome" : "The play icon turns into a pause icon",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e50] BUTTON",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The play button is the second icon from the left in the bottom bar, between the minus and plus buttons, so tapping @e50 should toggle it to pause."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.95,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/03-before.png",
+    "afterScreenshot" : "steps/03-after.png",
+    "videoOffsetSeconds" : 16.756,
+    "durationMillis" : 4153,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 4,
+    "goal" : "Wait until the bars stop moving, for up to about two minutes, without tapping anything, and verify the final order of the bars. The bar for 5 is very short",
+    "expectedOutcome" : "The bars are no longer moving and are sorted from smallest on the left to largest on the right: 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The bars are still unsorted and the playback control shows a pause icon, so the animation is running; I should wait without tapping anything."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The bars are still unsorted and the playback control shows a pause icon, so the sort animation is likely still running; I should keep waiting without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.7,
+      "escalated" : false,
+      "reasoning" : "The bars are still unsorted (320, 80, 120, 534, 100 are out of order), so the sort animation is presumably still running and I should keep waiting without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The bars 534 and 320 are still out of order and the sort may still be animating, so I should keep waiting without tapping anything."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The bars look sorted in the screenshot, but an earlier 'done' was rejected, so the animation may still be running; I'll keep waiting without tapping."
+    } ],
+    "verdict" : "UNCERTAIN",
+    "probability" : 0.9,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The screenshot shows the bars labelled 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534 from left to right, matching the expected sorted order, though it cannot confirm the bars have fully stopped moving.",
+    "escalations" : 4,
+    "beforeScreenshot" : "steps/04-before.png",
+    "afterScreenshot" : "steps/04-after.png",
+    "videoOffsetSeconds" : 21.653,
+    "durationMillis" : 28052,
+    "note" : "model said the step was done, but the score was 0.90",
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "saved plan (llm:claude-opus-5-6, 4 steps)",
+  "startedAt" : "2026-12-23T10:59:00.705590805Z",
+  "durationMillis" : 57832,
+  "modelCalls" : 17,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105750/play-quick-sort-android-android-attempt2/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105750/play-quick-sort-android-android-attempt2/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The test likely did not fail on the app's sorting. The screenshot shows the bars in the expected ascending order (5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534), and the bottom bar shows the play icon rather than pause, which is consistent with the animation having finished. The step was marked uncertain at a 0.90 score, so the failure looks like a verification problem. The accessibility tree lists only the bars from 40 upward and omits 5, 23, and 25, so the checker may not have confirmed the short bars. This points to an environment or timing issue, not a UI change or app bug. Re-run the test, and if the first three bars still don't appear in the hierarchy, check whether they are exposed to accessibility or whether the capture happened before the animation finished.",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105750/play-quick-sort-android-android-attempt2",
+  "attempt" : 2,
+  "device" : "emulator-5554"
+}

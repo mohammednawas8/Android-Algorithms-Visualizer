@@ -1,0 +1,39 @@
+10:30:35.909  test play-heap-sort-android on android started
+10:30:37.550  plan: no saved plan (llm:gemini-3.5-flash-lite, 4 steps)
+10:30:41.216  reinstall app com.example.algorithmsvisualizer (3655 ms)
+10:30:48.986  launch app (7770 ms)
+10:30:51.511  start recording (2199 ms)
+10:30:51.523  step 1: Tap the 'Sort' card on the home screen | expect: The sort list screen appears
+10:30:57.755  step 1 read screen 6 elements (5926 ms)
+10:30:58.214  step 1 pre-check jev scored 0.05 (457 ms)
+10:31:00.334  step 1 decide llm:gemini-3.5-flash-lite -> tap [@e17] OTHER (2118 ms)
+10:31:04.278  step 1 action: tap [@e17] OTHER -> done (3944 ms)
+10:31:06.568  step 1 read screen 15 elements (2221 ms)
+10:31:08.086  step 1 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.67, between the thresholds]: The app successfully navigated to the list of sorting algorithms showing Insertion Sort, Selection Sort, and Bubble Sort. (1510 ms)
+10:31:08.095  step 1 PASSED (1.00) in 16578 ms
+10:31:08.096  step 2: Tap 'Heap Sort' in the list | expect: The visualizer screen opens with the title 'Heap Sort' and 'O(nLogn)' at the top right
+10:31:09.424  step 2 read screen 15 elements (1021 ms)
+10:31:09.794  step 2 pre-check jev scored 0.03 (368 ms)
+10:31:11.078  step 2 decide llm:gemini-3.5-flash-lite -> scroll down (1284 ms)
+10:31:14.504  step 2 action: scroll down -> done (3425 ms)
+10:31:15.975  step 2 read screen 16 elements (1470 ms)
+10:31:16.251  step 2 score jev scored 0.10 (275 ms)
+10:31:17.822  step 2 decide llm:gemini-3.5-flash-lite -> scroll down (1569 ms)
+10:31:21.748  step 2 action: scroll down -> done (3925 ms)
+10:31:23.011  step 2 read screen 15 elements (1263 ms)
+10:31:23.304  step 2 score jev scored 0.10 (292 ms)
+10:31:24.845  step 2 decide llm:gemini-3.5-flash-lite -> tap [@e26] OTHER "Heap Sort" (1540 ms)
+10:31:27.559  step 2 action: tap [@e26] OTHER "Heap Sort" -> done (2714 ms)
+10:31:28.440  step 2 read screen 37 elements (880 ms)
+10:31:30.140  step 2 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.89, between the thresholds]: The visualizer screen successfully opened with 'Heap Sort' at the top and 'O(nLogn)' at the top right. (1699 ms)
+10:31:30.141  step 2 PASSED (1.00) in 22045 ms
+10:31:30.141  step 3: Tap the play button, which is the second icon from the left in the bottom bar | expect: The play button turns into a pause icon and the bars begin to move
+10:31:31.728  step 3 read screen 37 elements (1294 ms)
+10:31:31.904  step 3 pre-check jev scored 0.01 (175 ms)
+10:31:38.608  step 3 decide llm:gemini-3.5-flash-lite -> tap [@e50] BUTTON (6704 ms)
+10:31:49.164  step 3 action: tap [@e50] BUTTON -> done (10555 ms)
+10:31:52.446  step 3 read screen 37 elements (3281 ms)
+10:32:47.915  step 3 score FAILED after 55467 ms: LLM API returned 429 after 3 retries
+10:32:47.915  infra error: Model: LLM API returned 429 after 3 retries
+10:32:49.956  stop recording (2041 ms)
+10:32:51.918  verdict: INFRA_ERROR; Model: LLM API returned 429 after 3 retries after 136 s, 8 paid model calls

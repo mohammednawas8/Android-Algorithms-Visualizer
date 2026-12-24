@@ -1,0 +1,35 @@
+07:18:07.261  test browse-algorithms-android on android started
+07:18:09.948  plan: no saved plan (llm:claude-opus-5-6, 3 steps)
+07:18:15.396  reinstall app com.example.algorithmsvisualizer (5448 ms)
+07:18:23.443  launch app (8046 ms)
+07:18:26.394  start recording (2551 ms)
+07:18:26.394  step 1: On the home screen, check that the 'Sort' group card says '6 algorithms', then tap the 'Sort' card | expect: The Sort list opens with 'Insertion Sort', 'Selection Sort' and 'Bubble Sort' listed at the top, each with a picture and a short description
+07:18:32.218  step 1 read screen 6 elements (5463 ms)
+07:18:32.486  step 1 pre-check jev scored 0.01 (267 ms)
+07:18:34.495  step 1 decide llm:claude-haiku-5-5 -> tap [@e18] OTHER "Sort" (2009 ms)
+07:18:37.067  step 1 action: tap [@e18] OTHER "Sort" -> done (2571 ms)
+07:18:38.939  step 1 read screen 15 elements (1871 ms)
+07:18:39.287  step 1 score jev scored 0.97 (342 ms)
+07:18:39.287  step 1 PASSED (0.97) in 12893 ms
+07:18:39.287  step 2: Scroll down to the end of the Sort list (the first three algorithms may scroll out of view, which is expected) | expect: 'Quick Sort', 'Merge Sort' and 'Heap Sort' are listed at the bottom of the Sort list
+07:18:41.119  step 2 read screen 15 elements (1475 ms)
+07:18:41.405  step 2 pre-check jev scored 0.02 (285 ms)
+07:18:43.410  step 2 decide llm:claude-haiku-5-5 -> scroll down (2005 ms)
+07:18:46.519  step 2 action: scroll down -> done (3108 ms)
+07:18:47.713  step 2 read screen 16 elements (1193 ms)
+07:18:47.975  step 2 score jev scored 0.06 (260 ms)
+07:18:49.328  step 2 decide llm:claude-haiku-5-5 -> scroll down (1353 ms)
+07:18:52.167  step 2 action: scroll down -> done (2839 ms)
+07:18:53.553  step 2 read screen 15 elements (1385 ms)
+07:18:53.857  step 2 score jev scored 0.95 (300 ms)
+07:18:53.857  step 2 PASSED (0.95) in 14569 ms
+07:18:53.857  step 3: Tap the back arrow at the top left of the Sort list | expect: The home screen is shown again with the 'Search...' bar and the 'Sort' card saying '6 algorithms'
+07:18:55.550  step 3 read screen 15 elements (1381 ms)
+07:18:55.807  step 3 pre-check jev scored 0.01 (256 ms)
+07:18:56.664  step 3 decide llm:claude-haiku-5-5 -> tap [@e14] BUTTON (856 ms)
+07:18:59.188  step 3 action: tap [@e14] BUTTON -> done (2523 ms)
+07:19:00.681  step 3 read screen 6 elements (1492 ms)
+07:19:00.868  step 3 score jev scored 0.97 (186 ms)
+07:19:00.868  step 3 PASSED (0.97) in 7010 ms
+07:19:03.569  stop recording (2700 ms)
+07:19:06.333  verdict: PASSED after 59 s, 4 paid model calls

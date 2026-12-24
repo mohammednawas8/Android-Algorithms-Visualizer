@@ -1,0 +1,127 @@
+{
+  "total" : 9,
+  "passed" : 1,
+  "failed" : 0,
+  "infraErrors" : 8,
+  "passedAfterRetry" : 0,
+  "tests" : [ {
+    "key" : "algorithm-descriptions-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 214360,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "algorithm-descriptions-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 82710,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "browse-algorithms-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 75106,
+    "reasons" : [ ]
+  }, {
+    "key" : "complexity-labels-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 158518,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "complexity-labels-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 80460,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-bubble-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 154807,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-bubble-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 151137,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-heap-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 136013,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-heap-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 120313,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-merge-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 214193,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-merge-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 114061,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-quick-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 225645,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-quick-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 93603,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-selection-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 178763,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "play-selection-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 81502,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "step-insertion-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 122652,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  }, {
+    "key" : "step-insertion-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "INFRA_ERROR",
+    "durationMillis" : 111854,
+    "reasons" : [ "Model: LLM API returned 429 after 3 retries" ]
+  } ]
+}

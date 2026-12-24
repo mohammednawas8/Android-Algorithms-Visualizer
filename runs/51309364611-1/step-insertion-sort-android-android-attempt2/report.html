@@ -1,0 +1,114 @@
+<!doctype html><html><head><meta charset=utf-8><title>Step through Insertion Sort and read its code</title><style>
+        body{font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:24px;color:#1d1d1f;max-width:1200px}
+        h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:24px 0 8px}
+        .meta{color:#666} .badge{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:600;font-size:12px}
+        .PASSED{background:#e3f6e8;color:#1a7f37} .FAILED{background:#fde8e8;color:#b42318} .INFRA_ERROR,.UNCERTAIN{background:#fff4e0;color:#9a5b00}
+        table{border-collapse:collapse;width:100%} th,td{border-bottom:1px solid #eee;padding:8px;text-align:left;vertical-align:top}
+        th{font-size:12px;color:#666;font-weight:600} img{max-width:140px;border:1px solid #ddd;border-radius:6px}
+        .ai{background:#f4f6fb;border-left:3px solid #7a8bd1;padding:10px 14px;margin:12px 0} ul{margin:4px 0;padding-left:18px}
+        code{background:#f3f3f3;padding:1px 4px;border-radius:4px}
+        [role=tablist]{display:flex;gap:4px;border-bottom:1px solid #ddd;margin-top:20px}
+        [role=tab]{font:inherit;font-weight:600;padding:8px 16px;border:0;border-bottom:2px solid transparent;background:none;color:#666;cursor:pointer}
+        [role=tab][aria-selected=true]{color:#1d1d1f;border-bottom-color:#7a8bd1} [role=tab]:focus-visible{outline:2px solid #7a8bd1}
+        .WARN{background:#fff0d9;color:#8a4b00} .minor{background:#fff0d9;color:#8a4b00;border-left:3px solid #f59e0b;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .major{background:#fde8e8;color:#b42318;border-left:3px solid #b42318;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .failed-step{background:#fff5f5} .failed-step.flash{outline:2px solid #b42318}
+        .failpart{color:#b42318;background:#fde8e8;text-decoration:none;border-radius:3px;cursor:pointer} .failpart:hover{text-decoration:underline}
+        .logbar{display:flex;gap:12px;align-items:center;margin:8px 0} #log-search{flex:1;max-width:420px;font:inherit;padding:6px 10px;border:1px solid #ccc;border-radius:6px}
+        #log-download{font:inherit;font-weight:600;padding:6px 14px;border:1px solid #7a8bd1;border-radius:6px;background:#f4f6fb;cursor:pointer}
+        #log-view{max-height:70vh;overflow:auto} mark{background:#ffe58a}
+        .instructions{white-space:pre-wrap;font:13px/1.6 ui-monospace,Menlo,monospace;background:#f7f7f8;padding:16px;border-radius:8px}
+    /*kite-nav*/
+.kn{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  margin:-24px -24px 20px;padding:12px 24px;background:#fff;border-bottom:1px solid #e6e8ef;
+  font:14px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 1px 3px rgba(20,30,60,.05)}
+.kn .brand{font-weight:700;color:#5b6cc9;text-decoration:none;letter-spacing:.2px}
+.kn .crumbs{display:flex;gap:8px;align-items:center;color:#8a8fa3;min-width:0}
+.kn .crumbs a{color:#3b4260;text-decoration:none} .kn .crumbs a:hover{text-decoration:underline}
+.kn .crumbs .here{color:#1d1d1f;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+.kn .pager{margin-left:auto;display:flex;gap:8px}
+.kn .pager a,.kn .pager span{padding:6px 12px;border:1px solid #d9dcea;border-radius:8px;text-decoration:none;color:#3b4260;font-weight:600}
+.kn .pager a:hover{border-color:#5b6cc9;color:#5b6cc9} .kn .pager span{opacity:.35}
+</style></head><body><nav class=kn><a class=brand href='../../../index.html'>Kite</a><div class=crumbs><a href='../../../index.html'>All runs</a> <span>›</span> <a href='../index.html'>Run 51309364611 · regression</a> <span>›</span> <span class=here>Step through Insertion Sort and read its code (17/17)</span></div><div class=pager><a href='../step-insertion-sort-android-android/report.html' title='Previous test (←)'>← Prev</a><span>Next →</span></div></nav><script>addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowLeft')location.href='../step-insertion-sort-android-android/report.html';})</script><h1>Step through Insertion Sort and read its code <span class=meta>attempt 2</span> <span class='badge INFRA_ERROR'>INFRA_ERROR</span></h1><div class=meta><code>step-insertion-sort-android</code> · android · emulator-5554 · app local · 111s · 3 paid model calls · plan: saved plan (llm:gemini-3.5-flash-lite, 5 steps) · 2026-12-23T10:33:02.361239039Z</div><h2>Why</h2><ul><li>Model: LLM API returned 429 after 3 retries</li></ul><div class=ai><b>AI explanation</b> (advice only, does not affect the result)<br>Could not generate an explanation: LLM API returned 429 after 3 retries</div><div role=tablist><button role=tab id=tab-run aria-selected=true aria-controls=panel-run>Run</button><button role=tab id=tab-instructions aria-selected=false aria-controls=panel-instructions>Instructions</button><button role=tab id=tab-logs aria-selected=false aria-controls=panel-logs>Logs</button></div><div role=tabpanel id=panel-run aria-labelledby=tab-run><h2>Video</h2><video controls width=360 src='video.mp4'></video> <h2>Steps</h2><table><tr><th>#</th><th>Step</th><th>Actions</th><th>Score</th><th>Result</th><th>Before</th><th>After</th></tr></table></div><div role=tabpanel id=panel-instructions aria-labelledby=tab-instructions hidden><h2>Instructions</h2><pre class=instructions># Setup Instructions:
+
+The app is freshly installed. It opens on a home screen with one group card, &quot;Sort&quot;.
+The visualizer opens with the &quot;Code&quot; tab selected. The bottom bar has, from left to right: minus, play,
+plus, a back-step arrow, then a &quot;Next Step&quot; button.
+
+# Test:
+
+- **Home Screen**: Tap the &quot;Sort&quot; card
+- **Sort List**: Tap &quot;Insertion Sort&quot;
+- **Visualizer**: Verify the title is &quot;Insertion Sort&quot; and the &quot;Code&quot; tab shows source code for insertion sort
+- **Visualizer**: Tap the &quot;Description&quot; tab and verify it describes insertion sort (it mentions sorting
+  playing cards in your hands)
+- **Visualizer**: Note the order of the numbers on the bars, then tap &quot;Next Step&quot; three times, one at a time
+- **Visualizer**: Verify the bars changed from the noted order (at least one bar moved or is highlighted)
+- **Visualizer**: Tap the back-step arrow (just left of &quot;Next Step&quot;) and verify the bars change back by one step
+
+Expected: Next Step and back-step move the Insertion Sort animation forward and back, and the code and
+description tabs show insertion sort content.
+</pre></div><div role=tabpanel id=panel-logs aria-labelledby=tab-logs hidden data-title='Step through Insertion Sort and read its code' data-key='step-insertion-sort-android' data-verdict='INFRA_ERROR' data-started='2026-12-23T10:33:02.361239039Z'><h2>Device logs</h2><div class=logbar><input id=log-search type=search placeholder='Search the device logs' aria-label='Search the device logs'> <span id=log-count class=meta aria-live=polite></span> <button id=log-download type=button title='Saves the lines shown below as a Markdown file'>Download .md</button></div><pre id=log-view class=instructions></pre><textarea id=log-data hidden>--------- beginning of main
+12-23 10:33:04.223 I/ithmsvisualizer( 5288): Late-enabling -Xcheck:jni
+12-23 10:33:04.279 I/ithmsvisualizer( 5288): Using CollectorTypeCMC GC.
+12-23 10:33:04.279 W/ithmsvisualizer( 5288): Unexpected CPU variant for x86: x86_64.
+12-23 10:33:04.279 W/ithmsvisualizer( 5288): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 10:33:04.351 D/nativeloader( 5288): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 10:33:04.582 D/CompatChangeReporter( 5288): Compat change id reported: 171979766; UID 10212; state: ENABLED
+12-23 10:33:04.620 W/ziparchive( 5288): Unable to open '/data/app/~~dyZdm_XY7OQZYPUXXnrWsw==/com.example.algorithmsvisualizer-I-_JUUanJXmalAfJ0a6zQQ==/base.dm': No such file or directory
+12-23 10:33:04.620 W/ziparchive( 5288): Unable to open '/data/app/~~dyZdm_XY7OQZYPUXXnrWsw==/com.example.algorithmsvisualizer-I-_JUUanJXmalAfJ0a6zQQ==/base.dm': No such file or directory
+12-23 10:33:04.809 D/nativeloader( 5288): Configuring clns-7 for other apk /data/app/~~dyZdm_XY7OQZYPUXXnrWsw==/com.example.algorithmsvisualizer-I-_JUUanJXmalAfJ0a6zQQ==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~dyZdm_XY7OQZYPUXXnrWsw==/com.example.algorithmsvisualizer-I-_JUUanJXmalAfJ0a6zQQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 10:33:04.817 V/GraphicsEnvironment( 5288): Currently set values for:
+12-23 10:33:04.817 V/GraphicsEnvironment( 5288):   angle_gl_driver_selection_pkgs=[]
+12-23 10:33:04.817 V/GraphicsEnvironment( 5288):   angle_gl_driver_selection_values=[]
+12-23 10:33:04.818 V/GraphicsEnvironment( 5288): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 10:33:04.818 V/GraphicsEnvironment( 5288): Neither updatable production driver nor prerelease driver is supported.
+12-23 10:33:04.878 W/HWUI    ( 5288): Unknown dataspace 0
+12-23 10:33:05.036 W/ithmsvisualizer( 5288): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:33:05.036 W/ithmsvisualizer( 5288): Common causes for lock verification issues are non-optimized dex code
+12-23 10:33:05.036 W/ithmsvisualizer( 5288): and incorrect proguard optimizations.
+12-23 10:33:05.036 W/ithmsvisualizer( 5288): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:33:05.036 W/ithmsvisualizer( 5288): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:33:05.058 I/EGL_emulation( 5288): Opening libGLESv1_CM_emulation.so
+12-23 10:33:05.058 I/EGL_emulation( 5288): Opening libGLESv2_emulation.so
+12-23 10:33:05.073 W/HWUI    ( 5288): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 10:33:05.148 I/Gralloc4( 5288): mapper 4.x is not supported
+12-23 10:33:05.708 I/HWUI    ( 5288): Davey! duration=748ms; Flags=0, FrameTimelineVsyncId=6303, IntendedVsync=172730093322, Vsync=173080093308, InputEventId=0, HandleInputStart=173093158285, AnimationStart=173093159197, PerformTraversalsStart=173338941079, DrawStart=173339041669, FrameDeadline=173113426640, FrameInterval=173093045112, FrameStartTime=16666666, SyncQueued=173353717167, SyncStart=173355562601, IssueDrawCommandsStart=173355586755, SwapBuffers=173431070069, FrameCompleted=173480191898, DequeueBufferDuration=3967, QueueBufferDuration=325785, GpuCompleted=173480191898, SwapBuffersCompleted=173476692659, DisplayPresentTime=0, CommandSubmissionCompleted=173431070069, 
+12-23 10:33:06.275 I/ithmsvisualizer( 5288): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 10:33:06.406 I/HWUI    ( 5288): Davey! duration=784ms; Flags=0, FrameTimelineVsyncId=6483, IntendedVsync=173396759962, Vsync=173480093292, InputEventId=0, HandleInputStart=173482767737, AnimationStart=173482768478, PerformTraversalsStart=173507211274, DrawStart=173507389492, FrameDeadline=173530093290, FrameInterval=173482753926, FrameStartTime=16666666, SyncQueued=173650867207, SyncStart=173651602914, IssueDrawCommandsStart=173651650073, SwapBuffers=174070458663, FrameCompleted=174181527510, DequeueBufferDuration=4417, QueueBufferDuration=638424, GpuCompleted=174181253904, SwapBuffersCompleted=174181527510, DisplayPresentTime=0, CommandSubmissionCompleted=174070458663, 
+12-23 10:33:06.413 I/Choreographer( 5288): Skipped 31 frames!  The application may be doing too much work on its main thread.
+12-23 10:33:07.124 D/EGL_emulation( 5288): app_time_stats: avg=364.29ms min=21.06ms max=718.10ms count=5
+[agent-device][mark][2026-12-23T10:33:08.290Z] Kite step 1: Tap the 'Sort' card on the home screen
+12-23 10:33:35.621 D/EGL_emulation( 5288): app_time_stats: avg=28496.28ms min=28496.28ms max=28496.28ms count=1
+12-23 10:33:36.204 I/ithmsvisualizer( 5288): Background concurrent mark compact GC freed 3321KB AllocSpace bytes, 2(44KB) LOS objects, 49% free, 4489KB/8978KB, paused 116us,8.147ms total 84.431ms
+</textarea><p class=meta>Files: <a href='device.log'>device.log</a> · <a href='run.log'>run.log</a> (Kite's own log of the run)</p></div><p class=meta>Raw data: <a href='report.json'>report.json</a> · <a href='actions.jsonl'>actions.jsonl</a></p><script>
+        const tabs=[...document.querySelectorAll('[role=tab]')];
+        const show=t=>tabs.forEach(o=>{const on=o===t;o.setAttribute('aria-selected',on);
+          document.getElementById(o.getAttribute('aria-controls')).hidden=!on});
+        tabs.forEach(t=>t.onclick=()=>show(t));
+        const linked=tabs.find(t=>'#'+t.id.replace('tab-','')===location.hash);if(linked)show(linked);
+        document.querySelectorAll('.failpart').forEach(a=>a.onclick=e=>{e.preventDefault();show(tabs[0]);
+          const row=document.getElementById('step-'+a.dataset.step);if(!row)return;
+          row.scrollIntoView({block:'center'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),2500)});
+        const logData=document.getElementById('log-data');
+        if(logData){
+          const lines=logData.value.split('\n'),view=document.getElementById('log-view'),count=document.getElementById('log-count'),
+            box=document.getElementById('log-search'),panel=document.getElementById('panel-logs'),MAX=5000;
+          const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+          const mark=(line,q)=>{let out='',low=line.toLowerCase(),i=0,j;
+            while((j=low.indexOf(q,i))>=0){out+=esc(line.slice(i,j))+'<mark>'+esc(line.slice(j,j+q.length))+'</mark>';i=j+q.length}
+            return out+esc(line.slice(i))};
+          let shown=lines;
+          const render=()=>{const q=box.value.trim().toLowerCase();
+            shown=q?lines.filter(l=>l.toLowerCase().includes(q)):lines;
+            view.innerHTML=shown.slice(0,MAX).map(l=>q?mark(l,q):esc(l)).join('\n');
+            count.textContent=(q?shown.length+' of '+lines.length+' lines match':lines.length+' lines')+(shown.length>MAX?' (first '+MAX+' shown; the download has them all)':'')};
+          let timer;box.oninput=()=>{clearTimeout(timer);timer=setTimeout(render,150)};
+          render();
+          document.getElementById('log-download').onclick=()=>{const q=box.value.trim(),d=panel.dataset,fence='````';
+            const md='# Device logs: '+d.title+'\n\n- Test: `'+d.key+'`\n- Result: '+d.verdict+'\n- Run started: '+d.started+
+              '\n- Lines: '+shown.length+(q?' of '+lines.length+' (search: "'+q+'")':'')+'\n\n'+fence+'text\n'+shown.join('\n')+'\n'+fence+'\n';
+            const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));
+            a.download=d.key+'-device-logs.md';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+        }
+    </script></body></html>

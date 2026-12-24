@@ -1,0 +1,15 @@
+[@e10] OTHER id=android:id/content
+[@e14] BUTTON
+[@e15] OTHER "Back"
+[@e17] OTHER
+[@e18] OTHER "Quick Sort"
+[@e19] OTHER "Quick Sort"
+[@e20] OTHER "Like Merge Sort, QuickSort is a Divide and Conquer algorithm. It picks an elemen"
+[@e21] OTHER
+[@e22] OTHER "Merge Sort"
+[@e23] OTHER "Merge Sort"
+[@e24] OTHER "The Merge Sort algorithm is a sorting algorithm that is considered as an example"
+[@e25] OTHER
+[@e26] OTHER "Heap Sort"
+[@e27] OTHER "Heap Sort"
+[@e28] OTHER "Heap sort is a comparison-based sorting technique based on Binary Heap data stru"

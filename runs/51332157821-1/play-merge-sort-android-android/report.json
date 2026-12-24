@@ -1,0 +1,180 @@
+{
+  "key" : "play-merge-sort-android",
+  "name" : "Play the Merge Sort animation",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Merge Sort\" (scroll down if it is not visible; do not scroll if it already is)\n- **Visualizer**: Verify the title is \"Merge Sort\", \"O(nLogn)\" is shown at the top right, and the bars are not in order\n  (the first bar is 100)\n- **Visualizer**: Tap the play button (the second icon from the left) once, then wait without tapping anything until\n  the play icon is back (up to about two minutes). While the animation runs the button shows a pause icon; the\n  app turns it back into a play icon only when the animation has finished, so the play icon proves the bars have\n  stopped moving. A short animation can finish before the pause icon is ever seen: that is fine. The button also\n  shows a play icon before the tap, so this step is done only once the tap was made and the bars have moved\n- **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:\n  5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534\n\nExpected: Playing Merge Sort sorts the bars into ascending order.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "PASSED",
+  "reasons" : [ ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "On the home screen, tap the 'Sort' card",
+    "expectedOutcome" : "The Sort list screen opens and shows a list of sorting algorithms",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "The goal is to tap the 'Sort' card, and @e18 is the element labeled 'Sort' on the home screen."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.96,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 10.981,
+    "durationMillis" : 16730,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 2,
+    "goal" : "In the Sort list, tap 'Merge Sort'. Scroll down only if 'Merge Sort' is not visible; do not scroll if it already is",
+    "expectedOutcome" : "The visualizer screen opens with the title 'Merge Sort', 'O(nLogn)' shown at the top right, and 12 numbered bars that are not in order, with the first bar being 100",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "'Merge Sort' is not among the visible items, so I need to scroll down the list to find it."
+    }, {
+      "description" : "tap [@e27] OTHER \"Merge Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "Merge Sort is visible in the list at e27, so tap it without scrolling."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.97,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The visualizer shows the title 'Merge Sort', 'O(nLogn)' at the top right, and 12 numbered bars (100, 120, 80, 55, 40, 5, 25, 320, 80, 23, 534, 64) that are out of order, with the first bar at 100.",
+    "escalations" : 1,
+    "beforeScreenshot" : "steps/02-before.png",
+    "afterScreenshot" : "steps/02-after.png",
+    "videoOffsetSeconds" : 18.533,
+    "durationMillis" : 15413,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 3,
+    "goal" : "Tap the play button (the second icon from the left in the bottom bar, between minus and plus) exactly once, then wait without tapping anything until the button shows the play icon again (up to about two minutes). A pause icon is shown while the animation runs; if the animation is short, the pause icon may never be seen, which is fine. The play icon is also shown before the tap, so this step is done only once the tap was made and the bars have moved",
+    "expectedOutcome" : "The bars have moved from their initial order (the first bar is no longer 100) and the second icon from the left in the bottom bar is a play icon, not a pause icon, showing that the animation has finished",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e50] BUTTON",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The second icon from the left in the bottom bar is the play button, and the second of the bottom-bar buttons (@e50) corresponds to it."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The play button was already tapped, and the bottom bar still shows the pause icon with the bars not yet reordered, so the animation is still running and I should wait without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The tap on the play button was already made and the bars have changed, but the bottom bar still shows a pause icon, so the animation is still running and I should wait without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.7,
+      "escalated" : false,
+      "reasoning" : "The tap was already made and the bottom bar still shows a pause icon, so the animation is running; I should wait without tapping until it shows the play icon again."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.7,
+      "escalated" : false,
+      "reasoning" : "The play button was already tapped and the screen still shows the pause icon with the bars in a changed order, so the animation is still running and I should wait without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The play button was already tapped and the bars have moved, but the bottom bar still shows a pause icon, so the animation is running and I should wait without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The play button was already tapped and the bottom bar shows a pause icon, so the animation is running and I should wait without tapping until the play icon returns."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The play button was already tapped once and the bottom bar still shows the pause icon, so the animation is still running and I should wait without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.7,
+      "escalated" : false,
+      "reasoning" : "The play tap was already made and the bottom bar still shows a pause icon, so the animation is still running and I should wait without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The play button was already tapped and the bottom bar still shows a pause icon, so the animation is still running and I should wait without tapping."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.97,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The final screenshot shows the bars fully sorted (5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534) with the first bar no longer 100, and the second bottom-bar icon is a play triangle, so the animation finished.",
+    "escalations" : 1,
+    "beforeScreenshot" : "steps/03-before.png",
+    "afterScreenshot" : "steps/03-after.png",
+    "videoOffsetSeconds" : 33.661,
+    "durationMillis" : 47384,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 4,
+    "goal" : "Without tapping anything, verify that the bars on the 'Merge Sort' visualizer are sorted from smallest on the left to largest on the right. The bar for 5 is very short, so look closely at the far left",
+    "expectedOutcome" : "The 12 bars read from left to right: 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534",
+    "inputText" : null,
+    "actions" : [ ],
+    "verdict" : "PASSED",
+    "probability" : 0.97,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The screenshot shows 12 bars with labels 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534 from left to right, matching the expected sorted order.",
+    "escalations" : 1,
+    "beforeScreenshot" : "steps/04-before.png",
+    "afterScreenshot" : "steps/04-after.png",
+    "videoOffsetSeconds" : 80.396,
+    "durationMillis" : 4235,
+    "note" : null,
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "no saved plan (llm:claude-opus-5-6, 4 steps)",
+  "startedAt" : "2026-12-23T12:31:26.750133396Z",
+  "durationMillis" : 107650,
+  "modelCalls" : 17,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-123124/play-merge-sort-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-123124/play-merge-sort-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : null,
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-123124/play-merge-sort-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}

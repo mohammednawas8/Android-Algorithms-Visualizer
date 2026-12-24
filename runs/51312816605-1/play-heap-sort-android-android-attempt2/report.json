@@ -1,0 +1,21 @@
+{
+  "key" : "play-heap-sort-android",
+  "name" : "Play the Heap Sort animation",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Heap Sort\" (scroll down if it is not visible; do not scroll if it already is)\n- **Visualizer**: Verify the title is \"Heap Sort\", \"O(nLogn)\" is shown at the top right, and the bars are not in order\n  (the first bar is 100)\n- **Visualizer**: Tap the play button (the second icon from the left); it turns into a pause icon\n- **Visualizer**: Wait until the bars stop moving (up to about two minutes)\n- **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:\n  5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534\n\nExpected: Playing Heap Sort sorts the bars into ascending order.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "INFRA_ERROR",
+  "reasons" : [ "Model: Model reply had no JSON: {\"goal_achieved\":0.8,\"critical_mismatch\":false,\"detail_mismatches\":[\"The accessibility tree after the step does not list the labels 5, 23 or 25, though the screenshot shows them.\"],\"reasoning\":\"The sc" ],
+  "steps" : [ ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "saved plan (llm:claude-haiku-5-5, 4 steps)",
+  "startedAt" : "2026-12-23T10:50:22.421550687Z",
+  "durationMillis" : 72143,
+  "modelCalls" : 18,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104840/play-heap-sort-android-android-attempt2/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104840/play-heap-sort-android-android-attempt2/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The report doesn't include the actual failure message, the failing step, or a screenshot, so I can't tell what went wrong. The most useful next step is to check which step failed and what the screen showed then",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104840/play-heap-sort-android-android-attempt2",
+  "attempt" : 2,
+  "device" : "emulator-5554"
+}

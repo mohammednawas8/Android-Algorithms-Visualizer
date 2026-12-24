@@ -1,0 +1,16 @@
+[@e10] OTHER id=android:id/content
+[@e14] BUTTON
+[@e15] OTHER "Back"
+[@e17] OTHER
+[@e18] OTHER
+[@e19] OTHER "Bubble Sort"
+[@e20] OTHER "Bubble Sort"
+[@e21] OTHER "Bubble Sort is the simplest sorting algorithm that works by repeatedly swapping "
+[@e22] OTHER
+[@e23] OTHER "Quick Sort"
+[@e24] OTHER "Quick Sort"
+[@e25] OTHER "Like Merge Sort, QuickSort is a Divide and Conquer algorithm. It picks an elemen"
+[@e26] OTHER
+[@e27] OTHER "Merge Sort"
+[@e28] OTHER "Merge Sort"
+[@e29] OTHER "The Merge Sort algorithm is a sorting algorithm that is considered as an example"

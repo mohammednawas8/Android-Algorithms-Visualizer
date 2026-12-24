@@ -1,0 +1,47 @@
+10:49:52.090  test step-insertion-sort-android on android started (attempt 2)
+10:49:52.094  plan: saved plan (llm:gemini-3.5-flash-lite, 5 steps)
+10:49:53.530  reinstall app com.example.algorithmsvisualizer (1436 ms)
+10:49:57.973  launch app (4443 ms)
+10:49:59.230  start recording (1017 ms)
+10:49:59.231  step 1: Tap the 'Sort' card on the home screen | expect: The sort list screen opens
+10:50:00.590  step 1 read screen 6 elements (1103 ms)
+10:50:00.760  step 1 pre-check jev scored 0.04 (169 ms)
+10:50:01.483  step 1 decide llm:claude-haiku-5-5 -> tap [@e18] OTHER "Sort" (722 ms)
+10:50:03.223  step 1 action: tap [@e18] OTHER "Sort" -> done (1740 ms)
+10:50:03.889  step 1 read screen 15 elements (662 ms)
+10:50:04.149  step 1 score jev scored 0.95 (260 ms)
+10:50:04.150  step 1 PASSED (0.95) in 4919 ms
+10:50:04.151  step 2: Tap 'Insertion Sort' in the sort list | expect: The visualizer opens with the title 'Insertion Sort' and the 'Code' tab shows source code
+10:50:04.917  step 2 read screen 15 elements (586 ms)
+10:50:05.116  step 2 pre-check jev scored 0.13 (198 ms)
+10:50:05.757  step 2 decide llm:claude-haiku-5-5 -> tap [@e18] OTHER "Insertion Sort" (641 ms)
+10:50:07.862  step 2 action: tap [@e18] OTHER "Insertion Sort" -> done (2105 ms)
+10:50:08.332  step 2 read screen 38 elements (469 ms)
+10:50:08.512  step 2 score jev scored 0.98 (179 ms)
+10:50:08.513  step 2 PASSED (0.98) in 4362 ms
+10:50:08.513  step 3: Tap the 'Description' tab | expect: The description is displayed and mentions sorting playing cards in your hands
+10:50:09.205  step 3 read screen 38 elements (516 ms)
+10:50:09.381  step 3 pre-check jev scored 0.03 (175 ms)
+10:50:10.194  step 3 decide llm:claude-haiku-5-5 -> tap [@e43] OTHER "Description" (813 ms)
+10:50:11.541  step 3 action: tap [@e43] OTHER "Description" -> done (1347 ms)
+10:50:12.008  step 3 read screen 38 elements (465 ms)
+10:50:12.190  step 3 score jev scored 0.98 (182 ms)
+10:50:12.191  step 3 PASSED (0.98) in 3678 ms
+10:50:12.191  step 4: Tap the 'Next Step' button three times, one at a time | expect: The animation advances by three steps
+10:50:12.753  step 4 read screen 38 elements (409 ms)
+10:50:12.949  step 4 pre-check jev scored 0.14 (195 ms)
+10:50:14.579  step 4 decide llm:claude-haiku-5-5 -> tap [@e55] OTHER "Next Step" (1629 ms)
+10:50:15.995  step 4 action: tap [@e55] OTHER "Next Step" -> done (1416 ms)
+10:50:16.471  step 4 read screen 38 elements (475 ms)
+10:50:16.663  step 4 score jev scored 0.06 (192 ms)
+10:50:18.372  step 4 decide llm:claude-haiku-5-5 -> tap [@e55] OTHER "Next Step" (1707 ms)
+10:50:19.711  step 4 action: tap [@e55] OTHER "Next Step" -> done (1338 ms)
+10:50:20.196  step 4 read screen 38 elements (485 ms)
+10:50:20.396  step 4 score jev scored 0.07 (200 ms)
+10:50:21.598  step 4 decide llm:claude-haiku-5-5 -> tap [@e55] OTHER "Next Step" (1202 ms)
+10:50:22.920  step 4 action: tap [@e55] OTHER "Next Step" -> done (1322 ms)
+10:50:23.326  step 4 read screen 38 elements (406 ms)
+10:50:28.987  step 4 score FAILED after 5660 ms: Model reply had no JSON: 
+10:50:28.987  infra error: Model: Model reply had no JSON: 
+10:50:30.873  stop recording (1886 ms)
+10:50:32.212  verdict: INFRA_ERROR; Model: Model reply had no JSON:  after 40 s, 7 paid model calls

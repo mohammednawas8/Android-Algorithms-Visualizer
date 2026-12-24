@@ -1,0 +1,49 @@
+--------- beginning of main
+12-23 08:40:25.693 I/ithmsvisualizer( 6257): Late-enabling -Xcheck:jni
+12-23 08:40:25.728 I/ithmsvisualizer( 6257): Using CollectorTypeCMC GC.
+12-23 08:40:25.738 W/ithmsvisualizer( 6257): Unexpected CPU variant for x86: x86_64.
+12-23 08:40:25.738 W/ithmsvisualizer( 6257): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 08:40:25.918 D/nativeloader( 6257): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 08:40:26.118 D/CompatChangeReporter( 6257): Compat change id reported: 171979766; UID 10212; state: ENABLED
+12-23 08:40:26.128 W/ziparchive( 6257): Unable to open '/data/app/~~VuF1f2gQ0IXwY9cXSeb79w==/com.example.algorithmsvisualizer-WRuMOSLFR5kf7fYZhlnyYQ==/base.dm': No such file or directory
+12-23 08:40:26.128 W/ziparchive( 6257): Unable to open '/data/app/~~VuF1f2gQ0IXwY9cXSeb79w==/com.example.algorithmsvisualizer-WRuMOSLFR5kf7fYZhlnyYQ==/base.dm': No such file or directory
+12-23 08:40:26.282 D/nativeloader( 6257): Configuring clns-7 for other apk /data/app/~~VuF1f2gQ0IXwY9cXSeb79w==/com.example.algorithmsvisualizer-WRuMOSLFR5kf7fYZhlnyYQ==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~VuF1f2gQ0IXwY9cXSeb79w==/com.example.algorithmsvisualizer-WRuMOSLFR5kf7fYZhlnyYQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 08:40:26.289 V/GraphicsEnvironment( 6257): Currently set values for:
+12-23 08:40:26.289 V/GraphicsEnvironment( 6257):   angle_gl_driver_selection_pkgs=[]
+12-23 08:40:26.289 V/GraphicsEnvironment( 6257):   angle_gl_driver_selection_values=[]
+12-23 08:40:26.289 V/GraphicsEnvironment( 6257): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 08:40:26.289 V/GraphicsEnvironment( 6257): Neither updatable production driver nor prerelease driver is supported.
+12-23 08:40:26.344 W/HWUI    ( 6257): Unknown dataspace 0
+12-23 08:40:26.530 W/ithmsvisualizer( 6257): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 08:40:26.530 W/ithmsvisualizer( 6257): Common causes for lock verification issues are non-optimized dex code
+12-23 08:40:26.530 W/ithmsvisualizer( 6257): and incorrect proguard optimizations.
+12-23 08:40:26.530 W/ithmsvisualizer( 6257): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 08:40:26.531 W/ithmsvisualizer( 6257): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 08:40:26.549 I/EGL_emulation( 6257): Opening libGLESv1_CM_emulation.so
+12-23 08:40:26.549 I/EGL_emulation( 6257): Opening libGLESv2_emulation.so
+12-23 08:40:26.570 W/HWUI    ( 6257): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 08:40:26.620 I/Gralloc4( 6257): mapper 4.x is not supported
+12-23 08:40:27.249 I/ithmsvisualizer( 6257): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 08:40:27.407 I/HWUI    ( 6257): Davey! duration=966ms; Flags=0, FrameTimelineVsyncId=9034, IntendedVsync=188163426038, Vsync=188563426022, InputEventId=0, HandleInputStart=188573243954, AnimationStart=188573248162, PerformTraversalsStart=188895397635, DrawStart=188895559978, FrameDeadline=188613426020, FrameInterval=188570709397, FrameStartTime=16666666, SyncQueued=188909770131, SyncStart=188909803654, IssueDrawCommandsStart=188909831025, SwapBuffers=189020740387, FrameCompleted=189130296937, DequeueBufferDuration=2053, QueueBufferDuration=106459, GpuCompleted=189130296937, SwapBuffersCompleted=189117495997, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=189020740387, 
+12-23 08:40:28.462 D/EGL_emulation( 6257): app_time_stats: avg=542.04ms min=19.61ms max=1054.99ms count=3
+12-23 08:40:28.482 I/HWUI    ( 6257): Davey! duration=1279ms; Flags=0, FrameTimelineVsyncId=9233, IntendedVsync=188946759340, Vsync=189113426000, InputEventId=0, HandleInputStart=189128514070, AnimationStart=189128515001, PerformTraversalsStart=189181304823, DrawStart=189181412955, FrameDeadline=189180092664, FrameInterval=189126437920, FrameStartTime=16666666, SyncQueued=189239718576, SyncStart=189243624186, IssueDrawCommandsStart=189243659262, SwapBuffers=190073177593, FrameCompleted=190230246176, DequeueBufferDuration=3185, QueueBufferDuration=193061, GpuCompleted=190230246176, SwapBuffersCompleted=190215408812, DisplayPresentTime=0, CommandSubmissionCompleted=190073177593, 
+12-23 08:40:28.516 I/Choreographer( 6257): Skipped 59 frames!  The application may be doing too much work on its main thread.
+[agent-device][mark][2026-12-23T08:40:30.798Z] Kite step 1: Verify the Sort card says '6 algorithms' and tap it
+12-23 08:40:35.263 D/EGL_emulation( 6257): app_time_stats: avg=2266.88ms min=19.01ms max=6175.32ms count=3
+[agent-device][mark][2026-12-23T08:40:41.470Z] Kite step 2: Verify Insertion Sort, Selection Sort, and Bubble Sort are listed with a picture and short description
+[agent-device][mark][2026-12-23T08:40:45.956Z] Kite step 3: Scroll down to the end of the list and verify Quick Sort, Merge Sort, and Heap Sort are listed
+12-23 08:40:48.268 D/EGL_emulation( 6257): app_time_stats: avg=2154.11ms min=34.96ms max=12225.79ms count=6
+12-23 08:40:55.098 D/EGL_emulation( 6257): app_time_stats: avg=478.59ms min=29.20ms max=5980.11ms count=14
+12-23 08:40:56.109 D/EGL_emulation( 6257): app_time_stats: avg=42.03ms min=23.28ms max=83.53ms count=19
+[agent-device][mark][2026-12-23T08:41:01.135Z] Kite step 4: Tap the back arrow at the top left
+12-23 08:41:06.826 D/EGL_emulation( 6257): app_time_stats: avg=5326.05ms min=26.96ms max=10625.15ms count=2
+[agent-device][mark][2026-12-23T08:41:09.355Z] Kite step 5: Verify all six sorting algorithms are listed under the Sort group by reviewing the test steps executed
+12-23 08:41:17.112 D/EGL_emulation( 6257): app_time_stats: avg=1135.27ms min=13.66ms max=9778.87ms count=9
+12-23 08:41:23.377 D/EGL_emulation( 6257): app_time_stats: avg=771.32ms min=32.60ms max=5751.06ms count=8
+12-23 08:41:24.419 D/EGL_emulation( 6257): app_time_stats: avg=45.99ms min=23.34ms max=76.63ms count=18
+12-23 08:41:28.744 D/EGL_emulation( 6257): app_time_stats: avg=1067.90ms min=21.82ms max=4137.27ms count=4
+12-23 08:41:29.761 D/EGL_emulation( 6257): app_time_stats: avg=45.38ms min=26.89ms max=75.08ms count=18
+12-23 08:41:38.142 D/EGL_emulation( 6257): app_time_stats: avg=8380.79ms min=8380.79ms max=8380.79ms count=1
+12-23 08:41:39.166 D/EGL_emulation( 6257): app_time_stats: avg=40.96ms min=21.03ms max=57.02ms count=19
+12-23 08:41:42.911 D/EGL_emulation( 6257): app_time_stats: avg=1238.83ms min=25.12ms max=3630.48ms count=3
+12-23 08:41:43.948 D/EGL_emulation( 6257): app_time_stats: avg=42.86ms min=19.87ms max=62.99ms count=19

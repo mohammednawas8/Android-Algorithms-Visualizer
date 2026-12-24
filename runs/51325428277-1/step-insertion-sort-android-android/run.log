@@ -1,0 +1,63 @@
+11:55:59.536  test step-insertion-sort-android on android started
+11:56:05.259  plan: no saved plan (llm:claude-opus-5-6, 7 steps)
+11:56:09.626  reinstall app com.example.algorithmsvisualizer (4357 ms)
+11:56:16.914  launch app (7288 ms)
+11:56:19.571  start recording (2371 ms)
+11:56:19.579  step 1: On the home screen, tap the 'Sort' card | expect: A list of sorting algorithms opens and includes 'Insertion Sort'
+11:56:25.099  step 1 read screen 6 elements (5248 ms)
+11:56:25.521  step 1 pre-check jev scored 0.02 (419 ms)
+11:56:26.402  step 1 decide llm:claude-haiku-5-5 -> tap [@e18] OTHER "Sort" (880 ms)
+11:56:29.651  step 1 action: tap [@e18] OTHER "Sort" -> done (3248 ms)
+11:56:30.926  step 1 read screen 15 elements (1188 ms)
+11:56:31.380  step 1 score jev scored 0.98 (448 ms)
+11:56:31.388  step 1 PASSED (0.98) in 11810 ms
+11:56:31.389  step 2: In the sort list, tap 'Insertion Sort' | expect: The visualizer opens with the title 'Insertion Sort', and the selected 'Code' tab shows source code for insertion sort
+11:56:32.855  step 2 read screen 15 elements (1179 ms)
+11:56:33.162  step 2 pre-check jev scored 0.08 (303 ms)
+11:56:34.013  step 2 decide llm:claude-haiku-5-5 -> tap [@e18] OTHER "Insertion Sort" (850 ms)
+11:56:36.946  step 2 action: tap [@e18] OTHER "Insertion Sort" -> done (2933 ms)
+11:56:38.501  step 2 read screen 38 elements (1554 ms)
+11:56:38.741  step 2 score jev scored 0.98 (238 ms)
+11:56:38.742  step 2 PASSED (0.98) in 7353 ms
+11:56:38.742  step 3: Tap the 'Description' tab | expect: The 'Description' tab shows text describing insertion sort that mentions sorting playing cards in your hands
+11:56:40.195  step 3 read screen 38 elements (1186 ms)
+11:56:40.346  step 3 pre-check jev scored 0.02 (150 ms)
+11:56:42.141  step 3 decide llm:claude-haiku-5-5 -> tap [@e43] OTHER "Description" (1795 ms)
+11:56:43.646  step 3 action: tap [@e43] OTHER "Description" -> done (1505 ms)
+11:56:44.579  step 3 read screen 38 elements (933 ms)
+11:56:44.752  step 3 score jev scored 0.98 (172 ms)
+11:56:44.753  step 3 PASSED (0.98) in 6011 ms
+11:56:44.753  step 4: Note the order of the numbers on the bars from left to right and which bars, if any, are highlighted, then tap 'Next Step' once | expect: The visualizer still shows the 'Insertion Sort' bars with their numbers readable, after the first step of the animation
+11:56:45.922  step 4 read screen 38 elements (881 ms)
+11:56:46.101  step 4 pre-check jev scored 0.68 (179 ms)
+11:56:47.460  step 4 decide llm:claude-haiku-5-5 -> tap [@e55] OTHER "Next Step" (1359 ms)
+11:56:49.530  step 4 action: tap [@e55] OTHER "Next Step" -> done (2070 ms)
+11:56:51.122  step 4 read screen 38 elements (1591 ms)
+11:56:54.413  step 4 score llm:claude-haiku-5-5 scored 0.80 [escalated: jev scored 0.83, between the thresholds]: After the tap, the 'Insertion Sort' bars are still shown with readable values (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64) in the screenshot, though the step's highlighting is not visible. (3291 ms)
+11:56:55.994  step 4 decide llm:claude-haiku-5-5 -> done (1579 ms)
+11:56:59.423  step 4 score llm:claude-haiku-5-5 scored 0.85 [escalated: jev scored 0.83, between the thresholds]: After tapping 'Next Step', the screenshot still shows the Insertion Sort bars with all numbers readable (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64), though the tree text for one bar changed from 80 to 120. (3429 ms)
+11:57:01.160  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (1737 ms)
+11:57:02.161  step 4 action: wait 1000ms -> done (1000 ms)
+11:57:03.111  step 4 read screen 38 elements (950 ms)
+11:57:06.127  step 4 score llm:claude-haiku-5-5 scored 0.80 [escalated: jev scored 0.77, between the thresholds]: The 'Insertion Sort' title and bar values such as 100, 120, 120, 55, 40, 320, 534 and 64 are still readable after the tap on 'Next Step', and the accessibility tree shows the second bar label changed from '80' to '120', which suggests the animation advanced one step. (3016 ms)
+11:57:07.882  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (1754 ms)
+11:57:08.882  step 4 action: wait 1000ms -> done (1000 ms)
+11:57:09.647  step 4 read screen 38 elements (764 ms)
+11:57:12.480  step 4 score llm:claude-haiku-5-5 scored 0.85 [escalated: jev scored 0.74, between the thresholds]: After the tap, the screenshot still shows the Insertion Sort bar visualizer with all bar values (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64) readable, and the 'Next Step' button remains present. (2833 ms)
+11:57:15.427  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (2947 ms)
+11:57:16.428  step 4 action: wait 1000ms -> done (1000 ms)
+11:57:17.090  step 4 read screen 38 elements (662 ms)
+11:57:19.985  step 4 score llm:claude-haiku-5-5 scored 0.85 [escalated: jev scored 0.77, between the thresholds]: After the step the Insertion Sort bar chart is still displayed with readable value labels such as 100, 120, 55, 40, 320, 80, 534 and 64, and the Next Step button is still present. (2894 ms)
+11:57:21.390  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (1405 ms)
+11:57:22.391  step 4 action: wait 1000ms -> done (1001 ms)
+11:57:23.062  step 4 read screen 38 elements (671 ms)
+11:57:26.064  step 4 score llm:claude-haiku-5-5 scored 0.80 [escalated: jev scored 0.75, between the thresholds]: After the tap, the visualizer still shows the Insertion Sort bars with readable numbers (100, 120, 120, 55, 40, 320, 534, 64), and the bar at the position of the earlier '80' now reads '120', indicating the animation advanced one step. (3001 ms)
+11:57:28.297  step 4 decide llm:claude-haiku-5-5 -> wait 1000ms (2233 ms)
+11:57:29.297  step 4 action: wait 1000ms -> done (1000 ms)
+11:57:29.880  step 4 read screen 38 elements (582 ms)
+11:57:32.500  step 4 score llm:claude-haiku-5-5 scored 0.70 [escalated: jev scored 0.75, between the thresholds]: The visualizer still shows the Insertion Sort bars with readable numbers (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64), matching the expected outcome, though the screen looks unchanged so the step may not have visibly advanced. (2619 ms)
+11:57:32.501  step 4 FAILED (0.70): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it in 47748 ms
+11:57:32.502  step 4 MAJOR: no progress: the screen stayed the same over 3 actions and the expected outcome is not on it
+11:57:32.505  stopped: Stopped after step 4
+11:57:34.536  stop recording (2031 ms)
+11:57:36.739  verdict: FAILED; Step 4 failed (score 0.70): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it after 97 s, 17 paid model calls

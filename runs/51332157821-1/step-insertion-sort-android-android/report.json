@@ -1,0 +1,159 @@
+{
+  "key" : "step-insertion-sort-android",
+  "name" : "Step through Insertion Sort and read its code",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\".\nThe visualizer opens with the \"Code\" tab selected. The bottom bar has, from left to right: minus, play,\nplus, a back-step arrow, then a \"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Insertion Sort\"\n- **Visualizer**: Verify the title is \"Insertion Sort\" and the \"Code\" tab shows source code for insertion sort\n- **Visualizer**: Tap the \"Description\" tab and verify it describes insertion sort (it mentions sorting\n  playing cards in your hands)\n- **Visualizer**: Note the order of the numbers on the bars, then tap \"Next Step\" three times, one at a time\n- **Visualizer**: Verify the bars changed from the noted order (at least one bar moved or is highlighted)\n- **Visualizer**: Tap the back-step arrow (just left of \"Next Step\") and verify the bars change back by one step\n\nExpected: Next Step and back-step move the Insertion Sort animation forward and back, and the code and\ndescription tabs show insertion sort content.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "FAILED",
+  "reasons" : [ "Step 4 failed (score 0.30): no progress: the screen stayed the same over 3 actions; the last check scored 0.30, below the 0.95 needed to pass" ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "On the home screen, tap the 'Sort' group card",
+    "expectedOutcome" : "A list of sorting algorithms opens and includes an 'Insertion Sort' entry",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.85,
+      "escalated" : false,
+      "reasoning" : "Tapping the 'Sort' group card title @e18 should open the sorting algorithms list."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.97,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 3.42,
+    "durationMillis" : 9211,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 2,
+    "goal" : "In the sort list, tap 'Insertion Sort'",
+    "expectedOutcome" : "The visualizer opens with the title 'Insertion Sort', the 'Code' tab is selected and shows source code for insertion sort, and the bottom bar shows the 'Next Step' button",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Insertion Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.85,
+      "escalated" : false,
+      "reasoning" : "The 'Insertion Sort' card title is visible in the list and tapping it should open the visualizer for that algorithm."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.98,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/02-before.png",
+    "afterScreenshot" : "steps/02-after.png",
+    "videoOffsetSeconds" : 10.794,
+    "durationMillis" : 6553,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 3,
+    "goal" : "Tap the 'Description' tab",
+    "expectedOutcome" : "The 'Description' tab is selected and its text describes insertion sort, mentioning sorting playing cards in your hands",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e43] OTHER \"Description\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "Tapping the 'Description' tab at @e43 should select it and show the insertion sort description."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.98,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/03-before.png",
+    "afterScreenshot" : "steps/03-after.png",
+    "videoOffsetSeconds" : 16.671,
+    "durationMillis" : 5015,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 4,
+    "goal" : "Note the order of the numbers on the bars and any highlighted bars, then tap 'Next Step' once",
+    "expectedOutcome" : "The visualizer is still open on 'Insertion Sort' and the bars show the state after the first step, with the starting order of the numbers noted for later comparison",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e55] OTHER \"Next Step\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.85,
+      "escalated" : false,
+      "reasoning" : "The goal requires noting the starting bar order (100, 120, 80, 55, 40, 5, 25, 320, 80, 23, 534, 64) and then tapping 'Next Step' once, which is @e55."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The Next Step tap was already made, but the bars still show the starting order (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64) with no highlighted bars, so the post-step state may not have rendered yet and I should wait before doing anything else."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "The Next Step tap was already made, and the bars still show the starting order (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64) with no highlight, so the visualizer may still be updating and I should wait rather than tap again."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The Next Step tap was already made, so the goal is complete, but the bars have not yet visibly changed to the post-step state, so I should wait for the visualizer to update rather than tap again."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.4,
+      "escalated" : false,
+      "reasoning" : "Next Step was already tapped once and the bars still show the starting order with no highlight, so I'll wait for the visualizer to update rather than tap again."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "Next Step was already tapped once, so tapping it again would break the step's single-tap rule; the bars still look unchanged, so I'll wait for the visualizer to update."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "Next Step was already tapped once, and the bars still show the starting order (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64) with no highlights, so I should wait for the visualizer to update rather than tap again."
+    } ],
+    "verdict" : "FAILED",
+    "probability" : 0.3,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The visualizer is still titled 'Insertion Sort' and 'Next Step' is still present, but the bar values match the starting order with no visible change, so it is unclear whether the first step was applied.",
+    "escalations" : 8,
+    "beforeScreenshot" : "steps/04-before.png",
+    "afterScreenshot" : "steps/04-after.png",
+    "videoOffsetSeconds" : 22.001,
+    "durationMillis" : 67092,
+    "note" : "no progress: the screen stayed the same over 3 actions; the last check scored 0.30, below the 0.95 needed to pass",
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "no saved plan (llm:claude-opus-5-6, 7 steps)",
+  "startedAt" : "2026-12-23T12:31:39.104157851Z",
+  "durationMillis" : 108186,
+  "modelCalls" : 19,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-123137/step-insertion-sort-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-123137/step-insertion-sort-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The test failed at the first \"Next Step\" tap. The bars stayed in their starting order (100, 120, 120, 55, 40, 5, 25, 320, 80, 23, 534, 64) with no highlighting, and the screen was unchanged after three attempts, scoring 0.30 against the 0.95 threshold. The app was on the Insertion Sort visualizer with the Description tab showing the expected text, and the \"Next Step\" control was present, so the setup and navigation steps look correct. This does not look like a UI change, since the labels and controls match the plan, so the test does not need updating yet. The most likely cause is an app bug where Next Step does not advance the visualization, but first confirm the tap actually landed on the Next Step button and was not a dead or mis-targeted element, since an environment or tap-targeting problem would look identical.",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-123137/step-insertion-sort-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}

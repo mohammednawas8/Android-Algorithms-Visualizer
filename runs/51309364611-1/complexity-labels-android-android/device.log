@@ -1,0 +1,41 @@
+--------- beginning of main
+12-23 10:30:41.014 I/ithmsvisualizer( 2930): Late-enabling -Xcheck:jni
+12-23 10:30:41.070 I/ithmsvisualizer( 2930): Using CollectorTypeCMC GC.
+12-23 10:30:41.071 W/ithmsvisualizer( 2930): Unexpected CPU variant for x86: x86_64.
+12-23 10:30:41.071 W/ithmsvisualizer( 2930): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 10:30:41.191 D/nativeloader( 2930): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 10:30:41.334 D/CompatChangeReporter( 2930): Compat change id reported: 171979766; UID 10209; state: ENABLED
+12-23 10:30:41.367 W/ziparchive( 2930): Unable to open '/data/app/~~1q193vJBiPGwjJdvLnUvaQ==/com.example.algorithmsvisualizer-JeftfDeKQmN9C_c28PxkXQ==/base.dm': No such file or directory
+12-23 10:30:41.367 W/ziparchive( 2930): Unable to open '/data/app/~~1q193vJBiPGwjJdvLnUvaQ==/com.example.algorithmsvisualizer-JeftfDeKQmN9C_c28PxkXQ==/base.dm': No such file or directory
+12-23 10:30:41.778 D/nativeloader( 2930): Configuring clns-7 for other apk /data/app/~~1q193vJBiPGwjJdvLnUvaQ==/com.example.algorithmsvisualizer-JeftfDeKQmN9C_c28PxkXQ==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~1q193vJBiPGwjJdvLnUvaQ==/com.example.algorithmsvisualizer-JeftfDeKQmN9C_c28PxkXQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 10:30:41.800 V/GraphicsEnvironment( 2930): Currently set values for:
+12-23 10:30:41.803 V/GraphicsEnvironment( 2930):   angle_gl_driver_selection_pkgs=[]
+12-23 10:30:41.803 V/GraphicsEnvironment( 2930):   angle_gl_driver_selection_values=[]
+12-23 10:30:41.803 V/GraphicsEnvironment( 2930): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 10:30:41.803 V/GraphicsEnvironment( 2930): Neither updatable production driver nor prerelease driver is supported.
+12-23 10:30:41.892 W/HWUI    ( 2930): Unknown dataspace 0
+12-23 10:30:42.154 W/ithmsvisualizer( 2930): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:30:42.154 W/ithmsvisualizer( 2930): Common causes for lock verification issues are non-optimized dex code
+12-23 10:30:42.154 W/ithmsvisualizer( 2930): and incorrect proguard optimizations.
+12-23 10:30:42.157 W/ithmsvisualizer( 2930): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:30:42.158 W/ithmsvisualizer( 2930): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 10:30:42.231 I/EGL_emulation( 2930): Opening libGLESv1_CM_emulation.so
+12-23 10:30:42.232 I/EGL_emulation( 2930): Opening libGLESv2_emulation.so
+12-23 10:30:42.257 W/HWUI    ( 2930): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 10:30:42.340 I/Gralloc4( 2930): mapper 4.x is not supported
+12-23 10:30:42.526 I/Choreographer( 2930): Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-23 10:30:42.562 I/HWUI    ( 2930): Davey! duration=702ms; Flags=1, FrameTimelineVsyncId=3697, IntendedVsync=53596764754, Vsync=53663431418, InputEventId=0, HandleInputStart=53671496281, AnimationStart=53671500324, PerformTraversalsStart=53671568790, DrawStart=54149553702, FrameDeadline=53613431420, FrameInterval=53671465121, FrameStartTime=16666666, SyncQueued=54155188064, SyncStart=54156316737, IssueDrawCommandsStart=54156573521, SwapBuffers=54186419111, FrameCompleted=54300143450, DequeueBufferDuration=2666, QueueBufferDuration=161471, GpuCompleted=54300143450, SwapBuffersCompleted=54294702787, DisplayPresentTime=0, CommandSubmissionCompleted=54186419111, 
+12-23 10:30:43.360 I/HWUI    ( 2930): Davey! duration=1325ms; Flags=0, FrameTimelineVsyncId=3720, IntendedVsync=53746764748, Vsync=54296764726, InputEventId=0, HandleInputStart=54306296161, AnimationStart=54306300055, PerformTraversalsStart=54807490307, DrawStart=54807595504, FrameDeadline=54330098058, FrameInterval=54299558163, FrameStartTime=16666666, SyncQueued=54887700989, SyncStart=54895606195, IssueDrawCommandsStart=54896125519, SwapBuffers=54990828085, FrameCompleted=55080280174, DequeueBufferDuration=5953, QueueBufferDuration=270447, GpuCompleted=55080280174, SwapBuffersCompleted=55077681547, DisplayPresentTime=0, CommandSubmissionCompleted=54990828085, 
+12-23 10:30:43.914 I/ithmsvisualizer( 2930): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 10:30:44.244 I/Choreographer( 2930): Skipped 32 frames!  The application may be doing too much work on its main thread.
+[agent-device][mark][2026-12-23T10:30:49.058Z] Kite step 1: Tap the 'Sort' card on the home screen
+12-23 10:30:51.577 D/EGL_emulation( 2930): app_time_stats: avg=1502.13ms min=8.97ms max=7298.51ms count=6
+12-23 10:30:56.145 D/EGL_emulation( 2930): app_time_stats: avg=4567.71ms min=4567.71ms max=4567.71ms count=1
+[agent-device][mark][2026-12-23T10:31:06.445Z] Kite step 2: Tap 'Insertion Sort'
+12-23 10:31:34.909 D/EGL_emulation( 2930): app_time_stats: avg=6454.58ms min=30.13ms max=38029.17ms count=6
+12-23 10:31:35.306 I/ithmsvisualizer( 2930): Compiler allocated 4219KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+[agent-device][mark][2026-12-23T10:31:38.313Z] Kite step 3: Tap the back arrow to return to the algorithm list
+12-23 10:31:41.453 D/EGL_emulation( 2930): app_time_stats: avg=400.54ms min=17.32ms max=5525.96ms count=16
+[agent-device][mark][2026-12-23T10:31:47.458Z] Kite step 4: Tap 'Selection Sort'
+12-23 10:31:55.639 D/EGL_emulation( 2930): app_time_stats: avg=1761.83ms min=24.29ms max=13736.56ms count=8
+[agent-device][mark][2026-12-23T10:31:58.489Z] Kite step 5: Tap the back arrow to return to the algorithm list

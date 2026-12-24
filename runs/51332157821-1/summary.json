@@ -1,0 +1,85 @@
+{
+  "total" : 9,
+  "passed" : 7,
+  "failed" : 2,
+  "infraErrors" : 0,
+  "passedAfterRetry" : 0,
+  "tests" : [ {
+    "key" : "algorithm-descriptions-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 93775,
+    "reasons" : [ "Step 9 failed (score 0.07): no progress: the screen stayed the same over 3 actions; the last check scored 0.07, below the 0.95 needed to pass" ]
+  }, {
+    "key" : "algorithm-descriptions-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 73031,
+    "reasons" : [ "Step 9 failed (score 0.08): no progress: the screen stayed the same over 3 actions; the last check scored 0.08, below the 0.95 needed to pass" ]
+  }, {
+    "key" : "browse-algorithms-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 62744,
+    "reasons" : [ ]
+  }, {
+    "key" : "complexity-labels-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 95562,
+    "reasons" : [ ]
+  }, {
+    "key" : "play-bubble-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 93627,
+    "reasons" : [ ]
+  }, {
+    "key" : "play-heap-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 79915,
+    "reasons" : [ ]
+  }, {
+    "key" : "play-merge-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 107650,
+    "reasons" : [ ]
+  }, {
+    "key" : "play-quick-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 72014,
+    "reasons" : [ ]
+  }, {
+    "key" : "play-selection-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "PASSED",
+    "durationMillis" : 55259,
+    "reasons" : [ ]
+  }, {
+    "key" : "step-insertion-sort-android",
+    "attempt" : 1,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 108186,
+    "reasons" : [ "Step 4 failed (score 0.30): no progress: the screen stayed the same over 3 actions; the last check scored 0.30, below the 0.95 needed to pass" ]
+  }, {
+    "key" : "step-insertion-sort-android",
+    "attempt" : 2,
+    "device" : "emulator-5554",
+    "verdict" : "FAILED",
+    "durationMillis" : 67840,
+    "reasons" : [ "Step 5 failed (score 0.60): no progress: the screen stayed the same over 3 actions; the last check scored 0.60, below the 0.95 needed to pass" ]
+  } ]
+}

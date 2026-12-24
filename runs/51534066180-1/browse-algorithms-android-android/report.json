@@ -1,0 +1,104 @@
+{
+  "key": "browse-algorithms-android",
+  "name": "Browse the sorting algorithms",
+  "instructions": "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with a \"Search...\" bar and one group card, \"Sort\".\n\n# Test:\n\n- **Home Screen**: Verify the \"Sort\" card says \"6 algorithms\", then tap it\n- **Sort List (top)**: Verify \"Insertion Sort\", \"Selection Sort\" and \"Bubble Sort\" are listed, each with a picture\n  and a short description\n- **Sort List (bottom)**: Scroll down to the end of the list and verify \"Quick Sort\", \"Merge Sort\" and \"Heap Sort\"\n  are listed (the first three scroll out of view, which is expected)\n- **Sort List**: Tap the back arrow at the top left\n- **Home Screen**: Verify the home screen with the \"Sort\" card is shown again\n\nExpected: All six sorting algorithms are listed under the Sort group.",
+  "platform": "android",
+  "appVersion": "local",
+  "verdict": "PASSED",
+  "reasons": [],
+  "steps": [
+    {
+      "index": 1,
+      "goal": "On the home screen, check that the 'Sort' group card says '6 algorithms', then tap the 'Sort' card",
+      "expectedOutcome": "The Sort list opens with 'Insertion Sort', 'Selection Sort' and 'Bubble Sort' listed at the top, each with a picture and a short description",
+      "actions": [
+        {
+          "description": "tap [@e18] OTHER \"Sort\"",
+          "result": "done",
+          "model": "llm:claude-haiku-5-5",
+          "confidence": 0.8,
+          "escalated": false,
+          "reasoning": "The Sort card shows '6 algorithms', so I tap the Sort card title to open it."
+        }
+      ],
+      "verdict": "PASSED",
+      "probability": 0.97,
+      "scoredBy": "jev",
+      "escalations": 0,
+      "beforeScreenshot": "steps/01-before.png",
+      "afterScreenshot": "steps/01-after.png",
+      "videoOffsetSeconds": 5.8246374,
+      "durationMillis": 12893,
+      "warnings": []
+    },
+    {
+      "index": 2,
+      "goal": "Scroll down to the end of the Sort list (the first three algorithms may scroll out of view, which is expected)",
+      "expectedOutcome": "'Quick Sort', 'Merge Sort' and 'Heap Sort' are listed at the bottom of the Sort list",
+      "actions": [
+        {
+          "description": "scroll down",
+          "result": "done",
+          "model": "llm:claude-haiku-5-5",
+          "confidence": 0.7,
+          "escalated": false,
+          "reasoning": "The goal requires scrolling down the Sort list to reach Quick Sort, Merge Sort and Heap Sort at the bottom, which are not yet visible."
+        },
+        {
+          "description": "scroll down",
+          "result": "done",
+          "model": "llm:claude-haiku-5-5",
+          "confidence": 0.7,
+          "escalated": false,
+          "reasoning": "Merge Sort is at the bottom edge but Heap Sort is not yet visible, so the list needs to scroll further down."
+        }
+      ],
+      "verdict": "PASSED",
+      "probability": 0.95,
+      "scoredBy": "jev",
+      "escalations": 0,
+      "beforeScreenshot": "steps/02-before.png",
+      "afterScreenshot": "steps/02-after.png",
+      "videoOffsetSeconds": 14.725870853,
+      "durationMillis": 14569,
+      "warnings": []
+    },
+    {
+      "index": 3,
+      "goal": "Tap the back arrow at the top left of the Sort list",
+      "expectedOutcome": "The home screen is shown again with the 'Search...' bar and the 'Sort' card saying '6 algorithms'",
+      "actions": [
+        {
+          "description": "tap [@e14] BUTTON",
+          "result": "done",
+          "model": "llm:claude-haiku-5-5",
+          "confidence": 0.9,
+          "escalated": false,
+          "reasoning": "The goal is to tap the back arrow at the top left, which is the BUTTON labeled Back at e14 (with e15 as its label)."
+        }
+      ],
+      "verdict": "PASSED",
+      "probability": 0.97,
+      "scoredBy": "jev",
+      "escalations": 0,
+      "beforeScreenshot": "steps/03-before.png",
+      "afterScreenshot": "steps/03-after.png",
+      "videoOffsetSeconds": 29.156955631,
+      "durationMillis": 7010,
+      "warnings": []
+    }
+  ],
+  "checks": [],
+  "hooks": [],
+  "plan": "no saved plan (llm:claude-opus-5-6, 3 steps)",
+  "startedAt": "2026-12-24T07:18:07.260Z",
+  "durationMillis": 59072,
+  "modelCalls": 4,
+  "videoFiles": [
+    "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261224-071805/browse-algorithms-android-android/video.mp4",
+    "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261224-071805/browse-algorithms-android-android/video.gesture-telemetry.json"
+  ],
+  "dir": "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261224-071805/browse-algorithms-android-android",
+  "attempt": 1,
+  "device": "emulator-5554"
+}

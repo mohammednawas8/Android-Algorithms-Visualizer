@@ -1,0 +1,152 @@
+{
+  "key" : "play-heap-sort-android",
+  "name" : "Play the Heap Sort animation",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Heap Sort\" (scroll down if it is not visible; do not scroll if it already is)\n- **Visualizer**: Verify the title is \"Heap Sort\", \"O(nLogn)\" is shown at the top right, and the bars are not in order\n  (the first bar is 100)\n- **Visualizer**: Tap the play button (the second icon from the left); it turns into a pause icon\n- **Visualizer**: Wait until the bars stop moving (up to about two minutes)\n- **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:\n  5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534\n\nExpected: Playing Heap Sort sorts the bars into ascending order.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "FAILED",
+  "reasons" : [ "Step 4 failed (score 0.85): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "On the home screen, tap the 'Sort' card",
+    "expectedOutcome" : "A list of sorting algorithms is shown",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "The goal is to tap the 'Sort' card, and @e18 labeled 'Sort' is the card's title element on screen."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.96,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 1.077,
+    "durationMillis" : 4745,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 2,
+    "goal" : "In the sort list, tap 'Heap Sort'. Scroll down only if it is not already visible",
+    "expectedOutcome" : "The visualizer screen opens with the title 'Heap Sort', 'O(nLogn)' at the top right, and 12 bars that are not in order, with the first bar on the left labelled 100",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.85,
+      "escalated" : false,
+      "reasoning" : "'Heap Sort' is not visible in the list yet, so I need to scroll down to find it."
+    }, {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "'Heap Sort' is not among the visible list items (Bubble, Quick, Merge Sort), so I need to scroll down further to find it."
+    }, {
+      "description" : "tap [@e26] OTHER \"Heap Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "Heap Sort is visible in the list at e26, so tap it without scrolling."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.96,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The visualizer screen shows the title 'Heap Sort', 'O(nLogn)' at the top right, and 12 unsorted bars with the first labelled 100, matching the expected outcome.",
+    "escalations" : 1,
+    "beforeScreenshot" : "steps/02-before.png",
+    "afterScreenshot" : "steps/02-after.png",
+    "videoOffsetSeconds" : 5.484,
+    "durationMillis" : 14476,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 3,
+    "goal" : "Tap the play button, the second icon from the left in the bottom bar (between the minus and plus icons)",
+    "expectedOutcome" : "The play icon turns into a pause icon",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e50] BUTTON",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.7,
+      "escalated" : false,
+      "reasoning" : "The play icon is the second icon from the left in the bottom bar, and the element list places the second bottom-bar button at @e50 after the minus button @e49."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.97,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/03-before.png",
+    "afterScreenshot" : "steps/03-after.png",
+    "videoOffsetSeconds" : 19.866,
+    "durationMillis" : 8773,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 4,
+    "goal" : "Wait until the bars stop moving, allowing up to about two minutes, without tapping any controls",
+    "expectedOutcome" : "The bars are no longer moving and are sorted from smallest on the left to largest on the right, reading: 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534 (the bar for 5 is very short)",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.7,
+      "escalated" : false,
+      "reasoning" : "The bars are still unsorted and the sort appears to be in progress, so I should wait without touching any controls until the animation settles."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.7,
+      "escalated" : false,
+      "reasoning" : "The bars are not yet in sorted order and the sort appears to still be in progress, so I should wait without tapping any controls until the animation settles."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The bars appear sorted in the screenshot, but the earlier done answer was rejected, so the animation may still be running; I should keep waiting without tapping any controls."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The bars already appear in sorted order, but the previous 'done' was rejected, so the animation may still be running; I'll keep waiting without tapping any controls."
+    } ],
+    "verdict" : "FAILED",
+    "probability" : 0.85,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The screenshot shows the bars labeled 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534 in ascending order left to right, matching the expected sequence, though the accessibility tree after the actions omits the 5, 23 and 25 labels and does not confirm the bars have stopped moving.",
+    "escalations" : 4,
+    "beforeScreenshot" : "steps/04-before.png",
+    "afterScreenshot" : "steps/04-after.png",
+    "videoOffsetSeconds" : 30.367,
+    "durationMillis" : 29206,
+    "note" : "no progress: the screen stayed the same over 3 actions and the expected outcome is not on it",
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "saved plan (llm:claude-opus-5-6, 4 steps)",
+  "startedAt" : "2026-12-23T10:59:31.704613302Z",
+  "durationMillis" : 66391,
+  "modelCalls" : 15,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105748/play-heap-sort-android-android-attempt2/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105748/play-heap-sort-android-android-attempt2/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The test likely failed on a false negative, not a real app bug. The final screenshot shows the bars in the expected ascending order (5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534), and the play control shows a play icon rather than pause, which suggests the animation had finished. The report flagged the step because the screen stopped changing for three actions, which is the expected result once sorting completes. The accessibility tree also omits labels for the first three bars, so the harness could not confirm their order from text. This doesn't look like a UI change or an app bug. To fix the test, treat a stable, sorted final state as success instead of failure, and verify bar values from the screenshot or from labels that appear in the tree.",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105748/play-heap-sort-android-android-attempt2",
+  "attempt" : 2,
+  "device" : "emulator-5554"
+}

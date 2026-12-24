@@ -1,0 +1,53 @@
+09:19:21.815  test browse-algorithms-android on android started
+09:19:23.310  plan: no saved plan (llm:gemini-3.5-flash-lite, 5 steps)
+09:19:26.904  reinstall app com.example.algorithmsvisualizer (3589 ms)
+09:19:33.580  launch app (6674 ms)
+09:19:35.453  start recording (1636 ms)
+09:19:35.458  step 1: Verify the Sort card says 6 algorithms and tap it | expect: The Sort list screen opens showing sorting algorithms
+09:19:39.866  step 1 read screen 6 elements (4188 ms)
+09:19:40.347  step 1 pre-check jev scored 0.13 (478 ms)
+09:19:41.375  step 1 decide llm:gemini-3.5-flash-lite -> tap [@e17] OTHER (1028 ms)
+09:19:43.890  step 1 action: tap [@e17] OTHER -> done (2515 ms)
+09:19:45.062  step 1 read screen 15 elements (1113 ms)
+09:19:51.643  step 1 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.41, between the thresholds]: The Sort list screen successfully opened showing sorting algorithms such as Insertion Sort, Selection Sort, and Bubble Sort. (6576 ms)
+09:19:51.650  step 1 PASSED (1.00) in 16192 ms
+09:19:51.652  step 2: Verify Insertion Sort, Selection Sort, and Bubble Sort are listed with pictures and short descriptions | expect: The top three sorting algorithms are visible with their details
+09:19:53.075  step 2 read screen 15 elements (1178 ms)
+09:19:53.431  step 2 pre-check jev scored 0.91 (354 ms)
+09:19:59.638  step 2 decide llm:gemini-3.5-flash-lite -> done (6207 ms)
+09:20:03.474  step 2 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.93, between the thresholds]: Insertion Sort, Selection Sort, and Bubble Sort are all visible with pictures and descriptions. (3836 ms)
+09:20:03.475  step 2 PASSED (1.00) in 11823 ms
+09:20:03.475  step 3: Scroll down to the end of the list and verify Quick Sort, Merge Sort, and Heap Sort are listed | expect: The bottom three sorting algorithms are visible and the first three have scrolled out of view
+09:20:04.735  step 3 read screen 15 elements (1069 ms)
+09:20:05.088  step 3 pre-check jev scored 0.02 (352 ms)
+09:20:11.612  step 3 decide llm:gemini-3.5-flash-lite -> scroll down (6524 ms)
+09:20:13.748  step 3 action: scroll down -> done (2135 ms)
+09:20:14.341  step 3 read screen 16 elements (592 ms)
+09:20:14.631  step 3 score jev scored 0.07 (289 ms)
+09:20:17.017  step 3 decide llm:gemini-3.5-flash-lite -> scroll down (2385 ms)
+09:20:19.246  step 3 action: scroll down -> done (2229 ms)
+09:20:19.995  step 3 read screen 15 elements (749 ms)
+09:20:22.074  step 3 score llm:gemini-3.5-flash-lite scored 0.30 [escalated: jev scored 0.85, between the thresholds]: The screen shows Quick Sort, Merge Sort, and Heap Sort, but the first three sorting algorithms have not scrolled out of view and the end of the list is not reached. (2078 ms)
+09:20:26.948  step 3 decide llm:gemini-3.5-flash-lite -> done (4873 ms)
+09:20:28.675  step 3 score llm:gemini-3.5-flash-lite scored 0.30 [escalated: jev scored 0.81, between the thresholds]: Quick Sort is still visible at the top, so the expected outcome that the first three algorithms scrolled out of view is not met. (1727 ms)
+09:20:29.931  step 3 decide llm:gemini-3.5-flash-lite -> scroll down (1255 ms)
+09:20:31.949  step 3 action: scroll down -> done (2018 ms)
+09:20:32.510  step 3 read screen 15 elements (560 ms)
+09:20:56.457  step 3 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.72, between the thresholds]: The screen shows Quick Sort, Merge Sort, and Heap Sort at the bottom of the list, fulfilling the goal. (23946 ms)
+09:20:56.459  step 3 PASSED (1.00) in 52984 ms
+09:20:56.459  step 4: Tap the back arrow at the top left | expect: The home screen is shown again with the Sort card
+09:20:57.155  step 4 read screen 15 elements (570 ms)
+09:20:57.520  step 4 pre-check jev scored 0.05 (364 ms)
+09:20:59.074  step 4 decide llm:gemini-3.5-flash-lite -> tap [@e14] BUTTON (1554 ms)
+09:21:00.362  step 4 action: tap [@e14] BUTTON -> done (1288 ms)
+09:21:00.780  step 4 read screen 6 elements (417 ms)
+09:21:02.452  step 4 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.85, between the thresholds]: The app successfully returned to the home screen showing the Sort card. (1672 ms)
+09:21:02.452  step 4 PASSED (1.00) in 5993 ms
+09:21:02.452  step 5: Verify the home screen with the Sort card is shown and all six algorithms were successfully browsed | expect: The home screen is displayed, confirming all six sorting algorithms are listed under the Sort group
+09:21:02.983  step 5 read screen 6 elements (400 ms)
+09:21:03.163  step 5 pre-check jev scored 0.29 (180 ms)
+09:21:04.882  step 5 decide llm:gemini-3.5-flash-lite -> done (1719 ms)
+09:21:08.277  step 5 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.30, between the thresholds]: The Sort card displaying 6 algorithms is successfully shown on the home screen. (3394 ms)
+09:21:08.278  step 5 PASSED (1.00) in 5825 ms
+09:21:10.202  stop recording (1921 ms)
+09:21:11.762  verdict: PASSED after 109 s, 15 paid model calls

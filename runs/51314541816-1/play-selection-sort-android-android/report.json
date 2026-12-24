@@ -1,0 +1,166 @@
+{
+  "key" : "play-selection-sort-android",
+  "name" : "Play the Selection Sort animation",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Sort List**: Tap \"Selection Sort\" (scroll down if it is not visible; do not scroll if it already is)\n- **Visualizer**: Verify the title is \"Selection Sort\", \"O(n^2)\" is shown at the top right, and the bars are not in order\n  (the first bar is 100)\n- **Visualizer**: Tap the play button (the second icon from the left); it turns into a pause icon\n- **Visualizer**: Wait until the bars stop moving (up to about two minutes)\n- **Visualizer**: Verify the bars are now sorted from smallest on the left to largest on the right:\n  5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534\n\nExpected: Playing Selection Sort sorts the bars into ascending order.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "FAILED",
+  "reasons" : [ "Step 4 failed (score 0.90): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "On the home screen, tap the 'Sort' card",
+    "expectedOutcome" : "The sort list screen opens and shows a list of sorting algorithms",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "The goal is to tap the 'Sort' card, and element @e18 labeled 'Sort' is present on screen."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.96,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 4.757,
+    "durationMillis" : 9923,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 2,
+    "goal" : "In the sort list, tap 'Selection Sort'. Scroll down only if it is not already visible; do not scroll if it is",
+    "expectedOutcome" : "The visualizer screen opens with the title 'Selection Sort', 'O(n^2)' at the top right, and 12 numbered bars that are not in order, the first bar being 100",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e22] OTHER \"Selection Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.93,
+      "escalated" : false,
+      "reasoning" : "'Selection Sort' title is visible at @e22, so tap it without scrolling."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.97,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The visualizer screen shows the title 'Selection Sort', 'O(n^2)' at top right, and 12 numbered bars starting with 100 and not in sorted order.",
+    "escalations" : 1,
+    "beforeScreenshot" : "steps/02-before.png",
+    "afterScreenshot" : "steps/02-after.png",
+    "videoOffsetSeconds" : 11.307,
+    "durationMillis" : 7454,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 3,
+    "goal" : "Tap the play button in the bottom bar (the second icon from the left, between minus and plus)",
+    "expectedOutcome" : "The play icon turns into a pause icon in the same position",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e51] BUTTON",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The play button is the second icon from the left in the bottom bar, between minus (e50) and plus (e52), so tapping e51 should toggle it to pause."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "The previous tap on the play control was already made, so tapping again could toggle it back; waiting lets the icon update to the pause state."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "The play button at @e51 was already tapped, and the screen still shows the play icon, so I'll wait for the UI to update before deciding whether another tap is needed."
+    }, {
+      "description" : "tap [@e51] BUTTON",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.5,
+      "escalated" : false,
+      "reasoning" : "The play icon is still shown after the earlier tap on @e51 and the waits, so I'm tapping the same play button once more."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.97,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 2,
+    "beforeScreenshot" : "steps/03-before.png",
+    "afterScreenshot" : "steps/03-after.png",
+    "videoOffsetSeconds" : 18.217,
+    "durationMillis" : 29838,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 4,
+    "goal" : "Wait, without tapping anything, until the bars stop moving (allow up to about two minutes for the animation to finish)",
+    "expectedOutcome" : "The bars have stopped moving and are sorted in ascending order from left to right: 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534 (the bar for 5 is very short)",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The bars are still unsorted and the sort animation appears to be in progress, so I should wait without tapping anything until it finishes."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.8,
+      "escalated" : false,
+      "reasoning" : "The animation is still running with bars unsorted (320, 120, 534, 100 are out of order), so I should wait without tapping anything."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The bars already appear in ascending order, but the previous check said the outcome was not confirmed, so the animation may still be running and I should keep waiting without tapping."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The bars appear sorted in ascending order, but a previous check found the outcome not yet confirmed, so I should wait for the animation to finish without tapping anything."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The bars already appear in ascending order, but a previous 'done' was rejected, so the animation may still be running; I'll wait without tapping."
+    } ],
+    "verdict" : "FAILED",
+    "probability" : 0.9,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "The screenshot shows the bars in ascending order 5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534 with the play icon showing and 'Next Step' active, so the animation appears to have finished.",
+    "escalations" : 5,
+    "beforeScreenshot" : "steps/04-before.png",
+    "afterScreenshot" : "steps/04-after.png",
+    "videoOffsetSeconds" : 48.518,
+    "durationMillis" : 30123,
+    "note" : "no progress: the screen stayed the same over 3 actions and the expected outcome is not on it",
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "no saved plan (llm:claude-opus-5-6, 4 steps)",
+  "startedAt" : "2026-12-23T10:58:00.872023031Z",
+  "durationMillis" : 98131,
+  "modelCalls" : 21,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105759/play-selection-sort-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105759/play-selection-sort-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The screenshot shows the bars already in ascending order (5, 23, 25, 40, 55, 64, 80, 80, 100, 120, 320, 534), and the play icon has returned, so the animation appears to have finished. The failure looks like a false negative. The accessibility tree lists only the bars from 40 onward, so the 5, 23, and 25 labels were not captured, and the \"no progress\" check then flagged the unchanged screen. This points to a test-harness or verification problem, not a UI change or an app bug. Re-run the test, or check the bar order from the screenshot rather than the element tree, and confirm the first three bars are included in the dump.",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-105759/play-selection-sort-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}

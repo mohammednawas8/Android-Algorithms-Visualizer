@@ -1,0 +1,138 @@
+<!doctype html><html><head><meta charset=utf-8><title>Browse the sorting algorithms</title><style>
+        body{font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:24px;color:#1d1d1f;max-width:1200px}
+        h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:24px 0 8px}
+        .meta{color:#666} .badge{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:600;font-size:12px}
+        .PASSED{background:#e3f6e8;color:#1a7f37} .FAILED{background:#fde8e8;color:#b42318} .INFRA_ERROR,.UNCERTAIN{background:#fff4e0;color:#9a5b00}
+        table{border-collapse:collapse;width:100%} th,td{border-bottom:1px solid #eee;padding:8px;text-align:left;vertical-align:top}
+        th{font-size:12px;color:#666;font-weight:600} img{max-width:140px;border:1px solid #ddd;border-radius:6px}
+        .ai{background:#f4f6fb;border-left:3px solid #7a8bd1;padding:10px 14px;margin:12px 0} ul{margin:4px 0;padding-left:18px}
+        code{background:#f3f3f3;padding:1px 4px;border-radius:4px}
+        [role=tablist]{display:flex;gap:4px;border-bottom:1px solid #ddd;margin-top:20px}
+        [role=tab]{font:inherit;font-weight:600;padding:8px 16px;border:0;border-bottom:2px solid transparent;background:none;color:#666;cursor:pointer}
+        [role=tab][aria-selected=true]{color:#1d1d1f;border-bottom-color:#7a8bd1} [role=tab]:focus-visible{outline:2px solid #7a8bd1}
+        .WARN{background:#fff0d9;color:#8a4b00} .minor{background:#fff0d9;color:#8a4b00;border-left:3px solid #f59e0b;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .major{background:#fde8e8;color:#b42318;border-left:3px solid #b42318;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .failed-step{background:#fff5f5} .failed-step.flash{outline:2px solid #b42318}
+        .failpart{color:#b42318;background:#fde8e8;text-decoration:none;border-radius:3px;cursor:pointer} .failpart:hover{text-decoration:underline}
+        .logbar{display:flex;gap:12px;align-items:center;margin:8px 0} #log-search{flex:1;max-width:420px;font:inherit;padding:6px 10px;border:1px solid #ccc;border-radius:6px}
+        #log-download{font:inherit;font-weight:600;padding:6px 14px;border:1px solid #7a8bd1;border-radius:6px;background:#f4f6fb;cursor:pointer}
+        #log-view{max-height:70vh;overflow:auto} mark{background:#ffe58a}
+        .instructions{white-space:pre-wrap;font:13px/1.6 ui-monospace,Menlo,monospace;background:#f7f7f8;padding:16px;border-radius:8px}
+    /*kite-nav*/
+.kn{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  margin:-24px -24px 20px;padding:12px 24px;background:#fff;border-bottom:1px solid #e6e8ef;
+  font:14px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 1px 3px rgba(20,30,60,.05)}
+.kn .brand{font-weight:700;color:#5b6cc9;text-decoration:none;letter-spacing:.2px}
+.kn .crumbs{display:flex;gap:8px;align-items:center;color:#8a8fa3;min-width:0}
+.kn .crumbs a{color:#3b4260;text-decoration:none} .kn .crumbs a:hover{text-decoration:underline}
+.kn .crumbs .here{color:#1d1d1f;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+.kn .pager{margin-left:auto;display:flex;gap:8px}
+.kn .pager a,.kn .pager span{padding:6px 12px;border:1px solid #d9dcea;border-radius:8px;text-decoration:none;color:#3b4260;font-weight:600}
+.kn .pager a:hover{border-color:#5b6cc9;color:#5b6cc9} .kn .pager span{opacity:.35}
+</style></head><body><nav class=kn><a class=brand href='../../../index.html'>Kite</a><div class=crumbs><a href='../../../index.html'>All runs</a> <span>›</span> <a href='../index.html'>Run 51287973038 · smoke</a> <span>›</span> <span class=here>Browse the sorting algorithms (1/3)</span></div><div class=pager><span>← Prev</span><a href='../browse-algorithms-android-android-attempt2/report.html' title='Next test (→)'>Next →</a></div></nav><script>addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')location.href='../browse-algorithms-android-android-attempt2/report.html';})</script><h1>Browse the sorting algorithms <span class='badge FAILED'>FAILED</span></h1><div class=meta><code>browse-algorithms-android</code> · android · emulator-5554 · app local · 135s · 18 paid model calls · plan: no saved plan (llm:gemini-3.5-flash-lite, 5 steps) · 2026-12-23T08:38:04.193786805Z</div><h2>Why</h2><ul><li>Step 5 failed (score 0.10): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it</li></ul><div class=ai><b>AI explanation</b> (advice only, does not affect the result)<br>The test failed during a redundant verification step after successfully navigating through the app and confirming all sorting algorithms were visible. The evidence shows that steps 1 through 4 passed—including scrolling down to view Quick Sort, Merge Sort, and Heap Sort—and the final failure occurred simply because the test script added an extra abstract verification step rather than a concrete UI action. This is a test plan issue caused by an unnecessary and poorly defined final assertion step, not an app bug, UI change, or environment problem.</div><div role=tablist><button role=tab id=tab-run aria-selected=true aria-controls=panel-run>Run</button><button role=tab id=tab-instructions aria-selected=false aria-controls=panel-instructions>Instructions</button><button role=tab id=tab-logs aria-selected=false aria-controls=panel-logs>Logs</button></div><div role=tabpanel id=panel-run aria-labelledby=tab-run><h2>Video</h2><video controls width=360 src='video.mp4'></video> <h2>Steps</h2><table><tr><th>#</th><th>Step</th><th>Actions</th><th>Score</th><th>Result</th><th>Before</th><th>After</th></tr><tr id='step-1'><td>1</td><td><b>Verify the Sort card says '6 algorithms' and tap it</b><br><span class=meta>Expect: The Sort list screen opens showing sorting algorithms</span><br><a href='video.mp4#t=4.7'>video at 4.7s</a></td><td><ul><li>tap [@e11] OTHER &quot;Sort&quot; → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li></ul></td><td>1.00<br><span class=meta>llm:gemini-3.5-flash-lite</span><br><span class=meta>The screen now displays the list of sorting algorithms as expected.</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/01-before.png'><img src='steps/01-before.png'></a></td><td><a href='steps/01-after.png'><img src='steps/01-after.png'></a></td></tr><tr id='step-2'><td>2</td><td><b>Verify Insertion Sort, Selection Sort, and Bubble Sort are listed with a picture and short description</b><br><span class=meta>Expect: The first three sorting algorithms are visible on screen</span><br><a href='video.mp4#t=28.7'>video at 28.7s</a></td><td><ul></ul></td><td>1.00<br><span class=meta>llm:gemini-3.5-flash-lite</span><br><span class=meta>The screen clearly displays Insertion Sort, Selection Sort, and Bubble Sort with their respective pictures and descriptions.</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/02-before.png'><img src='steps/02-before.png'></a></td><td><a href='steps/02-after.png'><img src='steps/02-after.png'></a></td></tr><tr id='step-3'><td>3</td><td><b>Scroll down to the end of the list and verify Quick Sort, Merge Sort, and Heap Sort are listed</b><br><span class=meta>Expect: The last three sorting algorithms are visible on screen and the first three are scrolled out of view</span><br><a href='video.mp4#t=38.4'>video at 38.4s</a></td><td><ul><li>scroll down → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li><li>scroll down → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li><li>scroll down → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li></ul></td><td>1.00<br><span class=meta>llm:gemini-3.5-flash-lite</span><br><span class=meta>The screen successfully displays Quick Sort, Merge Sort, and Heap Sort after scrolling.</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/03-before.png'><img src='steps/03-before.png'></a></td><td><a href='steps/03-after.png'><img src='steps/03-after.png'></a></td></tr><tr id='step-4'><td>4</td><td><b>Tap the back arrow at the top left</b><br><span class=meta>Expect: The home screen with the Sort card is shown again</span><br><a href='video.mp4#t=65.6'>video at 65.6s</a></td><td><ul><li>tap [@e14] BUTTON → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li></ul></td><td>0.95<br><span class=meta>jev</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/04-before.png'><img src='steps/04-before.png'></a></td><td><a href='steps/04-after.png'><img src='steps/04-after.png'></a></td></tr><tr id='step-5' class=failed-step><td>5</td><td><b>Verify all six sorting algorithms are listed under the Sort group by reviewing the test steps executed</b><br><span class=meta>Expect: All six sorting algorithms are confirmed to be listed under the Sort group</span><div class=major><b>Major:</b> no progress: the screen stayed the same over 3 actions and the expected outcome is not on it</div><br><a href='video.mp4#t=70.9'>video at 70.9s</a></td><td><ul><li>tap [@e18] OTHER &quot;Sort&quot; → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li><li>wait 1000ms → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li><li>scroll down → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li><li>scroll down → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li><li>scroll down → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li><li>scroll down → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li><li>scroll down → done<br><span class=meta>llm:gemini-3.5-flash-lite · conf 1.00</span></li></ul></td><td>0.10<br><span class=meta>jev</span></td><td><span class='badge FAILED'>FAILED</span></td><td><a href='steps/05-before.png'><img src='steps/05-before.png'></a></td><td><a href='steps/05-after.png'><img src='steps/05-after.png'></a></td></tr></table></div><div role=tabpanel id=panel-instructions aria-labelledby=tab-instructions hidden><h2>Instructions</h2><p class=meta>The part in red is what step 5 was carrying out when it failed. Click it to jump to that step.</p><pre class=instructions># Setup Instructions:
+
+The app is freshly installed. It opens on a home screen with a &quot;Search...&quot; bar and one group card, &quot;Sort&quot;.
+
+# Test:
+
+- **Home Screen**: Verify the &quot;Sort&quot; card says &quot;6 algorithms&quot;, then tap it
+- **Sort List (top)**: Verify &quot;Insertion Sort&quot;, &quot;Selection Sort&quot; and &quot;Bubble Sort&quot; are listed, each with a picture
+  and a short description
+- **Sort List (bottom)**: Scroll down to the end of the list and verify &quot;Quick Sort&quot;, &quot;Merge Sort&quot; and &quot;Heap Sort&quot;
+  are listed (the first three scroll out of view, which is expected)
+- **Sort List**: Tap the back arrow at the top left
+- **Home Screen**: Verify the home screen with the &quot;Sort&quot; card is shown again
+
+<a class=failpart href='#step-5' data-step='5' title='Go to step 5'>Expected: All six sorting algorithms are listed under the Sort group.</a>
+</pre></div><div role=tabpanel id=panel-logs aria-labelledby=tab-logs hidden data-title='Browse the sorting algorithms' data-key='browse-algorithms-android' data-verdict='FAILED' data-started='2026-12-23T08:38:04.193786805Z'><h2>Device logs</h2><div class=logbar><input id=log-search type=search placeholder='Search the device logs' aria-label='Search the device logs'> <span id=log-count class=meta aria-live=polite></span> <button id=log-download type=button title='Saves the lines shown below as a Markdown file'>Download .md</button></div><pre id=log-view class=instructions></pre><textarea id=log-data hidden>--------- beginning of main
+12-23 08:38:14.194 I/ithmsvisualizer( 3011): Late-enabling -Xcheck:jni
+12-23 08:38:14.209 I/ithmsvisualizer( 3011): Using CollectorTypeCMC GC.
+12-23 08:38:14.211 W/ithmsvisualizer( 3011): Unexpected CPU variant for x86: x86_64.
+12-23 08:38:14.211 W/ithmsvisualizer( 3011): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 08:38:14.225 D/nativeloader( 3011): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 08:38:14.485 D/CompatChangeReporter( 3011): Compat change id reported: 171979766; UID 10209; state: ENABLED
+12-23 08:38:14.544 W/ziparchive( 3011): Unable to open '/data/app/~~JTHEcGPtE1KpMO5fCrKTQw==/com.example.algorithmsvisualizer-EhK_quiWkZy7pp4qnCWh2g==/base.dm': No such file or directory
+12-23 08:38:14.545 W/ziparchive( 3011): Unable to open '/data/app/~~JTHEcGPtE1KpMO5fCrKTQw==/com.example.algorithmsvisualizer-EhK_quiWkZy7pp4qnCWh2g==/base.dm': No such file or directory
+12-23 08:38:15.031 D/nativeloader( 3011): Configuring clns-7 for other apk /data/app/~~JTHEcGPtE1KpMO5fCrKTQw==/com.example.algorithmsvisualizer-EhK_quiWkZy7pp4qnCWh2g==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~JTHEcGPtE1KpMO5fCrKTQw==/com.example.algorithmsvisualizer-EhK_quiWkZy7pp4qnCWh2g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 08:38:15.091 V/GraphicsEnvironment( 3011): Currently set values for:
+12-23 08:38:15.091 V/GraphicsEnvironment( 3011):   angle_gl_driver_selection_pkgs=[]
+12-23 08:38:15.091 V/GraphicsEnvironment( 3011):   angle_gl_driver_selection_values=[]
+12-23 08:38:15.091 V/GraphicsEnvironment( 3011): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 08:38:15.092 V/GraphicsEnvironment( 3011): Neither updatable production driver nor prerelease driver is supported.
+12-23 08:38:15.472 W/HWUI    ( 3011): Unknown dataspace 0
+12-23 08:38:15.823 W/ithmsvisualizer( 3011): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 08:38:15.823 W/ithmsvisualizer( 3011): Common causes for lock verification issues are non-optimized dex code
+12-23 08:38:15.823 W/ithmsvisualizer( 3011): and incorrect proguard optimizations.
+12-23 08:38:15.825 W/ithmsvisualizer( 3011): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 08:38:15.828 W/ithmsvisualizer( 3011): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 08:38:15.902 I/EGL_emulation( 3011): Opening libGLESv1_CM_emulation.so
+12-23 08:38:15.902 I/EGL_emulation( 3011): Opening libGLESv2_emulation.so
+12-23 08:38:15.944 W/HWUI    ( 3011): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 08:38:16.004 I/Gralloc4( 3011): mapper 4.x is not supported
+12-23 08:38:16.260 I/Choreographer( 3011): Skipped 41 frames!  The application may be doing too much work on its main thread.
+12-23 08:38:16.290 I/HWUI    ( 3011): Davey! duration=781ms; Flags=1, FrameTimelineVsyncId=3447, IntendedVsync=57230097942, Vsync=57230097942, InputEventId=0, HandleInputStart=57233586911, AnimationStart=57233590859, PerformTraversalsStart=57233593383, DrawStart=57777707819, FrameDeadline=57246764608, FrameInterval=57233566684, FrameStartTime=16666666, SyncQueued=57794899263, SyncStart=57796745853, IssueDrawCommandsStart=57798569140, SwapBuffers=57831063248, FrameCompleted=58013604923, DequeueBufferDuration=3597, QueueBufferDuration=504203, GpuCompleted=58013604923, SwapBuffersCompleted=58005282559, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=57831063248, 
+12-23 08:38:17.069 I/HWUI    ( 3011): Davey! duration=1490ms; Flags=0, FrameTimelineVsyncId=3469, IntendedVsync=57313431272, Vsync=57996764578, InputEventId=0, HandleInputStart=58018463279, AnimationStart=58018468388, PerformTraversalsStart=58538281293, DrawStart=58538389756, FrameDeadline=58046764576, FrameInterval=58013358169, FrameStartTime=16666666, SyncQueued=58556801800, SyncStart=58558222897, IssueDrawCommandsStart=58558245249, SwapBuffers=58706335780, FrameCompleted=58805270437, DequeueBufferDuration=2385, QueueBufferDuration=1310338, GpuCompleted=58805209974, SwapBuffersCompleted=58805270437, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=58706335780, 
+12-23 08:38:17.581 I/ithmsvisualizer( 3011): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-23 08:38:18.640 D/EGL_emulation( 3011): app_time_stats: avg=597.13ms min=31.60ms max=1498.58ms count=4
+12-23 08:38:18.660 I/HWUI    ( 3011): Davey! duration=1197ms; Flags=0, FrameTimelineVsyncId=3930, IntendedVsync=59196764530, Vsync=59196764530, InputEventId=0, HandleInputStart=59196958430, AnimationStart=59196959483, PerformTraversalsStart=59210284841, DrawStart=59210409024, FrameDeadline=59213431196, FrameInterval=59196951487, FrameStartTime=16666666, SyncQueued=59291302789, SyncStart=59291325081, IssueDrawCommandsStart=59291355228, SwapBuffers=60194393168, FrameCompleted=60393901714, DequeueBufferDuration=3146, QueueBufferDuration=2409573, GpuCompleted=60393747887, SwapBuffersCompleted=60393901714, DisplayPresentTime=0, CommandSubmissionCompleted=60194393168, 
+12-23 08:38:18.662 I/Choreographer( 3011): Skipped 65 frames!  The application may be doing too much work on its main thread.
+[agent-device][mark][2026-12-23T08:38:23.596Z] Kite step 1: Verify the Sort card says '6 algorithms' and tap it
+12-23 08:38:26.469 D/EGL_emulation( 3011): app_time_stats: avg=3914.31ms min=44.04ms max=7784.57ms count=2
+12-23 08:38:43.895 D/EGL_emulation( 3011): app_time_stats: avg=17425.77ms min=17425.77ms max=17425.77ms count=1
+12-23 08:38:44.570 I/HWUI    ( 3011): Davey! duration=798ms; Flags=0, FrameTimelineVsyncId=4341, IntendedVsync=85446763480, Vsync=85646763472, InputEventId=0, HandleInputStart=85662273987, AnimationStart=85662275209, PerformTraversalsStart=85683622919, DrawStart=85683669085, FrameDeadline=85696763470, FrameInterval=85660945545, FrameStartTime=16666666, SyncQueued=85688250937, SyncStart=85731769214, IssueDrawCommandsStart=85731896020, SwapBuffers=86218169891, FrameCompleted=86289242064, DequeueBufferDuration=2966, QueueBufferDuration=329035, GpuCompleted=86289156805, SwapBuffersCompleted=86289242064, DisplayPresentTime=0, CommandSubmissionCompleted=86218169891, 
+12-23 08:38:44.614 I/Choreographer( 3011): Skipped 37 frames!  The application may be doing too much work on its main thread.
+12-23 08:38:44.823 I/HWUI    ( 3011): Davey! duration=763ms; Flags=0, FrameTimelineVsyncId=4364, IntendedVsync=85746763468, Vsync=86363430110, InputEventId=0, HandleInputStart=86372563526, AnimationStart=86372564959, PerformTraversalsStart=86447650201, DrawStart=86447691659, FrameDeadline=86380096776, FrameInterval=86367543576, FrameStartTime=16666666, SyncQueued=86483460114, SyncStart=86484875880, IssueDrawCommandsStart=86484950760, SwapBuffers=86486731187, FrameCompleted=86511192765, DequeueBufferDuration=2985, QueueBufferDuration=711069, GpuCompleted=86511106063, SwapBuffersCompleted=86511192765, DisplayPresentTime=0, CommandSubmissionCompleted=86486731187, 
+[agent-device][mark][2026-12-23T08:38:49.737Z] Kite step 2: Verify Insertion Sort, Selection Sort, and Bubble Sort are listed with a picture and short description
+[agent-device][mark][2026-12-23T08:39:00.088Z] Kite step 3: Scroll down to the end of the list and verify Quick Sort, Merge Sort, and Heap Sort are listed
+12-23 08:39:05.929 D/EGL_emulation( 3011): app_time_stats: avg=4397.81ms min=38.34ms max=21171.28ms count=5
+12-23 08:39:07.007 D/EGL_emulation( 3011): app_time_stats: avg=59.50ms min=26.60ms max=109.43ms count=16
+12-23 08:39:12.164 D/EGL_emulation( 3011): app_time_stats: avg=1274.95ms min=30.85ms max=4976.98ms count=4
+12-23 08:39:13.180 D/EGL_emulation( 3011): app_time_stats: avg=44.94ms min=26.61ms max=60.94ms count=18
+12-23 08:39:21.595 D/EGL_emulation( 3011): app_time_stats: avg=2101.07ms min=45.40ms max=8242.11ms count=4
+12-23 08:39:22.624 D/EGL_emulation( 3011): app_time_stats: avg=41.64ms min=26.85ms max=64.44ms count=19
+[agent-device][mark][2026-12-23T08:39:28.147Z] Kite step 4: Tap the back arrow at the top left
+12-23 08:39:31.392 D/EGL_emulation( 3011): app_time_stats: avg=2176.85ms min=31.02ms max=8568.51ms count=4
+12-23 08:39:31.894 I/ithmsvisualizer( 3011): Background concurrent mark compact GC freed 3832KB AllocSpace bytes, 1(24KB) LOS objects, 49% free, 4289KB/8578KB, paused 66us,2.051ms total 125.496ms
+[agent-device][mark][2026-12-23T08:39:33.653Z] Kite step 5: Verify all six sorting algorithms are listed under the Sort group by reviewing the test steps executed
+12-23 08:39:38.981 D/EGL_emulation( 3011): app_time_stats: avg=945.08ms min=40.77ms max=7139.61ms count=8
+12-23 08:39:49.011 D/EGL_emulation( 3011): app_time_stats: avg=1242.67ms min=30.27ms max=9571.60ms count=8
+12-23 08:39:50.049 D/EGL_emulation( 3011): app_time_stats: avg=43.25ms min=24.20ms max=73.96ms count=17
+12-23 08:39:54.609 D/EGL_emulation( 3011): app_time_stats: avg=907.50ms min=24.53ms max=4352.39ms count=5
+12-23 08:39:55.648 D/EGL_emulation( 3011): app_time_stats: avg=42.30ms min=22.72ms max=65.37ms count=19
+12-23 08:40:02.493 D/EGL_emulation( 3011): app_time_stats: avg=6798.21ms min=6798.21ms max=6798.21ms count=1
+12-23 08:40:03.504 D/EGL_emulation( 3011): app_time_stats: avg=43.00ms min=18.59ms max=79.15ms count=19
+12-23 08:40:07.995 D/EGL_emulation( 3011): app_time_stats: avg=1110.70ms min=37.14ms max=4299.19ms count=4
+12-23 08:40:09.037 D/EGL_emulation( 3011): app_time_stats: avg=43.17ms min=16.59ms max=75.36ms count=19
+12-23 08:40:12.676 D/EGL_emulation( 3011): app_time_stats: avg=1794.28ms min=16.65ms max=3571.91ms count=2
+12-23 08:40:13.727 D/EGL_emulation( 3011): app_time_stats: avg=43.73ms min=18.71ms max=66.70ms count=19
+</textarea><p class=meta>Files: <a href='device.log'>device.log</a> · <a href='run.log'>run.log</a> (Kite's own log of the run)</p></div><p class=meta>Raw data: <a href='report.json'>report.json</a> · <a href='actions.jsonl'>actions.jsonl</a></p><script>
+        const tabs=[...document.querySelectorAll('[role=tab]')];
+        const show=t=>tabs.forEach(o=>{const on=o===t;o.setAttribute('aria-selected',on);
+          document.getElementById(o.getAttribute('aria-controls')).hidden=!on});
+        tabs.forEach(t=>t.onclick=()=>show(t));
+        const linked=tabs.find(t=>'#'+t.id.replace('tab-','')===location.hash);if(linked)show(linked);
+        document.querySelectorAll('.failpart').forEach(a=>a.onclick=e=>{e.preventDefault();show(tabs[0]);
+          const row=document.getElementById('step-'+a.dataset.step);if(!row)return;
+          row.scrollIntoView({block:'center'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),2500)});
+        const logData=document.getElementById('log-data');
+        if(logData){
+          const lines=logData.value.split('\n'),view=document.getElementById('log-view'),count=document.getElementById('log-count'),
+            box=document.getElementById('log-search'),panel=document.getElementById('panel-logs'),MAX=5000;
+          const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+          const mark=(line,q)=>{let out='',low=line.toLowerCase(),i=0,j;
+            while((j=low.indexOf(q,i))>=0){out+=esc(line.slice(i,j))+'<mark>'+esc(line.slice(j,j+q.length))+'</mark>';i=j+q.length}
+            return out+esc(line.slice(i))};
+          let shown=lines;
+          const render=()=>{const q=box.value.trim().toLowerCase();
+            shown=q?lines.filter(l=>l.toLowerCase().includes(q)):lines;
+            view.innerHTML=shown.slice(0,MAX).map(l=>q?mark(l,q):esc(l)).join('\n');
+            count.textContent=(q?shown.length+' of '+lines.length+' lines match':lines.length+' lines')+(shown.length>MAX?' (first '+MAX+' shown; the download has them all)':'')};
+          let timer;box.oninput=()=>{clearTimeout(timer);timer=setTimeout(render,150)};
+          render();
+          document.getElementById('log-download').onclick=()=>{const q=box.value.trim(),d=panel.dataset,fence='````';
+            const md='# Device logs: '+d.title+'\n\n- Test: `'+d.key+'`\n- Result: '+d.verdict+'\n- Run started: '+d.started+
+              '\n- Lines: '+shown.length+(q?' of '+lines.length+' (search: "'+q+'")':'')+'\n\n'+fence+'text\n'+shown.join('\n')+'\n'+fence+'\n';
+            const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));
+            a.download=d.key+'-device-logs.md';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+        }
+    </script></body></html>

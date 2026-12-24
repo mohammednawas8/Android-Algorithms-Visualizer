@@ -1,0 +1,35 @@
+10:57:28.702  test browse-algorithms-android on android started
+10:57:32.230  plan: no saved plan (llm:claude-opus-5-6, 3 steps)
+10:57:36.919  reinstall app com.example.algorithmsvisualizer (4676 ms)
+10:57:44.535  launch app (7608 ms)
+10:57:48.165  start recording (3210 ms)
+10:57:48.174  step 1: On the home screen, check that the 'Sort' card says '6 algorithms', then tap the 'Sort' card | expect: The Sort list opens with 'Insertion Sort', 'Selection Sort' and 'Bubble Sort' visible, each with a picture and a short description
+10:57:55.287  step 1 read screen 6 elements (6726 ms)
+10:57:55.849  step 1 pre-check jev scored 0.01 (558 ms)
+10:57:57.647  step 1 decide llm:claude-haiku-5-5 -> tap [@e11] OTHER "Sort" (1798 ms)
+10:58:00.537  step 1 action: tap [@e11] OTHER "Sort" -> done (2890 ms)
+10:58:01.903  step 1 read screen 15 elements (1288 ms)
+10:58:03.241  step 1 score llm:claude-haiku-5-5 scored 0.95 [escalated: jev scored 0.94, between the thresholds]: After tapping the 'Sort' card, the Sort list shows 'Insertion Sort', 'Selection Sort' and 'Bubble Sort' each with a picture and a short description, matching the expected outcome. (1331 ms)
+10:58:03.252  step 1 PASSED (0.95) in 15080 ms
+10:58:03.254  step 2: Scroll down to the end of the Sort list (the first three algorithms may scroll out of view, which is expected) | expect: 'Quick Sort', 'Merge Sort' and 'Heap Sort' are visible at the end of the list
+10:58:04.785  step 2 read screen 15 elements (1214 ms)
+10:58:05.169  step 2 pre-check jev scored 0.02 (382 ms)
+10:58:06.373  step 2 decide llm:claude-haiku-5-5 -> scroll down (1203 ms)
+10:58:09.592  step 2 action: scroll down -> done (3219 ms)
+10:58:10.929  step 2 read screen 16 elements (1337 ms)
+10:58:11.203  step 2 score jev scored 0.06 (273 ms)
+10:58:12.553  step 2 decide llm:claude-haiku-5-5 -> scroll down (1346 ms)
+10:58:15.401  step 2 action: scroll down -> done (2848 ms)
+10:58:16.841  step 2 read screen 15 elements (1439 ms)
+10:58:17.138  step 2 score jev scored 0.98 (296 ms)
+10:58:17.141  step 2 PASSED (0.98) in 13887 ms
+10:58:17.142  step 3: Tap the back arrow at the top left of the Sort list | expect: The home screen is shown again with the 'Search...' bar and the 'Sort' card
+10:58:20.277  step 3 read screen 15 elements (2841 ms)
+10:58:20.613  step 3 pre-check jev scored 0.01 (334 ms)
+10:58:21.387  step 3 decide llm:claude-haiku-5-5 -> tap [@e14] BUTTON (773 ms)
+10:58:23.798  step 3 action: tap [@e14] BUTTON -> done (2410 ms)
+10:58:24.779  step 3 read screen 6 elements (979 ms)
+10:58:25.704  step 3 score llm:claude-haiku-5-5 scored 0.95 [escalated: jev scored 0.91, between the thresholds]: The screen now shows the 'Search...' bar and the 'Sort' card with '6 algorithms', matching the home screen described in the expected outcome after tapping back. (925 ms)
+10:58:25.705  step 3 PASSED (0.95) in 8563 ms
+10:58:28.151  stop recording (2438 ms)
+10:58:31.193  verdict: PASSED after 62 s, 6 paid model calls

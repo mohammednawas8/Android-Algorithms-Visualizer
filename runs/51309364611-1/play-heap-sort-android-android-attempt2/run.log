@@ -1,0 +1,24 @@
+10:32:57.741  test play-heap-sort-android on android started (attempt 2)
+10:32:57.744  plan: saved plan (llm:gemini-3.5-flash-lite, 4 steps)
+10:32:59.125  reinstall app com.example.algorithmsvisualizer (1381 ms)
+10:33:03.841  launch app (4716 ms)
+10:33:05.047  start recording (973 ms)
+10:33:05.047  step 1: Tap the 'Sort' card on the home screen | expect: The sort list screen appears
+10:33:06.292  step 1 read screen 6 elements (1070 ms)
+10:33:06.422  step 1 pre-check jev scored 0.05 (129 ms)
+10:33:33.200  step 1 decide llm:gemini-3.5-flash-lite -> tap [@e17] OTHER (26778 ms)
+10:33:35.134  step 1 action: tap [@e17] OTHER -> done (1934 ms)
+10:33:35.809  step 1 read screen 15 elements (672 ms)
+10:33:38.741  step 1 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.54, between the thresholds]: The app successfully navigated to the sort list screen containing sorting algorithm options like 'Insertion Sort', 'Selection Sort', and 'Bubble Sort'. (2931 ms)
+10:33:38.742  step 1 PASSED (1.00) in 33695 ms
+10:33:38.743  step 2: Tap 'Heap Sort' in the list | expect: The visualizer screen opens with the title 'Heap Sort' and 'O(nLogn)' at the top right
+10:33:39.568  step 2 read screen 15 elements (652 ms)
+10:33:39.803  step 2 pre-check jev scored 0.02 (234 ms)
+10:33:40.828  step 2 decide llm:gemini-3.5-flash-lite -> scroll down (1025 ms)
+10:33:42.941  step 2 action: scroll down -> done (2113 ms)
+10:33:43.580  step 2 read screen 16 elements (639 ms)
+10:33:43.792  step 2 score jev scored 0.11 (211 ms)
+10:34:54.208  step 2 decide FAILED after 70415 ms: LLM API returned 429 after 3 retries
+10:34:54.208  infra error: Model: LLM API returned 429 after 3 retries
+10:34:56.218  stop recording (2010 ms)
+10:34:58.053  verdict: INFRA_ERROR; Model: LLM API returned 429 after 3 retries after 120 s, 4 paid model calls

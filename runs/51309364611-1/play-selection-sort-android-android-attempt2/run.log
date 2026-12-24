@@ -1,0 +1,12 @@
+10:35:04.815  test play-selection-sort-android on android started (attempt 2)
+10:35:04.818  plan: saved plan (llm:gemini-3.5-flash-lite, 4 steps)
+10:35:06.053  reinstall app com.example.algorithmsvisualizer (1235 ms)
+10:35:09.874  launch app (3821 ms)
+10:35:11.012  start recording (910 ms)
+10:35:11.013  step 1: Tap the 'Sort' card on the home screen | expect: The sort list screen appears showing available sorting algorithms
+10:35:12.215  step 1 read screen 6 elements (1034 ms)
+10:35:12.362  step 1 pre-check jev scored 0.03 (146 ms)
+10:36:22.651  step 1 decide FAILED after 70288 ms: LLM API returned 429 after 3 retries
+10:36:22.651  infra error: Model: LLM API returned 429 after 3 retries
+10:36:24.634  stop recording (1982 ms)
+10:36:26.316  verdict: INFRA_ERROR; Model: LLM API returned 429 after 3 retries after 81 s, 1 paid model calls

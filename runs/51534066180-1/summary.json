@@ -1,0 +1,25 @@
+{
+  "total": 2,
+  "passed": 2,
+  "failed": 0,
+  "infraErrors": 0,
+  "passedAfterRetry": 0,
+  "tests": [
+    {
+      "key": "browse-algorithms-android",
+      "attempt": 1,
+      "device": "emulator-5554",
+      "verdict": "PASSED",
+      "durationMillis": 59072,
+      "reasons": []
+    },
+    {
+      "key": "play-bubble-sort-android",
+      "attempt": 1,
+      "device": "emulator-5554",
+      "verdict": "PASSED",
+      "durationMillis": 75727,
+      "reasons": []
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+<!doctype html><html><head><meta charset=utf-8><title>Quick, Merge and Heap Sort describe themselves</title><style>
+        body{font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:24px;color:#1d1d1f;max-width:1200px}
+        h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:24px 0 8px}
+        .meta{color:#666} .badge{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:600;font-size:12px}
+        .PASSED{background:#e3f6e8;color:#1a7f37} .FAILED{background:#fde8e8;color:#b42318} .INFRA_ERROR,.UNCERTAIN{background:#fff4e0;color:#9a5b00}
+        table{border-collapse:collapse;width:100%} th,td{border-bottom:1px solid #eee;padding:8px;text-align:left;vertical-align:top}
+        th{font-size:12px;color:#666;font-weight:600} img{max-width:140px;border:1px solid #ddd;border-radius:6px}
+        .ai{background:#f4f6fb;border-left:3px solid #7a8bd1;padding:10px 14px;margin:12px 0} ul{margin:4px 0;padding-left:18px}
+        code{background:#f3f3f3;padding:1px 4px;border-radius:4px}
+        [role=tablist]{display:flex;gap:4px;border-bottom:1px solid #ddd;margin-top:20px}
+        [role=tab]{font:inherit;font-weight:600;padding:8px 16px;border:0;border-bottom:2px solid transparent;background:none;color:#666;cursor:pointer}
+        [role=tab][aria-selected=true]{color:#1d1d1f;border-bottom-color:#7a8bd1} [role=tab]:focus-visible{outline:2px solid #7a8bd1}
+        .WARN{background:#fff0d9;color:#8a4b00} .minor{background:#fff0d9;color:#8a4b00;border-left:3px solid #f59e0b;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .major{background:#fde8e8;color:#b42318;border-left:3px solid #b42318;padding:4px 8px;margin-top:6px;border-radius:3px}
+        .failed-step{background:#fff5f5} .failed-step.flash{outline:2px solid #b42318}
+        .failpart{color:#b42318;background:#fde8e8;text-decoration:none;border-radius:3px;cursor:pointer} .failpart:hover{text-decoration:underline}
+        .logbar{display:flex;gap:12px;align-items:center;margin:8px 0} #log-search{flex:1;max-width:420px;font:inherit;padding:6px 10px;border:1px solid #ccc;border-radius:6px}
+        #log-download{font:inherit;font-weight:600;padding:6px 14px;border:1px solid #7a8bd1;border-radius:6px;background:#f4f6fb;cursor:pointer}
+        #log-view{max-height:70vh;overflow:auto} mark{background:#ffe58a}
+        .instructions{white-space:pre-wrap;font:13px/1.6 ui-monospace,Menlo,monospace;background:#f7f7f8;padding:16px;border-radius:8px}
+    /*kite-nav*/
+.kn{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  margin:-24px -24px 20px;padding:12px 24px;background:#fff;border-bottom:1px solid #e6e8ef;
+  font:14px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 1px 3px rgba(20,30,60,.05)}
+.kn .brand{font-weight:700;color:#5b6cc9;text-decoration:none;letter-spacing:.2px}
+.kn .crumbs{display:flex;gap:8px;align-items:center;color:#8a8fa3;min-width:0}
+.kn .crumbs a{color:#3b4260;text-decoration:none} .kn .crumbs a:hover{text-decoration:underline}
+.kn .crumbs .here{color:#1d1d1f;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+.kn .pager{margin-left:auto;display:flex;gap:8px}
+.kn .pager a,.kn .pager span{padding:6px 12px;border:1px solid #d9dcea;border-radius:8px;text-decoration:none;color:#3b4260;font-weight:600}
+.kn .pager a:hover{border-color:#5b6cc9;color:#5b6cc9} .kn .pager span{opacity:.35}
+</style></head><body><nav class=kn><a class=brand href='../../../index.html'>Kite</a><div class=crumbs><a href='../../../index.html'>All runs</a> <span>›</span> <a href='../index.html'>Run 51332157821 · regression</a> <span>›</span> <span class=here>Quick, Merge and Heap Sort describe themselves (1/11)</span></div><div class=pager><span>← Prev</span><a href='../algorithm-descriptions-android-android-attempt2/report.html' title='Next test (→)'>Next →</a></div></nav><script>addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')location.href='../algorithm-descriptions-android-android-attempt2/report.html';})</script><h1>Quick, Merge and Heap Sort describe themselves <span class='badge FAILED'>FAILED</span></h1><div class=meta><code>algorithm-descriptions-android</code> · android · emulator-5554 · app local · 93s · 18 paid model calls · plan: no saved plan (llm:claude-opus-5-6, 9 steps) · 2026-12-23T12:31:12.527186897Z</div><h2>Why</h2><ul><li>Step 9 failed (score 0.07): no progress: the screen stayed the same over 3 actions; the last check scored 0.07, below the 0.95 needed to pass</li></ul><div class=ai><b>AI explanation</b> (advice only, does not affect the result)<br>The step failed because the Heap Sort Description screen is headed &quot;Merge Sort:&quot; instead of &quot;Heap Sort.&quot; The body text below that heading does describe heap sort and binary heaps, but the test requires the heading to match the algorithm, so this is a content error in the app. The accessibility tree shows the same &quot;Merge Sort: Heap sort is...&quot; text, so this is not a rendering or environment problem. The screenshot already shows the Description tab selected, which may explain why the tap produced no visible change (score 0.07). This looks like a likely app bug, probably a copy-pasted heading in the Heap Sort content, so the test plan should not be changed. The test is working as intended.</div><div role=tablist><button role=tab id=tab-run aria-selected=true aria-controls=panel-run>Run</button><button role=tab id=tab-instructions aria-selected=false aria-controls=panel-instructions>Instructions</button><button role=tab id=tab-logs aria-selected=false aria-controls=panel-logs>Logs</button></div><div role=tabpanel id=panel-run aria-labelledby=tab-run><h2>Video</h2><video controls width=360 src='video.mp4'></video> <h2>Steps</h2><table><tr><th>#</th><th>Step</th><th>Actions</th><th>Score</th><th>Result</th><th>Before</th><th>After</th></tr><tr id='step-1'><td>1</td><td><b>On the home screen, tap the 'Sort' card</b><br><span class=meta>Expect: A list of sorting algorithms opens, showing algorithm names that can be tapped</span><br><a href='video.mp4#t=3.0'>video at 3.0s</a></td><td><ul><li>tap [@e18] OTHER &quot;Sort&quot; → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.90</span></li></ul></td><td>0.96<br><span class=meta>llm:claude-haiku-5-5</span><br><span class=meta>The screen after the tap shows a list of sorting algorithms (Insertion Sort, Selection Sort, Bubble Sort) with a Back button, so the Sort list opened with tappable algorithm names.</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/01-before.png'><img src='steps/01-before.png'></a></td><td><a href='steps/01-after.png'><img src='steps/01-after.png'></a></td></tr><tr id='step-2'><td>2</td><td><b>Tap 'Quick Sort' in the algorithm list, scrolling down if it is not visible</b><br><span class=meta>Expect: The Quick Sort visualizer screen opens, showing 12 numbered bars and the tabs 'Description' and 'Code', with 'Code' selected</span><br><a href='video.mp4#t=10.6'>video at 10.6s</a></td><td><ul><li>scroll down → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.70</span></li><li>tap [@e24] OTHER &quot;Quick Sort&quot; → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.90</span></li></ul></td><td>0.97<br><span class=meta>llm:claude-haiku-5-5</span><br><span class=meta>The Quick Sort visualizer is open: the title 'Quick Sort' is shown, 12 numbered bars (100 through 64) are visible, and the 'Description' and 'Code' tabs are present with 'Code' highlighted in red and underlined.</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/02-before.png'><img src='steps/02-before.png'></a></td><td><a href='steps/02-after.png'><img src='steps/02-after.png'></a></td></tr><tr id='step-3'><td>3</td><td><b>Tap the 'Description' tab on the Quick Sort screen</b><br><span class=meta>Expect: The description text is about Quick Sort: it says the algorithm picks a pivot and partitions the array. It is not about any other algorithm</span><br><a href='video.mp4#t=24.9'>video at 24.9s</a></td><td><ul><li>tap [@e43] OTHER &quot;Description&quot; → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.90</span></li></ul></td><td>0.99<br><span class=meta>jev</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/03-before.png'><img src='steps/03-before.png'></a></td><td><a href='steps/03-after.png'><img src='steps/03-after.png'></a></td></tr><tr id='step-4'><td>4</td><td><b>Tap the back arrow at the top of the Quick Sort screen to return to the algorithm list (not the back-step arrow in the bottom bar)</b><br><span class=meta>Expect: The list of sorting algorithms is visible again</span><br><a href='video.mp4#t=29.6'>video at 29.6s</a></td><td><ul><li>tap [@e16] BUTTON → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.90</span></li></ul></td><td>0.97<br><span class=meta>llm:claude-haiku-5-5</span><br><span class=meta>After tapping the back arrow, the algorithm list is shown with Bubble Sort, Quick Sort and Merge Sort cards visible, and the Quick Sort detail screen is gone.</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/04-before.png'><img src='steps/04-before.png'></a></td><td><a href='steps/04-after.png'><img src='steps/04-after.png'></a></td></tr><tr id='step-5'><td>5</td><td><b>Tap 'Merge Sort' in the algorithm list, scrolling down if it is not visible</b><br><span class=meta>Expect: The Merge Sort visualizer screen opens, showing 12 numbered bars and the tabs 'Description' and 'Code', with 'Code' selected</span><br><a href='video.mp4#t=35.1'>video at 35.1s</a></td><td><ul><li>tap [@e27] OTHER &quot;Merge Sort&quot; → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.80</span></li></ul></td><td>0.97<br><span class=meta>llm:claude-haiku-5-5</span><br><span class=meta>The Merge Sort visualizer is open, showing 12 numbered bars (100 through 64), the 'Description' and 'Code' tabs, and 'Code' highlighted in red with its underline active.</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/05-before.png'><img src='steps/05-before.png'></a></td><td><a href='steps/05-after.png'><img src='steps/05-after.png'></a></td></tr><tr id='step-6'><td>6</td><td><b>Tap the 'Description' tab on the Merge Sort screen</b><br><span class=meta>Expect: The description text is about Merge Sort: it says the algorithm divides the array into halves and merges them. It is not about any other algorithm</span><br><a href='video.mp4#t=41.8'>video at 41.8s</a></td><td><ul><li>tap [@e43] OTHER &quot;Description&quot; → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.90</span></li></ul></td><td>0.98<br><span class=meta>jev</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/06-before.png'><img src='steps/06-before.png'></a></td><td><a href='steps/06-after.png'><img src='steps/06-after.png'></a></td></tr><tr id='step-7'><td>7</td><td><b>Tap the back arrow at the top of the Merge Sort screen to return to the algorithm list (not the back-step arrow in the bottom bar)</b><br><span class=meta>Expect: The list of sorting algorithms is visible again</span><br><a href='video.mp4#t=45.4'>video at 45.4s</a></td><td><ul><li>tap [@e16] BUTTON → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.85</span></li></ul></td><td>0.95<br><span class=meta>jev</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/07-before.png'><img src='steps/07-before.png'></a></td><td><a href='steps/07-after.png'><img src='steps/07-after.png'></a></td></tr><tr id='step-8'><td>8</td><td><b>Tap 'Heap Sort' in the algorithm list, scrolling down if it is not visible</b><br><span class=meta>Expect: The visualizer screen opens after tapping 'Heap Sort', showing 12 numbered bars and the tabs 'Description' and 'Code', with 'Code' selected</span><br><a href='video.mp4#t=50.3'>video at 50.3s</a></td><td><ul><li>scroll down → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.70</span></li><li>tap [@e27] OTHER &quot;Heap Sort&quot; → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.85</span></li></ul></td><td>0.97<br><span class=meta>llm:claude-haiku-5-5</span><br><span class=meta>The visualizer screen titled 'Heap Sort' is open, showing 12 bars with value labels, the 'Description' and 'Code' tabs, and the red 'Code' tab with its red underline indicating it is selected.</span></td><td><span class='badge PASSED'>PASSED</span></td><td><a href='steps/08-before.png'><img src='steps/08-before.png'></a></td><td><a href='steps/08-after.png'><img src='steps/08-after.png'></a></td></tr><tr id='step-9' class=failed-step><td>9</td><td><b>Tap the 'Description' tab on the Heap Sort screen</b><br><span class=meta>Expect: The description's heading is exactly 'Heap Sort' and the text explains Heap Sort, saying it uses a binary heap. If the heading or text is about Merge Sort or any other algorithm, this step fails</span><div class=major><b>Major:</b> no progress: the screen stayed the same over 3 actions; the last check scored 0.07, below the 0.95 needed to pass</div><br><a href='video.mp4#t=61.1'>video at 61.1s</a></td><td><ul><li>tap [@e43] OTHER &quot;Description&quot; → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.90</span></li><li>wait 1000ms → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.50</span></li><li>wait 1000ms → done<br><span class=meta>llm:claude-haiku-5-5 · conf 0.50</span></li></ul></td><td>0.07<br><span class=meta>jev</span></td><td><span class='badge FAILED'>FAILED</span></td><td><a href='steps/09-before.png'><img src='steps/09-before.png'></a></td><td><a href='steps/09-after.png'><img src='steps/09-after.png'></a></td></tr></table></div><div role=tabpanel id=panel-instructions aria-labelledby=tab-instructions hidden><h2>Instructions</h2><p class=meta>The part in red is what step 9 was carrying out when it failed. Click it to jump to that step.</p><pre class=instructions># Setup Instructions:
+
+The app is freshly installed. It opens on a home screen with one group card, &quot;Sort&quot;. The visualizer screen shows
+12 bars with numbers on them (the bar for 5 is very short), two tabs (&quot;Description&quot; and &quot;Code&quot;), and a bottom bar
+with icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a
+&quot;Next Step&quot; button.
+
+The visualizer opens with the &quot;Code&quot; tab selected; tap &quot;Description&quot; to see the algorithm's explanation.
+
+# Test:
+
+- **Home Screen**: Tap the &quot;Sort&quot; card
+- **Quick Sort**: Scroll down if needed and tap &quot;Quick Sort&quot;, tap the &quot;Description&quot; tab, verify the text is about
+  Quick Sort (it picks a pivot and partitions the array), then tap the back arrow
+- **Merge Sort**: Scroll down if needed and tap &quot;Merge Sort&quot;, tap the &quot;Description&quot; tab, verify the text is about
+  Merge Sort (it divides the array into halves and merges them), then tap the back arrow
+- **Heap Sort**: Scroll down if needed and tap &quot;Heap Sort&quot;, tap the &quot;Description&quot; tab, verify the description's
+<a class=failpart href='#step-9' data-step='9' title='Go to step 9'>  heading is &quot;Heap Sort&quot; and the text explains Heap Sort (it uses a binary heap). If the heading or text is about</a>
+<a class=failpart href='#step-9' data-step='9' title='Go to step 9'>  Merge Sort or any other algorithm, the step fails</a>
+
+Expected: Each algorithm's Description tab explains that algorithm.
+</pre></div><div role=tabpanel id=panel-logs aria-labelledby=tab-logs hidden data-title='Quick, Merge and Heap Sort describe themselves' data-key='algorithm-descriptions-android' data-verdict='FAILED' data-started='2026-12-23T12:31:12.527186897Z'><h2>Device logs</h2><div class=logbar><input id=log-search type=search placeholder='Search the device logs' aria-label='Search the device logs'> <span id=log-count class=meta aria-live=polite></span> <button id=log-download type=button title='Saves the lines shown below as a Markdown file'>Download .md</button></div><pre id=log-view class=instructions></pre><textarea id=log-data hidden>--------- beginning of main
+12-23 12:31:23.657 I/ithmsvisualizer( 3299): Late-enabling -Xcheck:jni
+12-23 12:31:23.694 I/ithmsvisualizer( 3299): Using CollectorTypeCMC GC.
+12-23 12:31:23.697 W/ithmsvisualizer( 3299): Unexpected CPU variant for x86: x86_64.
+12-23 12:31:23.697 W/ithmsvisualizer( 3299): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-23 12:31:23.743 D/nativeloader( 3299): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-23 12:31:24.204 D/CompatChangeReporter( 3299): Compat change id reported: 171979766; UID 10209; state: ENABLED
+12-23 12:31:24.304 W/ziparchive( 3299): Unable to open '/data/app/~~KnJX6P6M7D64E7RbORD9AA==/com.example.algorithmsvisualizer-7ci2lQk6ze__rC-0cXiiBw==/base.dm': No such file or directory
+12-23 12:31:24.304 W/ziparchive( 3299): Unable to open '/data/app/~~KnJX6P6M7D64E7RbORD9AA==/com.example.algorithmsvisualizer-7ci2lQk6ze__rC-0cXiiBw==/base.dm': No such file or directory
+12-23 12:31:24.677 D/nativeloader( 3299): Configuring clns-7 for other apk /data/app/~~KnJX6P6M7D64E7RbORD9AA==/com.example.algorithmsvisualizer-7ci2lQk6ze__rC-0cXiiBw==/base.apk. target_sdk_version=31, uses_libraries=, library_path=/data/app/~~KnJX6P6M7D64E7RbORD9AA==/com.example.algorithmsvisualizer-7ci2lQk6ze__rC-0cXiiBw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.algorithmsvisualizer
+12-23 12:31:24.688 V/GraphicsEnvironment( 3299): Currently set values for:
+12-23 12:31:24.688 V/GraphicsEnvironment( 3299):   angle_gl_driver_selection_pkgs=[]
+12-23 12:31:24.689 V/GraphicsEnvironment( 3299):   angle_gl_driver_selection_values=[]
+12-23 12:31:24.689 V/GraphicsEnvironment( 3299): Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-23 12:31:24.689 V/GraphicsEnvironment( 3299): Neither updatable production driver nor prerelease driver is supported.
+12-23 12:31:24.918 W/HWUI    ( 3299): Unknown dataspace 0
+12-23 12:31:25.237 W/ithmsvisualizer( 3299): Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 12:31:25.237 W/ithmsvisualizer( 3299): Common causes for lock verification issues are non-optimized dex code
+12-23 12:31:25.237 W/ithmsvisualizer( 3299): and incorrect proguard optimizations.
+12-23 12:31:25.238 W/ithmsvisualizer( 3299): Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 12:31:25.238 W/ithmsvisualizer( 3299): Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-23 12:31:25.261 I/EGL_emulation( 3299): Opening libGLESv1_CM_emulation.so
+12-23 12:31:25.261 I/EGL_emulation( 3299): Opening libGLESv2_emulation.so
+12-23 12:31:25.305 W/HWUI    ( 3299): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-23 12:31:25.377 I/Gralloc4( 3299): mapper 4.x is not supported
+12-23 12:31:25.544 I/Choreographer( 3299): Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-23 12:31:26.082 I/HWUI    ( 3299): Davey! duration=1049ms; Flags=0, FrameTimelineVsyncId=3788, IntendedVsync=58813431212, Vsync=59346764524, InputEventId=0, HandleInputStart=59356577337, AnimationStart=59356578413, PerformTraversalsStart=59639075994, DrawStart=59639198741, FrameDeadline=59363431190, FrameInterval=59356408045, FrameStartTime=16666666, SyncQueued=59671816869, SyncStart=59672483529, IssueDrawCommandsStart=59672581945, SwapBuffers=59795087829, FrameCompleted=59863736312, DequeueBufferDuration=2595, QueueBufferDuration=151690, GpuCompleted=59863736312, SwapBuffersCompleted=59854521492, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=59795087829, 
+12-23 12:31:26.810 I/Choreographer( 3299): Skipped 38 frames!  The application may be doing too much work on its main thread.
+12-23 12:31:26.830 I/HWUI    ( 3299): Davey! duration=899ms; Flags=0, FrameTimelineVsyncId=3977, IntendedVsync=59730097842, Vsync=59863431170, InputEventId=0, HandleInputStart=59868208926, AnimationStart=59868210545, PerformTraversalsStart=59884679346, DrawStart=59884803324, FrameDeadline=59946764500, FrameInterval=59866892934, FrameStartTime=16666666, SyncQueued=59962299885, SyncStart=59962899104, IssueDrawCommandsStart=59963701374, SwapBuffers=60493445534, FrameCompleted=60630260630, DequeueBufferDuration=2704, QueueBufferDuration=273691, GpuCompleted=60630260630, SwapBuffersCompleted=60615953027, DisplayPresentTime=0, CommandSubmissionCompleted=60493445534, 
+12-23 12:31:27.301 I/ithmsvisualizer( 3299): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+[agent-device][mark][2026-12-23T12:31:31.384Z] Kite step 1: On the home screen, tap the 'Sort' card
+12-23 12:31:33.056 D/EGL_emulation( 3299): app_time_stats: avg=1504.68ms min=21.97ms max=6230.10ms count=5
+12-23 12:31:35.720 D/EGL_emulation( 3299): app_time_stats: avg=2663.66ms min=2663.66ms max=2663.66ms count=1
+[agent-device][mark][2026-12-23T12:31:40.940Z] Kite step 2: Tap 'Quick Sort' in the algorithm list, scrolling down if it is not visible
+12-23 12:31:43.911 D/EGL_emulation( 3299): app_time_stats: avg=1365.02ms min=48.25ms max=7547.40ms count=6
+12-23 12:31:44.911 D/EGL_emulation( 3299): app_time_stats: avg=46.52ms min=19.09ms max=89.68ms count=17
+12-23 12:31:50.195 D/EGL_emulation( 3299): app_time_stats: avg=1320.85ms min=46.98ms max=5115.50ms count=4
+12-23 12:31:50.274 I/ithmsvisualizer( 3299): Compiler allocated 4219KB to compile void android.widget.TextView.&lt;init&gt;(android.content.Context, android.util.AttributeSet, int, int)
+12-23 12:31:51.198 D/EGL_emulation( 3299): app_time_stats: avg=56.64ms min=13.03ms max=178.14ms count=15
+12-23 12:31:51.427 I/ithmsvisualizer( 3299): Background concurrent mark compact GC freed 3600KB AllocSpace bytes, 4(88KB) LOS objects, 49% free, 5025KB/10050KB, paused 89us,14.369ms total 59.395ms
+[agent-device][mark][2026-12-23T12:31:55.396Z] Kite step 3: Tap the 'Description' tab on the Quick Sort screen
+12-23 12:31:57.215 D/EGL_emulation( 3299): app_time_stats: avg=6017.37ms min=6017.37ms max=6017.37ms count=1
+[agent-device][mark][2026-12-23T12:31:59.956Z] Kite step 4: Tap the back arrow at the top of the Quick Sort screen to return to the algorithm list (not the back-step arrow in the bottom bar)
+12-23 12:32:02.229 D/EGL_emulation( 3299): app_time_stats: avg=550.71ms min=27.72ms max=4585.23ms count=9
+[agent-device][mark][2026-12-23T12:32:05.640Z] Kite step 5: Tap 'Merge Sort' in the algorithm list, scrolling down if it is not visible
+12-23 12:32:08.226 D/EGL_emulation( 3299): app_time_stats: avg=661.87ms min=38.45ms max=5500.01ms count=9
+12-23 12:32:08.775 I/ithmsvisualizer( 3299): Background concurrent mark compact GC freed 4784KB AllocSpace bytes, 8(216KB) LOS objects, 49% free, 5173KB/10MB, paused 558us,6.681ms total 105.987ms
+12-23 12:32:09.242 D/EGL_emulation( 3299): app_time_stats: avg=39.28ms min=9.35ms max=94.76ms count=19
+[agent-device][mark][2026-12-23T12:32:12.490Z] Kite step 6: Tap the 'Description' tab on the Merge Sort screen
+12-23 12:32:13.835 D/EGL_emulation( 3299): app_time_stats: avg=4593.35ms min=4593.35ms max=4593.35ms count=1
+[agent-device][mark][2026-12-23T12:32:15.961Z] Kite step 7: Tap the back arrow at the top of the Merge Sort screen to return to the algorithm list (not the back-step arrow in the bottom bar)
+12-23 12:32:18.851 D/EGL_emulation( 3299): app_time_stats: avg=611.78ms min=12.75ms max=4646.44ms count=8
+[agent-device][mark][2026-12-23T12:32:20.965Z] Kite step 8: Tap 'Heap Sort' in the algorithm list, scrolling down if it is not visible
+12-23 12:32:22.608 D/EGL_emulation( 3299): app_time_stats: avg=405.30ms min=22.70ms max=3264.25ms count=9
+12-23 12:32:23.612 D/EGL_emulation( 3299): app_time_stats: avg=40.73ms min=16.44ms max=78.37ms count=20
+12-23 12:32:27.427 D/EGL_emulation( 3299): app_time_stats: avg=1266.28ms min=39.09ms max=3719.71ms count=3
+12-23 12:32:28.449 D/EGL_emulation( 3299): app_time_stats: avg=43.37ms min=12.09ms max=98.62ms count=18
+[agent-device][mark][2026-12-23T12:32:31.866Z] Kite step 9: Tap the 'Description' tab on the Heap Sort screen
+12-23 12:32:33.192 D/EGL_emulation( 3299): app_time_stats: avg=4742.50ms min=4742.50ms max=4742.50ms count=1
+</textarea><p class=meta>Files: <a href='device.log'>device.log</a> · <a href='run.log'>run.log</a> (Kite's own log of the run)</p></div><p class=meta>Raw data: <a href='report.json'>report.json</a> · <a href='actions.jsonl'>actions.jsonl</a></p><script>
+        const tabs=[...document.querySelectorAll('[role=tab]')];
+        const show=t=>tabs.forEach(o=>{const on=o===t;o.setAttribute('aria-selected',on);
+          document.getElementById(o.getAttribute('aria-controls')).hidden=!on});
+        tabs.forEach(t=>t.onclick=()=>show(t));
+        const linked=tabs.find(t=>'#'+t.id.replace('tab-','')===location.hash);if(linked)show(linked);
+        document.querySelectorAll('.failpart').forEach(a=>a.onclick=e=>{e.preventDefault();show(tabs[0]);
+          const row=document.getElementById('step-'+a.dataset.step);if(!row)return;
+          row.scrollIntoView({block:'center'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),2500)});
+        const logData=document.getElementById('log-data');
+        if(logData){
+          const lines=logData.value.split('\n'),view=document.getElementById('log-view'),count=document.getElementById('log-count'),
+            box=document.getElementById('log-search'),panel=document.getElementById('panel-logs'),MAX=5000;
+          const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+          const mark=(line,q)=>{let out='',low=line.toLowerCase(),i=0,j;
+            while((j=low.indexOf(q,i))>=0){out+=esc(line.slice(i,j))+'<mark>'+esc(line.slice(j,j+q.length))+'</mark>';i=j+q.length}
+            return out+esc(line.slice(i))};
+          let shown=lines;
+          const render=()=>{const q=box.value.trim().toLowerCase();
+            shown=q?lines.filter(l=>l.toLowerCase().includes(q)):lines;
+            view.innerHTML=shown.slice(0,MAX).map(l=>q?mark(l,q):esc(l)).join('\n');
+            count.textContent=(q?shown.length+' of '+lines.length+' lines match':lines.length+' lines')+(shown.length>MAX?' (first '+MAX+' shown; the download has them all)':'')};
+          let timer;box.oninput=()=>{clearTimeout(timer);timer=setTimeout(render,150)};
+          render();
+          document.getElementById('log-download').onclick=()=>{const q=box.value.trim(),d=panel.dataset,fence='````';
+            const md='# Device logs: '+d.title+'\n\n- Test: `'+d.key+'`\n- Result: '+d.verdict+'\n- Run started: '+d.started+
+              '\n- Lines: '+shown.length+(q?' of '+lines.length+' (search: "'+q+'")':'')+'\n\n'+fence+'text\n'+shown.join('\n')+'\n'+fence+'\n';
+            const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));
+            a.download=d.key+'-device-logs.md';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+        }
+    </script></body></html>

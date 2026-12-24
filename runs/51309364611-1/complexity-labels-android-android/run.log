@@ -1,0 +1,44 @@
+10:30:34.686  test complexity-labels-android on android started
+10:30:34.695  plan: saved plan (llm:gemini-3.5-flash-lite, 12 steps)
+10:30:38.650  reinstall app com.example.algorithmsvisualizer (3950 ms)
+10:30:45.844  launch app (7194 ms)
+10:30:48.841  start recording (2753 ms)
+10:30:48.851  step 1: Tap the 'Sort' card on the home screen | expect: The list of sorting algorithms is displayed
+10:30:52.977  step 1 read screen 6 elements (3901 ms)
+10:30:53.428  step 1 pre-check jev scored 0.05 (449 ms)
+10:30:55.870  step 1 decide llm:gemini-3.5-flash-lite -> tap [@e17] OTHER (2440 ms)
+10:30:58.277  step 1 action: tap [@e17] OTHER -> done (2406 ms)
+10:30:59.273  step 1 read screen 15 elements (937 ms)
+10:31:06.297  step 1 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.79, between the thresholds]: Tapping the Sort card successfully displays the list of sorting algorithms containing Insertion Sort, Selection Sort, and Bubble Sort. (7017 ms)
+10:31:06.305  step 1 PASSED (1.00) in 17456 ms
+10:31:06.306  step 2: Tap 'Insertion Sort' | expect: The visualizer screen opens and the top right shows 'O(n^2)'
+10:31:07.820  step 2 read screen 15 elements (1363 ms)
+10:31:08.107  step 2 pre-check jev scored 0.09 (286 ms)
+10:31:34.713  step 2 decide llm:gemini-3.5-flash-lite -> tap [@e19] OTHER "Insertion Sort" (26605 ms)
+10:31:37.442  step 2 action: tap [@e19] OTHER "Insertion Sort" -> done (2728 ms)
+10:31:37.963  step 2 read screen 38 elements (520 ms)
+10:31:38.142  step 2 score jev scored 0.95 (179 ms)
+10:31:38.144  step 2 PASSED (0.95) in 31838 ms
+10:31:38.144  step 3: Tap the back arrow to return to the algorithm list | expect: The list of sorting algorithms is displayed
+10:31:39.080  step 3 read screen 38 elements (752 ms)
+10:31:39.260  step 3 pre-check jev scored 0.02 (177 ms)
+10:31:41.668  step 3 decide llm:gemini-3.5-flash-lite -> tap [@e16] BUTTON (2408 ms)
+10:31:43.289  step 3 action: tap [@e16] BUTTON -> done (1621 ms)
+10:31:43.881  step 3 read screen 15 elements (592 ms)
+10:31:47.335  step 3 score llm:gemini-3.5-flash-lite scored 1.00 [escalated: jev scored 0.37, between the thresholds]: Tapping the back arrow returned to the algorithm list showing Insertion Sort, Selection Sort, and Bubble Sort. (3453 ms)
+10:31:47.336  step 3 PASSED (1.00) in 9192 ms
+10:31:47.337  step 4: Tap 'Selection Sort' | expect: The visualizer screen opens and the top right shows 'O(n^2)'
+10:31:48.050  step 4 read screen 15 elements (584 ms)
+10:31:48.289  step 4 pre-check jev scored 0.02 (238 ms)
+10:31:55.798  step 4 decide llm:gemini-3.5-flash-lite -> tap [@e22] OTHER "Selection Sort" (7508 ms)
+10:31:57.779  step 4 action: tap [@e22] OTHER "Selection Sort" -> done (1980 ms)
+10:31:58.214  step 4 read screen 38 elements (435 ms)
+10:31:58.368  step 4 score jev scored 0.96 (154 ms)
+10:31:58.369  step 4 PASSED (0.96) in 11032 ms
+10:31:58.369  step 5: Tap the back arrow to return to the algorithm list | expect: The list of sorting algorithms is displayed
+10:31:58.955  step 5 read screen 38 elements (458 ms)
+10:31:59.164  step 5 pre-check jev scored 0.02 (209 ms)
+10:33:09.682  step 5 decide FAILED after 70516 ms: LLM API returned 429 after 3 retries
+10:33:09.682  infra error: Model: LLM API returned 429 after 3 retries
+10:33:11.618  stop recording (1936 ms)
+10:33:13.197  verdict: INFRA_ERROR; Model: LLM API returned 429 after 3 retries after 158 s, 7 paid model calls

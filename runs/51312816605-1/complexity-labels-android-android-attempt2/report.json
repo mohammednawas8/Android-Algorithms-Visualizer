@@ -1,0 +1,59 @@
+{
+  "key" : "complexity-labels-android",
+  "name" : "Each algorithm shows its time complexity",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with one group card, \"Sort\". The visualizer screen shows\n12 bars with numbers on them (the bar for 5 is very short), two tabs (\"Description\" and \"Code\"), and a bottom bar\nwith icon buttons, from left to right: minus (slower), play/pause, plus (faster), a back-step arrow, then a\n\"Next Step\" button.\n\n# Test:\n\n- **Home Screen**: Tap the \"Sort\" card\n- **Insertion Sort**: Tap \"Insertion Sort\", verify the top right shows \"O(n^2)\", then tap the back arrow\n- **Selection Sort**: Tap \"Selection Sort\", verify the top right shows \"O(n^2)\", then tap the back arrow\n- **Bubble Sort**: Tap \"Bubble Sort\", verify the top right shows \"O(n^2)\", then tap the back arrow\n- **Quick Sort**: Scroll down if needed, tap \"Quick Sort\", verify the top right shows \"O(nLogn)\", then tap the back arrow\n- **Merge Sort**: Scroll down if needed, tap \"Merge Sort\", verify the top right shows \"O(nLogn)\", then tap the back arrow\n- **Heap Sort**: Scroll down if needed, tap \"Heap Sort\", verify the top right shows \"O(nLogn)\"\n\nExpected: The three simple sorts show O(n^2) and Quick, Merge and Heap Sort show O(nLogn).",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "FAILED",
+  "reasons" : [ "Step 1 uncertain (score 0.90): model said the step was done, but the score was 0.90" ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "Tap the 'Sort' card on the home screen",
+    "expectedOutcome" : "The list of sorting algorithms is displayed",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.9,
+      "escalated" : false,
+      "reasoning" : "The goal is to tap the 'Sort' card, and @e18 is the 'Sort' label within it, so tapping it should open the sorting algorithms list."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The sorting algorithm list (Insertion, Selection, Bubble Sort) is visible, but the previous check said the outcome was not yet confirmed, so I should wait for the screen to settle."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:claude-haiku-5-5",
+      "confidence" : 0.6,
+      "escalated" : false,
+      "reasoning" : "The Sort card was already tapped and the list of sorting algorithms appears on screen, but the earlier check said the outcome was not confirmed yet, so I'll wait for the screen to settle before acting again."
+    } ],
+    "verdict" : "UNCERTAIN",
+    "probability" : 0.9,
+    "scoredBy" : "llm:claude-haiku-5-5",
+    "scoreReasoning" : "After tapping 'Sort', the screen shows a list of sorting algorithms (Insertion Sort, Selection Sort, Bubble Sort) with their descriptions, so the list is displayed as expected.",
+    "escalations" : 5,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 1.329,
+    "durationMillis" : 22566,
+    "note" : "model said the step was done, but the score was 0.90",
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "saved plan (llm:gemini-3.5-flash-lite, 12 steps)",
+  "startedAt" : "2026-12-23T10:49:48.964700036Z",
+  "durationMillis" : 31494,
+  "modelCalls" : 10,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104841/complexity-labels-android-android-attempt2/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104841/complexity-labels-android-android-attempt2/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The step failed on its expected outcome, but the last screenshot shows that outcome was reached: the s",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-104841/complexity-labels-android-android-attempt2",
+  "attempt" : 2,
+  "device" : "emulator-5554"
+}

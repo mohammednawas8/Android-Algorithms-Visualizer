@@ -1,0 +1,190 @@
+{
+  "key" : "browse-algorithms-android",
+  "name" : "Browse the sorting algorithms",
+  "instructions" : "# Setup Instructions:\n\nThe app is freshly installed. It opens on a home screen with a \"Search...\" bar and one group card, \"Sort\".\n\n# Test:\n\n- **Home Screen**: Verify the \"Sort\" card says \"6 algorithms\", then tap it\n- **Sort List (top)**: Verify \"Insertion Sort\", \"Selection Sort\" and \"Bubble Sort\" are listed, each with a picture\n  and a short description\n- **Sort List (bottom)**: Scroll down to the end of the list and verify \"Quick Sort\", \"Merge Sort\" and \"Heap Sort\"\n  are listed (the first three scroll out of view, which is expected)\n- **Sort List**: Tap the back arrow at the top left\n- **Home Screen**: Verify the home screen with the \"Sort\" card is shown again\n\nExpected: All six sorting algorithms are listed under the Sort group.",
+  "platform" : "android",
+  "appVersion" : "local",
+  "verdict" : "FAILED",
+  "reasons" : [ "Step 5 failed (score 0.10): no progress: the screen stayed the same over 3 actions and the expected outcome is not on it" ],
+  "steps" : [ {
+    "index" : 1,
+    "goal" : "Verify the Sort card says '6 algorithms' and tap it",
+    "expectedOutcome" : "The Sort list screen opens showing sorting algorithms",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e11] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "The Sort card shows '6 algorithms' as required, and tapping it opens the algorithms list."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 1.0,
+    "scoredBy" : "llm:gemini-3.5-flash-lite",
+    "scoreReasoning" : "The screen now displays the list of sorting algorithms as expected.",
+    "escalations" : 1,
+    "beforeScreenshot" : "steps/01-before.png",
+    "afterScreenshot" : "steps/01-after.png",
+    "videoOffsetSeconds" : 4.673,
+    "durationMillis" : 25978,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 2,
+    "goal" : "Verify Insertion Sort, Selection Sort, and Bubble Sort are listed with a picture and short description",
+    "expectedOutcome" : "The first three sorting algorithms are visible on screen",
+    "inputText" : null,
+    "actions" : [ ],
+    "verdict" : "PASSED",
+    "probability" : 1.0,
+    "scoredBy" : "llm:gemini-3.5-flash-lite",
+    "scoreReasoning" : "The screen clearly displays Insertion Sort, Selection Sort, and Bubble Sort with their respective pictures and descriptions.",
+    "escalations" : 1,
+    "beforeScreenshot" : "steps/02-before.png",
+    "afterScreenshot" : "steps/02-after.png",
+    "videoOffsetSeconds" : 28.692,
+    "durationMillis" : 10397,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 3,
+    "goal" : "Scroll down to the end of the list and verify Quick Sort, Merge Sort, and Heap Sort are listed",
+    "expectedOutcome" : "The last three sorting algorithms are visible on screen and the first three are scrolled out of view",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Scroll down to view Quick Sort, Merge Sort, and Heap Sort at the end of the list."
+    }, {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Scroll down to view the remaining sorting algorithms like Heap Sort to complete the list."
+    }, {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Scroll down to see the end of the list and verify the sorting algorithms."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 1.0,
+    "scoredBy" : "llm:gemini-3.5-flash-lite",
+    "scoreReasoning" : "The screen successfully displays Quick Sort, Merge Sort, and Heap Sort after scrolling.",
+    "escalations" : 2,
+    "beforeScreenshot" : "steps/03-before.png",
+    "afterScreenshot" : "steps/03-after.png",
+    "videoOffsetSeconds" : 38.411,
+    "durationMillis" : 28207,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 4,
+    "goal" : "Tap the back arrow at the top left",
+    "expectedOutcome" : "The home screen with the Sort card is shown again",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e14] BUTTON",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Tap the back arrow at the top left to return."
+    } ],
+    "verdict" : "PASSED",
+    "probability" : 0.95,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/04-before.png",
+    "afterScreenshot" : "steps/04-after.png",
+    "videoOffsetSeconds" : 65.616,
+    "durationMillis" : 5506,
+    "note" : null,
+    "warnings" : [ ]
+  }, {
+    "index" : 5,
+    "goal" : "Verify all six sorting algorithms are listed under the Sort group by reviewing the test steps executed",
+    "expectedOutcome" : "All six sorting algorithms are confirmed to be listed under the Sort group",
+    "inputText" : null,
+    "actions" : [ {
+      "description" : "tap [@e18] OTHER \"Sort\"",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Tap on the Sort group card to view the list of algorithms."
+    }, {
+      "description" : "wait 1000ms",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "The expected outcome of verifying the sorting algorithms is already visible on screen, so we wait."
+    }, {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Scroll down to check for remaining sorting algorithms to verify all six are listed."
+    }, {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Scroll down to view more sorting algorithms in the Sort group."
+    }, {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Scroll down to check for remaining sorting algorithms in the Sort group."
+    }, {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Scroll down to see more sorting algorithms under the Sort group to verify all six are listed."
+    }, {
+      "description" : "scroll down",
+      "result" : "done",
+      "model" : "llm:gemini-3.5-flash-lite",
+      "confidence" : 1.0,
+      "escalated" : false,
+      "reasoning" : "Scroll down to check if all six sorting algorithms are listed under the Sort group."
+    } ],
+    "verdict" : "FAILED",
+    "probability" : 0.1,
+    "scoredBy" : "jev",
+    "scoreReasoning" : null,
+    "escalations" : 0,
+    "beforeScreenshot" : "steps/05-before.png",
+    "afterScreenshot" : "steps/05-after.png",
+    "videoOffsetSeconds" : 70.888,
+    "durationMillis" : 42569,
+    "note" : "no progress: the screen stayed the same over 3 actions and the expected outcome is not on it",
+    "warnings" : [ ]
+  } ],
+  "checks" : [ ],
+  "hooks" : [ ],
+  "plan" : "no saved plan (llm:gemini-3.5-flash-lite, 5 steps)",
+  "startedAt" : "2026-12-23T08:38:04.193786805Z",
+  "durationMillis" : 135806,
+  "modelCalls" : 18,
+  "videoFiles" : [ "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-083802/browse-algorithms-android-android/video.mp4", "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-083802/browse-algorithms-android-android/video.gesture-telemetry.json", "build" ],
+  "explanation" : "The test failed during a redundant verification step after successfully navigating through the app and confirming all sorting algorithms were visible. The evidence shows that steps 1 through 4 passed—including scrolling down to view Quick Sort, Merge Sort, and Heap Sort—and the final failure occurred simply because the test script added an extra abstract verification step rather than a concrete UI action. This is a test plan issue caused by an unnecessary and poorly defined final assertion step, not an app bug, UI change, or environment problem.",
+  "dir" : "/home/runner/work/Android-Algorithms-Visualizer/Android-Algorithms-Visualizer/build/kite-results/20261223-083802/browse-algorithms-android-android",
+  "attempt" : 1,
+  "device" : "emulator-5554"
+}
