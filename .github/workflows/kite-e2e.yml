@@ -38,7 +38,7 @@ concurrency:
 
 env:
   KITE_REPOSITORY: mohammednawas8/kite
-  KITE_VERSION: v0.1.6
+  KITE_VERSION: v0.2.0
   AGENT_DEVICE_VERSION: 0.22.7
   KITE_LABEL: android-${{ inputs.suite }}
   APK_DIR: app/build/outputs/apk/debug   # matches app.path in kite.yaml
@@ -116,22 +116,14 @@ jobs:
           name: kite-app-apk
           path: ${{ env.APK_DIR }}
 
-      - name: Set up Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: zulu
-          java-version: '17'   # Kite itself
-
       - name: Install Kite
         env:
           GH_TOKEN: ${{ github.token }}   # Kite is public; any token can download its release
         run: |
           set -euo pipefail
-          gh release download "$KITE_VERSION" --repo "$KITE_REPOSITORY" --pattern 'kite-*.zip' --dir "$RUNNER_TEMP/kite-zip"
-          unzip -q "$RUNNER_TEMP"/kite-zip/kite-*.zip -d "$RUNNER_TEMP/kite-unzipped"
-          # The zip holds one folder, kite-<version>/, with bin/ and lib/.
-          mkdir -p "$HOME/.kite-cli" && cp -R "$RUNNER_TEMP"/kite-unzipped/kite-*/. "$HOME/.kite-cli/"
-          echo "$HOME/.kite-cli/bin" >> "$GITHUB_PATH"
+          gh release download "$KITE_VERSION" --repo "$KITE_REPOSITORY" --pattern 'kite-*-linux-amd64.zip' --dir "$RUNNER_TEMP/kite-zip"
+          unzip -q "$RUNNER_TEMP"/kite-zip/kite-*.zip -d "$HOME/.kite-cli"
+          echo "$HOME/.kite-cli" >> "$GITHUB_PATH"
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -217,21 +209,14 @@ jobs:
       - name: Checkout tests
         uses: actions/checkout@v4
 
-      - name: Set up Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: zulu
-          java-version: '17'
-
       - name: Install Kite
         env:
           GH_TOKEN: ${{ github.token }}   # Kite is public; any token can download its release
         run: |
           set -euo pipefail
-          gh release download "$KITE_VERSION" --repo "$KITE_REPOSITORY" --pattern 'kite-*.zip' --dir "$RUNNER_TEMP/kite-zip"
-          unzip -q "$RUNNER_TEMP"/kite-zip/kite-*.zip -d "$RUNNER_TEMP/kite-unzipped"
-          mkdir -p "$HOME/.kite-cli" && cp -R "$RUNNER_TEMP"/kite-unzipped/kite-*/. "$HOME/.kite-cli/"
-          echo "$HOME/.kite-cli/bin" >> "$GITHUB_PATH"
+          gh release download "$KITE_VERSION" --repo "$KITE_REPOSITORY" --pattern 'kite-*-linux-amd64.zip' --dir "$RUNNER_TEMP/kite-zip"
+          unzip -q "$RUNNER_TEMP"/kite-zip/kite-*.zip -d "$HOME/.kite-cli"
+          echo "$HOME/.kite-cli" >> "$GITHUB_PATH"
 
       - name: Download every runner's results
         uses: actions/download-artifact@v4
