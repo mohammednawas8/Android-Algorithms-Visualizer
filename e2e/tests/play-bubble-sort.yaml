@@ -6,6 +6,7 @@ labels:
 - android-regression
 priority: high
 timeout: 6m
+runs_on: simulator
 instructions: |-
   # Setup Instructions:
 
