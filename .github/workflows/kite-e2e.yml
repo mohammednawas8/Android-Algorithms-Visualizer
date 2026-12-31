@@ -4,7 +4,7 @@ name: Kite E2E
 # `devices` emulators each, all taking tests from one queue.
 #
 # Secrets (Settings → Secrets and variables → Actions):
-#   GEMINI_API_KEY   Gemini: plans tests, picks actions and scores every step
+#   ANTHROPIC_API_KEY   Claude: plans tests, picks actions and scores every step
 #   (no token needed for Kite: mohammednawas8/kite is public)
 #
 # How tests are shared: every runner has the same test list and takes the next free test from a queue, so a runner
@@ -172,7 +172,7 @@ jobs:
       - name: Run tests
         uses: reactivecircus/android-emulator-runner@v2
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
           KITE_RUNNER: ${{ matrix.runner }}
           DEVICES: ${{ inputs.devices }}
